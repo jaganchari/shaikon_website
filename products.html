@@ -1,0 +1,1296 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <meta content="web_standard" name="shell-type" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Poppins:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <style>
+    @layer base {
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        overscroll-behavior: none;
+      }
+
+      main> :first-child {
+        margin-top: 0 !important;
+      }
+
+      main> :last-child {
+        margin-bottom: 0 !important;
+      }
+    }
+
+    ::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script
+    id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "secondary-fixed": "#ffdcc3", "secondary-fixed-dim": "#ffb77d", "on-primary-container": "#7586a9", "tertiary-container": "#011d43", "tertiary-fixed": "#d7e2ff", "tertiary-fixed-dim": "#b1c7f6", "on-tertiary-container": "#7086b1", "surface-container-highest": "#d3e4fe", "primary-container": "#0a1e3b", "on-background": "#0b1c30", "surface-container": "#e5eeff", "primary-fixed": "#d6e3ff", "on-primary-fixed-variant": "#364766", "error-container": "#ffdad6", "on-primary-fixed": "#071b38", "on-secondary-fixed-variant": "#6e3900", "surface-dim": "#cbdbf5", "on-secondary-container": "#663500", "outline": "#75777e", "surface-tint": "#4d5f7f", "on-secondary-fixed": "#2f1500", "inverse-on-surface": "#eaf1ff", "on-secondary": "#ffffff", "on-tertiary-fixed": "#001b3f", "inverse-primary": "#b5c7ec", "error": "#ba1a1a", "surface-container-low": "#eff4ff", "secondary": "#d97706", "primary": "#0a1e3b", "secondary-container": "#f59e0b", "outline-variant": "#c5c6ce", "on-primary": "#ffffff", "surface-bright": "#f8f9ff", "primary-fixed-dim": "#b5c7ec", "on-error-container": "#93000a", "inverse-surface": "#213145", "tertiary": "#000412", "surface-container-lowest": "#ffffff", "surface-variant": "#d3e4fe", "on-tertiary": "#ffffff", "on-surface-variant": "#44474d", "surface-container-high": "#dce9ff", "on-error": "#ffffff", "surface": "#f8f9ff", "on-tertiary-fixed-variant": "#31476e", "background": "#f8f9ff", "on-surface": "#0b1c30" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "gutter": "1.5rem", "space-xl": "2.5rem", "margin-md": "3rem", "space-md": "1rem", "gutter-sm": "1rem", "margin-lg": "5rem", "space-xs": "0.25rem", "gutter-lg": "2rem", "space-sm": "0.5rem", "space-lg": "1.5rem", "margin": "1.5rem" }, "fontFamily": { "display-hero-mobile": ["Space Grotesk"], "body-sm": ["Inter"], "headline-sm": ["Space Grotesk"], "label-sm": ["Space Grotesk"], "headline-md": ["Space Grotesk"], "headline-xl-mobile": ["Space Grotesk"], "body-lg": ["Inter"], "headline-lg-mobile": ["Space Grotesk"], "label-numeric": ["Space Grotesk"], "body-md": ["Inter"], "label-lg": ["Space Grotesk"], "headline-lg": ["Space Grotesk"], "headline-xl": ["Space Grotesk"], "display-hero": ["Space Grotesk"] }, "fontSize": { "display-hero-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-sm": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "400" }], "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "500" }], "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "600" }], "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "500" }], "headline-xl-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "600" }], "label-numeric": ["48px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "display-hero": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "700" }] } } } };</script>
+</head>
+
+<body
+  class="bg-surface font-body-md text-body-md text-on-surface min-h-screen selection:bg-amber-500 selection:text-white">
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-xl border-b border-slate-200/80 shadow-sm">
+    <div
+      class="h-20 w-full max-w-[1440px] mx-auto px-gutter md:px-gutter flex items-center justify-between gap-space-md">
+      <a href="index.html" class="flex items-center gap-space-md shrink-0"><img alt="SHAIKON" class="h-12 w-auto object-contain"
+          src="assets/images/logo.jpg">
+        <div class="flex flex-col"><span
+            class="font-['Space_Grotesk'] text-[26px] font-bold text-slate-900 tracking-tight leading-none uppercase"><span
+              class="text-amber-600">SHAI</span><span class="text-slate-900">KON</span></span><span
+            class="text-[11px] text-slate-600 uppercase tracking-widest font-semibold font-['Space_Grotesk']">Engineering
+            Co.</span></div>
+        </a>
+      <nav class="hidden xl:flex items-center gap-space-xs p-space-xs bg-slate-100 rounded-lg"><a aria-current="page"
+          class="px-space-md py-space-sm rounded font-['Space_Grotesk'] text-m tracking-wide whitespace-nowrap text-slate-800 hover:text-slate-900 hover:bg-white/60 transition-all duration-200"
+          data-path="home" href="index.html">Home</a><a
+          class="px-space-md py-space-sm rounded font-['Space_Grotesk'] text-m tracking-wide whitespace-nowrap text-slate-800 hover:text-slate-900 hover:bg-white/60 transition-all duration-200"
+          data-path="about-us" href="about_us.html">About Us</a><a
+          class="px-space-md py-space-sm rounded font-['Space_Grotesk'] text-m font-semibold tracking-wide whitespace-nowrap transition-all duration-200 bg-white text-amber-600 shadow-sm border border-slate-200/50"
+          data-path="products" href="products.html">Products</a><a
+          class="px-space-md py-space-sm rounded font-['Space_Grotesk'] text-m tracking-wide whitespace-nowrap text-slate-800 hover:text-slate-900 hover:bg-white/60 transition-all duration-200"
+          data-path="trading" href="trading.html">Trading</a><a
+          class="px-space-md py-space-sm rounded font-['Space_Grotesk'] text-m tracking-wide whitespace-nowrap text-slate-800 hover:text-slate-900 hover:bg-white/60 transition-all duration-200"
+          data-path="applications" href="applications.html">Applications</a><a
+          class="px-space-md py-space-sm rounded font-['Space_Grotesk'] text-m tracking-wide whitespace-nowrap text-slate-800 hover:text-slate-900 hover:bg-white/60 transition-all duration-200"
+          data-path="contact-us" href="contact_us.html">Contact Us</a></nav>
+      <div class="flex items-center gap-space-md shrink-0"><a
+          class="hidden sm:inline-flex items-center justify-center px-space-md py-space-sm font-['Space_Grotesk'] text-xs text-slate-700 hover:text-amber-600 transition-colors uppercase tracking-wider font-semibold"
+          data-path="catalogue" href="#">Catalogue</a><a
+          class="p-[1px] rounded bg-gradient-to-r from-amber-500 via-amber-400 to-amber-600 shadow-[0_2px_10px_rgba(217,119,6,0.25)] transition-all duration-200 hover:shadow-[0_4px_16px_rgba(217,119,6,0.35)]"
+          data-path="request-a-quote" href="#rfq-section">
+          <div class="px-space-md py-space-sm bg-white hover:bg-amber-50/50 rounded transition-colors"><span
+              class="font-['Space_Grotesk'] text-xs text-amber-700 tracking-wider uppercase font-bold">Request a
+              Quote</span></div>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main class="w-full pt-20 bg-surface">
+    <div class="flex flex-col w-full">
+      <!-- Subtle Ambient Glow -->
+      <div class="relative w-full overflow-hidden">
+        <div
+          class="absolute -top-32 left-1/2 -translate-x-1/2 w-[850px] h-[320px] bg-amber-400/10 blur-[130px] pointer-events-none rounded-full">
+        </div>
+        <div
+          class="absolute top-96 -left-32 w-[420px] h-[420px] bg-blue-500/5 blur-[110px] pointer-events-none rounded-full">
+        </div>
+        <!-- Technical Header Ribbon -->
+        <div
+          class="max-w-[1440px] mx-auto px-gutter md:px-gutter-lg pt-space-lg pb-space-xs flex flex-wrap items-center justify-between gap-space-sm text-slate-600 font-['Poppins']">
+          <div class="flex items-center gap-space-sm">
+            <span
+              class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-amber-50 border border-amber-200/80 text-amber-800 text-xs uppercase tracking-widest font-semibold">
+              <span class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span>
+              Industrial Grade Flow Dynamics
+            </span>
+            <span class="text-xs text-slate-300 hidden sm:inline">|</span>
+            <span class="text-xs tracking-wider text-slate-500 hidden sm:inline">Q1 2025 MASTER CATALOGUE</span>
+          </div>
+          <div class="flex items-center gap-space-md text-xs">
+            <span class="text-slate-600 flex items-center gap-1 font-medium">
+              <span class="material-symbols-outlined text-[15px] text-amber-600">verified</span>
+              API 6D / API 600 / ISO 9001
+            </span>
+            <span class="text-slate-600 flex items-center gap-1 font-medium">
+              <span class="material-symbols-outlined text-[15px] text-amber-600">bolt</span>
+              SIL-3 Certified
+            </span>
+          </div>
+        </div>
+        <!-- Hero Section -->
+        <section class="max-w-[1440px] mx-auto px-gutter md:px-gutter-lg pt-space-md pb-space-xl font-['Poppins']">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-end">
+            <div class="lg:col-span-8 space-y-space-md">
+              <div class="space-y-space-xs">
+                <p
+                  class="font-['Space_Grotesk'] text-label-lg text-amber-700 uppercase tracking-widest flex items-center gap-2 font-semibold">
+                  <span class="w-8 h-[2px] bg-amber-600"></span>
+                  Severe-Service Pipeline Infrastructure
+                </p>
+                <h1 class="font-['Space_Grotesk'] text-display-hero text-slate-900 tracking-tight leading-[1.05]">
+                  Engineered <span
+                    class="text-transparent bg-clip-text bg-gradient-to-r from-slate-900 via-amber-700 to-amber-600">Industrial
+                    Valves</span>
+                </h1>
+              </div>
+              <p class="text-body-lg text-slate-600 max-w-2xl leading-relaxed">
+                Precision-crafted flow control solutions meeting international ASME, API, DIN, and ISO standards for
+                harsh industrial environments, ultra-high pressure steam, cryogenic fluids, and corrosive hydrocarbons.
+              </p>
+              <div class="flex flex-wrap items-center gap-space-sm pt-space-xs">
+                <a class="px-space-lg py-space-sm rounded bg-amber-500 text-slate-950 font-semibold tracking-wide hover:bg-amber-400 transition-all shadow-[0_4px_16px_rgba(217,119,6,0.25)] flex items-center gap-2 text-sm uppercase"
+                  href="#product-grid">
+                  <span class="material-symbols-outlined text-[18px]">tune</span> Explore Valve Matrix
+                </a>
+                <button
+                  class="px-space-lg py-space-sm rounded bg-white border border-slate-200 shadow-sm text-slate-800 hover:text-amber-700 hover:bg-slate-50 transition-all flex items-center gap-2 text-sm font-semibold"
+                  onclick="document.getElementById('inquiryModal').classList.remove('hidden')">
+                  <span class="material-symbols-outlined text-[18px]">engineering</span> Custom Machining Spec
+                </button>
+                <a class="px-space-md py-space-sm text-xs font-semibold text-amber-700 uppercase tracking-wider hover:underline flex items-center gap-1"
+                  href="#specs-table">
+                  View Pressure Testing Standard <span class="material-symbols-outlined text-sm">arrow_downward</span>
+                </a>
+              </div>
+            </div>
+            <!-- Telemetry Stats Panel -->
+            <div
+              class="lg:col-span-4 bg-white/90 backdrop-blur-md p-space-md rounded-xl border border-slate-200/80 shadow-md space-y-space-sm">
+              <div class="flex items-center justify-between pb-space-xs border-b border-slate-100">
+                <span class="text-xs uppercase tracking-widest font-['Space_Grotesk'] text-amber-700 font-bold">Quality
+                  Index Telemetry</span>
+                <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-amber-100 text-amber-800">ACTIVE TEST
+                  CELL</span>
+              </div>
+              <div class="grid grid-cols-2 gap-space-sm">
+                <div class="p-space-sm bg-slate-50 border border-slate-100 rounded-lg">
+                  <div class="font-['Space_Grotesk'] text-headline-sm text-amber-600 font-bold">4,500#</div>
+                  <div class="text-[11px] text-slate-500 uppercase tracking-wide font-medium">Max Pressure Class</div>
+                </div>
+                <div class="p-space-sm bg-slate-50 border border-slate-100 rounded-lg">
+                  <div class="font-['Space_Grotesk'] text-headline-sm text-slate-900 font-bold">0.00%</div>
+                  <div class="text-[11px] text-slate-500 uppercase tracking-wide font-medium">Zero Leakage Seat</div>
+                </div>
+                <div class="p-space-sm bg-slate-50 border border-slate-100 rounded-lg">
+                  <div class="font-['Space_Grotesk'] text-headline-sm text-slate-900 font-bold">100%</div>
+                  <div class="text-[11px] text-slate-500 uppercase tracking-wide font-medium">API 598 Tested</div>
+                </div>
+                <div class="p-space-sm bg-slate-50 border border-slate-100 rounded-lg">
+                  <div class="font-['Space_Grotesk'] text-headline-sm text-amber-600 font-bold">-196°C</div>
+                  <div class="text-[11px] text-slate-500 uppercase tracking-wide font-medium">Cryogenic Limit</div>
+                </div>
+              </div>
+              <div class="pt-space-xs flex items-center justify-between text-[11px] text-slate-600">
+                <span class="font-medium">Hydrostatic Shell Tested</span>
+                <span class="text-amber-700 font-mono font-semibold">PASS (1.5x PN)</span>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Interactive Category Filter Section -->
+        <section
+          class="sticky top-20 z-40 bg-white/95 backdrop-blur-xl py-space-sm border-y border-slate-200/80 shadow-sm"
+          id="product-grid">
+          <div
+            class="max-w-[1440px] mx-auto px-gutter md:px-gutter-lg flex flex-col md:flex-row items-center justify-between gap-space-md font-['Poppins']">
+            <!-- Filter Pills Scroll -->
+            <div class="w-full md:w-auto overflow-x-auto py-1 flex items-center gap-2 no-scrollbar" id="categoryBar">
+              <button
+                class="cat-pill active px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider transition-all bg-[#0a1e3b] text-white shadow-sm"
+                data-cat="all">
+                All Valves (10)
+              </button>
+              <button
+                class="cat-pill px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider text-slate-700 bg-slate-100 hover:bg-slate-200 hover:text-slate-900 transition-all"
+                data-cat="ball">
+                Ball Valves
+              </button>
+              <button
+                class="cat-pill px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider text-slate-700 bg-slate-100 hover:bg-slate-200 hover:text-slate-900 transition-all"
+                data-cat="gate">
+                Gate Valves
+              </button>
+              <button
+                class="cat-pill px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider text-slate-700 bg-slate-100 hover:bg-slate-200 hover:text-slate-900 transition-all"
+                data-cat="globe">
+                Globe Valves
+              </button>
+              <button
+                class="cat-pill px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider text-slate-700 bg-slate-100 hover:bg-slate-200 hover:text-slate-900 transition-all"
+                data-cat="check">
+                Check Valves
+              </button>
+              <button
+                class="cat-pill px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider text-slate-700 bg-slate-100 hover:bg-slate-200 hover:text-slate-900 transition-all"
+                data-cat="butterfly">
+                Butterfly Valves
+              </button>
+              <button
+                class="cat-pill px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider text-slate-700 bg-slate-100 hover:bg-slate-200 hover:text-slate-900 transition-all"
+                data-cat="forged-strainer">
+                Forged &amp; Strainers
+              </button>
+            </div>
+            <!-- Quick Search & Download CTA -->
+            <div class="flex items-center gap-space-sm w-full md:w-auto shrink-0 justify-end">
+              <div class="relative w-full sm:w-64">
+                <span class="material-symbols-outlined absolute left-3 top-2.5 text-slate-400 text-[18px]">search</span>
+                <input
+                  class="w-full bg-white border border-slate-300 pl-9 pr-3 py-1.5 rounded text-xs text-slate-800 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-500/20 focus:border-amber-500 transition-all"
+                  id="valveSearch" placeholder="Search spec, rating, code..." type="text" />
+              </div>
+              <button
+                class="px-3 py-1.5 rounded bg-slate-100 border border-slate-200 hover:bg-slate-200 text-slate-800 text-xs uppercase font-bold tracking-wider flex items-center gap-1.5 shrink-0 transition-colors"
+                onclick="downloadAllSpecs()">
+                <span class="material-symbols-outlined text-[16px] text-amber-600">file_download</span>
+                <span class="hidden sm:inline">Spec Sheets</span>
+              </button>
+            </div>
+          </div>
+        </section>
+        <!-- Comprehensive Product Grid -->
+        <section class="max-w-[1440px] mx-auto px-gutter md:px-gutter-lg py-space-xl font-['Poppins']">
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-space-md"
+            id="valveCardContainer">
+            <!-- Product 1: Floating Ball Valve -->
+            <div
+              class="valve-card group bg-white hover:bg-white border border-slate-200 rounded-xl p-space-md flex flex-col justify-between transition-all duration-300 shadow-sm hover:-translate-y-1 hover:shadow-xl hover:border-slate-300"
+              data-category="ball" data-materials="WCB, CF8M, Duplex, Inconel" data-name="Floating Ball Valve"
+              data-rating="150-2500" data-size="1/2 to 10" data-standards="API 6D, ASME B16.34, ISO 14313">
+              <div>
+                <div class="flex items-center justify-between mb-space-xs">
+                  <span
+                    class="px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-amber-50 text-amber-700 border border-amber-200/60">Ball
+                    Valve</span>
+                  <span class="text-[11px] font-mono text-slate-400">SK-FB-101</span>
+                </div>
+                <div
+                  class="relative w-full h-48 rounded-lg overflow-hidden bg-slate-900 flex items-center justify-center p-3 mb-space-sm group-hover:bg-slate-950 transition-colors">
+                  <img
+                    class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300"
+                    data-alt="Floating Ball Valve cast steel industrial heavy pipeline component painted industrial blue with stainless steel trunnion ball mechanism on high contrast dark industrial studio background"
+                    src="assets/images/products/floating-ball-valve.jpg" />
+                  <span
+                    class="absolute bottom-2 right-2 text-[10px] font-semibold tracking-wider px-1.5 py-0.5 rounded bg-slate-900/90 text-slate-200">Class
+                    150 - 2500</span>
+                </div>
+                <h3
+                  class="font-['Space_Grotesk'] text-headline-sm text-[#0a1e3b] font-bold group-hover:text-amber-600 transition-colors">
+                  Floating Ball Valve</h3>
+                <p class="text-xs text-slate-600 mt-1 line-clamp-2">Precision engineered two-piece and three-piece split
+                  body floating ball design providing high-tightness shutoff for gas &amp; liquid service.</p>
+                <div class="mt-space-sm space-y-1 text-xs">
+                  <div class="flex justify-between py-1 bg-slate-50 px-2 rounded border border-slate-100">
+                    <span class="text-slate-500">Size Range</span>
+                    <span class="text-slate-800 font-semibold">1/2" to 10" (DN15 - DN250)</span>
+                  </div>
+                  <div class="flex justify-between py-1 px-2">
+                    <span class="text-slate-500">Material Scope</span>
+                    <span class="text-amber-700 font-semibold">WCB, CF8M, Duplex, Inconel</span>
+                  </div>
+                  <div class="flex justify-between py-1 bg-slate-50 px-2 rounded border border-slate-100">
+                    <span class="text-slate-500">Standard Compliance</span>
+                    <span class="text-slate-800 font-mono text-[11px] font-medium">API 6D / ASME B16.34</span>
+                  </div>
+                </div>
+              </div>
+              <div class="pt-space-md flex items-center gap-space-xs">
+                <button
+                  class="flex-1 py-2 px-2 rounded bg-slate-100 hover:bg-slate-200 border border-slate-200 text-xs font-semibold text-slate-700 hover:text-slate-900 transition-all text-center"
+                  onclick="openSpecDetail('Floating Ball Valve', 'BALL VALVE', 'Class 150-2500', '1/2&quot; to 10&quot;', 'WCB, CF8M, Duplex, Inconel', 'Precision engineered two-piece and three-piece split body design with anti-static device, blowout-proof stem, fire-safe certified ISO 10497.', 'Hydrostatic shell test 1.5x PN; low pressure gas seat test at 6 bar.')">
+                  View Specs
+                </button>
+                <button
+                  class="py-2 px-3 rounded bg-amber-500 text-slate-950 hover:bg-amber-400 text-xs font-bold uppercase transition-all shadow-[0_2px_8px_rgba(217,119,6,0.2)]"
+                  onclick="requestValveQuote('Floating Ball Valve', 'SK-FB-101')">
+                  Quote
+                </button>
+              </div>
+            </div>
+            <!-- Product 2: Through Conduit Slab Gate Valve -->
+            <div
+              class="valve-card group bg-white hover:bg-white border border-slate-200 rounded-xl p-space-md flex flex-col justify-between transition-all duration-300 shadow-sm hover:-translate-y-1 hover:shadow-xl hover:border-slate-300"
+              data-category="gate" data-materials="WCB, LCB, WC6, CF8M" data-name="Through Conduit Slab Gate Valve"
+              data-rating="150-1500" data-size="2 to 48" data-standards="API 6D, ASME B16.34">
+              <div>
+                <div class="flex items-center justify-between mb-space-xs">
+                  <span
+                    class="px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-amber-50 text-amber-700 border border-amber-200/60">Slab
+                    Gate Valve</span>
+                  <span class="text-[11px] font-mono text-slate-400">SK-SG-202</span>
+                </div>
+                <div
+                  class="relative w-full h-48 rounded-lg overflow-hidden bg-slate-900 flex items-center justify-center p-3 mb-space-sm group-hover:bg-slate-950 transition-colors">
+                  <img
+                    class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300"
+                    data-alt="Through Conduit Slab Gate Valve heavy duty pipeline gate valve with circular bore handwheel and metallic finish isolated against midnight navy technological background"
+                    src="assets/images/products/through-conduit-slab-gate.jpg" />
+                  <span
+                    class="absolute bottom-2 right-2 text-[10px] font-semibold tracking-wider px-1.5 py-0.5 rounded bg-slate-900/90 text-slate-200">Class
+                    150 - 1500</span>
+                </div>
+                <h3
+                  class="font-['Space_Grotesk'] text-headline-sm text-[#0a1e3b] font-bold group-hover:text-amber-600 transition-colors">
+                  Through Conduit Slab Gate</h3>
+                <p class="text-xs text-slate-600 mt-1 line-clamp-2">Full bore piggable design with double block and
+                  bleed (DBB) capabilities for oil &amp; natural gas long-distance mainlines.</p>
+                <div class="mt-space-sm space-y-1 text-xs">
+                  <div class="flex justify-between py-1 bg-slate-50 px-2 rounded border border-slate-100">
+                    <span class="text-slate-500">Size Range</span>
+                    <span class="text-slate-800 font-semibold">2" to 48" (DN50 - DN1200)</span>
+                  </div>
+                  <div class="flex justify-between py-1 px-2">
+                    <span class="text-slate-500">Design Type</span>
+                    <span class="text-amber-700 font-semibold">Full Bore Piggable / DBB</span>
+                  </div>
+                  <div class="flex justify-between py-1 bg-slate-50 px-2 rounded border border-slate-100">
+                    <span class="text-slate-500">Standard Compliance</span>
+                    <span class="text-slate-800 font-mono text-[11px] font-medium">API 6D / NACE MR0175</span>
+                  </div>
+                </div>
+              </div>
+              <div class="pt-space-md flex items-center gap-space-xs">
+                <button
+                  class="flex-1 py-2 px-2 rounded bg-slate-100 hover:bg-slate-200 border border-slate-200 text-xs font-semibold text-slate-700 hover:text-slate-900 transition-all text-center"
+                  onclick="openSpecDetail('Through Conduit Slab Gate Valve', 'GATE VALVE', 'Class 150-1500', '2&quot; to 48&quot;', 'WCB, LCC, WC9, Monel, Hastelloy', 'Full bore conduit gate, parallel solid slab or expanding gate, emergency sealant injection system, fire safe graphite packing.', 'Seat leakage Rate A (zero bubble rate per ISO 5208).')">
+                  View Specs
+                </button>
+                <button
+                  class="py-2 px-3 rounded bg-amber-500 text-slate-950 hover:bg-amber-400 text-xs font-bold uppercase transition-all shadow-[0_2px_8px_rgba(217,119,6,0.2)]"
+                  onclick="requestValveQuote('Through Conduit Slab Gate Valve', 'SK-SG-202')">
+                  Quote
+                </button>
+              </div>
+            </div>
+            <!-- Product 3: Pressure Seal Gate Valve -->
+            <div
+              class="valve-card group bg-white hover:bg-white border border-slate-200 rounded-xl p-space-md flex flex-col justify-between transition-all duration-300 shadow-sm hover:-translate-y-1 hover:shadow-xl hover:border-slate-300"
+              data-category="gate" data-materials="WC6, WC9, C12A, F91" data-name="Pressure Seal Gate Valve"
+              data-rating="900-4500" data-size="2 to 24" data-standards="ASME B16.34, API 600">
+              <div>
+                <div class="flex items-center justify-between mb-space-xs">
+                  <span
+                    class="px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-amber-50 text-amber-700 border border-amber-200/60">Gate
+                    Valve</span>
+                  <span class="text-[11px] font-mono text-slate-400">SK-PS-303</span>
+                </div>
+                <div
+                  class="relative w-full h-48 rounded-lg overflow-hidden bg-slate-900 flex items-center justify-center p-3 mb-space-sm group-hover:bg-slate-950 transition-colors">
+                  <img
+                    class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300"
+                    data-alt="Pressure Seal Gate Valve ultra high pressure forged chrome moly body engineered for superheated steam power generation plants"
+                    src="assets/images/products/pressure-seal-gate-valve.jpg" />
+                  <span
+                    class="absolute bottom-2 right-2 text-[10px] font-semibold tracking-wider px-1.5 py-0.5 rounded bg-slate-900/90 text-slate-200">Class
+                    900 - 4500</span>
+                </div>
+                <h3
+                  class="font-['Space_Grotesk'] text-headline-sm text-[#0a1e3b] font-bold group-hover:text-amber-600 transition-colors">
+                  Pressure Seal Gate Valve</h3>
+                <p class="text-xs text-slate-600 mt-1 line-clamp-2">Engineered specifically for extreme thermal cycling
+                  and high-pressure steam boiler feedwater isolation in thermal power stations.</p>
+                <div class="mt-space-sm space-y-1 text-xs">
+                  <div class="flex justify-between py-1 bg-slate-50 px-2 rounded border border-slate-100">
+                    <span class="text-slate-500">Size Range</span>
+                    <span class="text-slate-800 font-semibold">2" to 24" (DN50 - DN600)</span>
+                  </div>
+                  <div class="flex justify-between py-1 px-2">
+                    <span class="text-slate-500">Service</span>
+                    <span class="text-amber-700 font-semibold">Supercritical Steam / Feedwater</span>
+                  </div>
+                  <div class="flex justify-between py-1 bg-slate-50 px-2 rounded border border-slate-100">
+                    <span class="text-slate-500">Alloy Body</span>
+                    <span class="text-slate-800 font-mono text-[11px] font-medium">WC6 / WC9 / C12A (P91)</span>
+                  </div>
+                </div>
+              </div>
+              <div class="pt-space-md flex items-center gap-space-xs">
+                <button
+                  class="flex-1 py-2 px-2 rounded bg-slate-100 hover:bg-slate-200 border border-slate-200 text-xs font-semibold text-slate-700 hover:text-slate-900 transition-all text-center"
+                  onclick="openSpecDetail('Pressure Seal Gate Valve', 'GATE VALVE', 'Class 900-4500', '2&quot; to 24&quot;', 'ASTM A217 WC6, WC9, C12A, Forged F91', 'Pressure energized bonnet seal gasket, flexible wedge or split wedge mechanism, stellite hardfaced overlay on seats.', 'Class 4500 hydrostatic shell test at 11,250 psi.')">
+                  View Specs
+                </button>
+                <button
+                  class="py-2 px-3 rounded bg-amber-500 text-slate-950 hover:bg-amber-400 text-xs font-bold uppercase transition-all shadow-[0_2px_8px_rgba(217,119,6,0.2)]"
+                  onclick="requestValveQuote('Pressure Seal Gate Valve', 'SK-PS-303')">
+                  Quote
+                </button>
+              </div>
+            </div>
+            <!-- Product 4: Globe Valve -->
+            <div
+              class="valve-card group bg-white hover:bg-white border border-slate-200 rounded-xl p-space-md flex flex-col justify-between transition-all duration-300 shadow-sm hover:-translate-y-1 hover:shadow-xl hover:border-slate-300"
+              data-category="globe" data-materials="WCB, CF8M, CF3M" data-name="Cast Steel Globe Valve"
+              data-rating="150-1500" data-size="2 to 16" data-standards="BS 1873, ASME B16.34">
+              <div>
+                <div class="flex items-center justify-between mb-space-xs">
+                  <span
+                    class="px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-amber-50 text-amber-700 border border-amber-200/60">Globe
+                    Valve</span>
+                  <span class="text-[11px] font-mono text-slate-400">SK-GL-404</span>
+                </div>
+                <div
+                  class="relative w-full h-48 rounded-lg overflow-hidden bg-slate-900 flex items-center justify-center p-3 mb-space-sm group-hover:bg-slate-950 transition-colors">
+                  <img
+                    class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300"
+                    data-alt="Cast Steel Globe Valve with outside screw and yoke OS and Y construction, handwheel top mounted, precise industrial finish"
+                    src="assets/images/products/industrial-globe-valve.jpg" />
+                  <span
+                    class="absolute bottom-2 right-2 text-[10px] font-semibold tracking-wider px-1.5 py-0.5 rounded bg-slate-900/90 text-slate-200">Class
+                    150 - 1500</span>
+                </div>
+                <h3
+                  class="font-['Space_Grotesk'] text-headline-sm text-[#0a1e3b] font-bold group-hover:text-amber-600 transition-colors">
+                  Industrial Globe Valve</h3>
+                <p class="text-xs text-slate-600 mt-1 line-clamp-2">Ideal for throttling and precise flow regulation
+                  with bolted bonnet, outside screw &amp; yoke (OS&amp;Y), and rising stem design.</p>
+                <div class="mt-space-sm space-y-1 text-xs">
+                  <div class="flex justify-between py-1 bg-slate-50 px-2 rounded border border-slate-100">
+                    <span class="text-slate-500">Size Range</span>
+                    <span class="text-slate-800 font-semibold">2" to 16" (DN50 - DN400)</span>
+                  </div>
+                  <div class="flex justify-between py-1 px-2">
+                    <span class="text-slate-500">Disc Options</span>
+                    <span class="text-amber-700 font-semibold">Plug, Parabolic, Needle Disc</span>
+                  </div>
+                  <div class="flex justify-between py-1 bg-slate-50 px-2 rounded border border-slate-100">
+                    <span class="text-slate-500">Construction</span>
+                    <span class="text-slate-800 font-mono text-[11px] font-medium">Bolted Bonnet / OS&amp;Y</span>
+                  </div>
+                </div>
+              </div>
+              <div class="pt-space-md flex items-center gap-space-xs">
+                <button
+                  class="flex-1 py-2 px-2 rounded bg-slate-100 hover:bg-slate-200 border border-slate-200 text-xs font-semibold text-slate-700 hover:text-slate-900 transition-all text-center"
+                  onclick="openSpecDetail('Industrial Globe Valve', 'GLOBE VALVE', 'Class 150-1500', '2&quot; to 16&quot;', 'A216 WCB, A351 CF8M, Monel, Bronze', 'Precision contour micro-throttling plugs with integral cobalt-base hardfaced seats and zero-stem backlash gearing options.', 'BS 1873, API 623 and EN 12516.')">
+                  View Specs
+                </button>
+                <button
+                  class="py-2 px-3 rounded bg-amber-500 text-slate-950 hover:bg-amber-400 text-xs font-bold uppercase transition-all shadow-[0_2px_8px_rgba(217,119,6,0.2)]"
+                  onclick="requestValveQuote('Industrial Globe Valve', 'SK-GL-404')">
+                  Quote
+                </button>
+              </div>
+            </div>
+            <!-- Product 5: Swing Check Valve -->
+            <div
+              class="valve-card group bg-white hover:bg-white border border-slate-200 rounded-xl p-space-md flex flex-col justify-between transition-all duration-300 shadow-sm hover:-translate-y-1 hover:shadow-xl hover:border-slate-300"
+              data-category="check" data-materials="WCB, LCB, CF8M, C12" data-name="Swing Check Valve"
+              data-rating="150-2500" data-size="2 to 36" data-standards="API 6D, BS 1868">
+              <div>
+                <div class="flex items-center justify-between mb-space-xs">
+                  <span
+                    class="px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-amber-50 text-amber-700 border border-amber-200/60">Check
+                    Valve</span>
+                  <span class="text-[11px] font-mono text-outline">SK-CK-505</span>
+                </div>
+                <div
+                  class="relative w-full h-48 rounded-lg overflow-hidden bg-slate-900 flex items-center justify-center p-3 mb-space-sm group-hover:bg-slate-950 transition-colors">
+                  <img
+                    class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300"
+                    data-alt="Heavy industrial swing check valve with flanged ends in dark navy industrial rendering with clean mechanical cross section"
+                    src="assets/images/products/swing-check-valve.jpg" />
+                  <span
+                    class="absolute bottom-2 right-2 text-[10px] font-semibold tracking-wider px-1.5 py-0.5 rounded bg-slate-900/90 text-slate-200">Class
+                    150 - 2500</span>
+                </div>
+                <h3
+                  class="font-['Space_Grotesk'] text-headline-sm text-[#0a1e3b] font-bold group-hover:text-amber-600 transition-colors">
+                  Swing Check Valve</h3>
+                <p class="text-xs text-slate-600 mt-1 line-clamp-2">Rapid automatic backflow prevention with low
+                  pressure drop geometry and optional non-slam hydraulic dashpot dampener.</p>
+                <div class="mt-space-sm space-y-1 text-xs">
+                  <div class="flex justify-between py-1 bg-slate-50 px-2 rounded border border-slate-100">
+                    <span class="text-slate-500">Size Range</span>
+                    <span class="text-slate-800 font-semibold">2" to 36" (DN50 - DN900)</span>
+                  </div>
+                  <div class="flex justify-between py-1 px-2">
+                    <span class="text-slate-500">Hinge Mechanism</span>
+                    <span class="text-amber-700 font-semibold">Internal Pin / External Counterweight</span>
+                  </div>
+                  <div class="flex justify-between py-1 bg-slate-50 px-2 rounded border border-slate-100">
+                    <span class="text-slate-500">Standards</span>
+                    <span class="text-slate-800 font-mono text-[11px] font-medium">API 6D / BS 1868</span>
+                  </div>
+                </div>
+              </div>
+              <div class="pt-space-md flex items-center gap-space-xs">
+                <button
+                  class="flex-1 py-2 px-2 rounded bg-slate-100 hover:bg-slate-200 border border-slate-200 text-xs font-semibold text-slate-700 hover:text-slate-900 transition-all text-center"
+                  onclick="openSpecDetail('Swing Check Valve', 'CHECK VALVE', 'Class 150-2500', '2&quot; to 36&quot;', 'A216 WCB, A352 LCB, A351 CF8M', 'Self-aligning disc on replaceable seat ring, optional hydraulic damper cylinder to prevent water hammer on fast pressure reversal.', 'API 598 testing certified.')">
+                  View Specs
+                </button>
+                <button
+                  class="py-2 px-3 rounded bg-amber-500 text-slate-950 hover:bg-amber-400 text-xs font-bold uppercase transition-all shadow-[0_2px_8px_rgba(217,119,6,0.2)]"
+                  onclick="requestValveQuote('Swing Check Valve', 'SK-CK-505')">
+                  Quote
+                </button>
+              </div>
+            </div>
+            <!-- Product 6: Forged Steel Gate Valve -->
+            <div
+              class="valve-card group bg-white hover:bg-white border border-slate-200 rounded-xl p-space-md flex flex-col justify-between transition-all duration-300 shadow-sm hover:-translate-y-1 hover:shadow-xl hover:border-slate-300"
+              data-category="forged-strainer" data-materials="A105, F316, F11, F22" data-name="Forged Steel Gate Valve"
+              data-rating="800-2500" data-size="1/2 to 2" data-standards="API 602, ASME B16.34">
+              <div>
+                <div class="flex items-center justify-between mb-space-xs">
+                  <span
+                    class="px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-amber-50 text-amber-700 border border-amber-200/60">Forged
+                    Steel</span>
+                  <span class="text-[11px] font-mono text-slate-400">SK-FS-606</span>
+                </div>
+                <div
+                  class="relative w-full h-48 rounded-lg overflow-hidden bg-slate-900 flex items-center justify-center p-3 mb-space-sm group-hover:bg-slate-950 transition-colors">
+                  <img
+                    class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300"
+                    data-alt="High pressure forged steel gate valve forged from solid carbon steel billet with polished stem and socket weld ends"
+                    src="assets/images/products/forged-steel-gate-valve.jpg" />
+                  <span
+                    class="absolute bottom-2 right-2 text-[10px] font-semibold tracking-wider px-1.5 py-0.5 rounded bg-slate-900/90 text-slate-200">Class
+                    800 - 2500</span>
+                </div>
+                <h3
+                  class="font-['Space_Grotesk'] text-headline-sm text-[#0a1e3b] font-bold group-hover:text-amber-600 transition-colors">
+                  Forged Steel Gate Valve</h3>
+                <p class="text-xs text-slate-600 mt-1 line-clamp-2">Ultra-compact, grain-oriented forged A105/F316 body
+                  for severe chemical lines, socket weld (SW) and NPT threaded connections.</p>
+                <div class="mt-space-sm space-y-1 text-xs">
+                  <div class="flex justify-between py-1 bg-slate-50 px-2 rounded border border-slate-100">
+                    <span class="text-slate-500">Size Range</span>
+                    <span class="text-slate-800 font-semibold">1/2" to 2" (DN15 - DN50)</span>
+                  </div>
+                  <div class="flex justify-between py-1 px-2">
+                    <span class="text-slate-500">End Connections</span>
+                    <span class="text-amber-700 font-semibold">Socket Weld / NPT / Flanged</span>
+                  </div>
+                  <div class="flex justify-between py-1 bg-slate-50 px-2 rounded border border-slate-100">
+                    <span class="text-slate-500">Standard</span>
+                    <span class="text-slate-800 font-mono text-[11px] font-medium">API 602 / ASME B16.11</span>
+                  </div>
+                </div>
+              </div>
+              <div class="pt-space-md flex items-center gap-space-xs">
+                <button
+                  class="flex-1 py-2 px-2 rounded bg-slate-100 hover:bg-slate-200 border border-slate-200 text-xs font-semibold text-slate-700 hover:text-slate-900 transition-all text-center"
+                  onclick="openSpecDetail('Forged Steel Gate Valve', 'FORGED STEEL VALVE', 'Class 800-2500', '1/2&quot; to 2&quot;', 'ASTM A105N, A182 F316L, F11, F22, F51', 'Integral backseat, spiral wound 316+graphite gasket or welded bonnet construction for fugitive emission prevention.', 'ISO 15848-1 AH.')">
+                  View Specs
+                </button>
+                <button
+                  class="py-2 px-3 rounded bg-amber-500 text-slate-950 hover:bg-amber-400 text-xs font-bold uppercase transition-all shadow-[0_2px_8px_rgba(217,119,6,0.2)]"
+                  onclick="requestValveQuote('Forged Steel Gate Valve', 'SK-FS-606')">
+                  Quote
+                </button>
+              </div>
+            </div>
+            <!-- Product 7: Triple Offset Butterfly Valve -->
+            <div
+              class="valve-card group bg-white hover:bg-white border border-slate-200 rounded-xl p-space-md flex flex-col justify-between transition-all duration-300 shadow-sm hover:-translate-y-1 hover:shadow-xl hover:border-slate-300"
+              data-category="butterfly" data-materials="WCB, CF8M, Duplex, Monel"
+              data-name="Triple Offset Butterfly Valve" data-rating="150-900" data-size="3 to 72"
+              data-standards="API 609, ASME B16.34">
+              <div>
+                <div class="flex items-center justify-between mb-space-xs">
+                  <span
+                    class="px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-amber-50 text-amber-700 border border-amber-200/60">Butterfly
+                    Valve</span>
+                  <span class="text-[11px] font-mono text-slate-400">SK-BF-707</span>
+                </div>
+                <div
+                  class="relative w-full h-48 rounded-lg overflow-hidden bg-slate-900 flex items-center justify-center p-3 mb-space-sm group-hover:bg-slate-950 transition-colors">
+                  <img
+                    class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300"
+                    data-alt="Triple offset metallic butterfly valve showing lamellar stainless steel seal ring disc and precision machined seat geometry"
+                    src="assets/images/products/triple-offset-butterfly-valve.jpg" />
+                  <span
+                    class="absolute bottom-2 right-2 text-[10px] font-semibold tracking-wider px-1.5 py-0.5 rounded bg-slate-900/90 text-slate-200">Class
+                    150 - 900</span>
+                </div>
+                <h3
+                  class="font-['Space_Grotesk'] text-headline-sm text-[#0a1e3b] font-bold group-hover:text-amber-600 transition-colors">
+                  Triple Offset Butterfly Valve</h3>
+                <p class="text-xs text-slate-600 mt-1 line-clamp-2">Zero-leakage bidirectional metal-to-metal seating
+                  designed for cryogenic LNG, high-temperature furnace gases, and offshore manifolds.</p>
+                <div class="mt-space-sm space-y-1 text-xs">
+                  <div class="flex justify-between py-1 bg-slate-50 px-2 rounded border border-slate-100">
+                    <span class="text-slate-500">Size Range</span>
+                    <span class="text-slate-800 font-semibold">3" to 72" (DN80 - DN1800)</span>
+                  </div>
+                  <div class="flex justify-between py-1 px-2">
+                    <span class="text-slate-500">Seat Type</span>
+                    <span class="text-amber-700 font-semibold">Laminated SS / Solid Stellite</span>
+                  </div>
+                  <div class="flex justify-between py-1 bg-slate-50 px-2 rounded border border-slate-100">
+                    <span class="text-slate-500">Standard</span>
+                    <span class="text-slate-800 font-mono text-[11px] font-medium">API 609 Cat B / Firesafe API
+                      607</span>
+                  </div>
+                </div>
+              </div>
+              <div class="pt-space-md flex items-center gap-space-xs">
+                <button
+                  class="flex-1 py-2 px-2 rounded bg-slate-100 hover:bg-slate-200 border border-slate-200 text-xs font-semibold text-slate-700 hover:text-slate-900 transition-all text-center"
+                  onclick="openSpecDetail('Triple Offset Butterfly Valve', 'BUTTERFLY VALVE', 'Class 150-900', '3&quot; to 72&quot;', 'WCB, CF8M, Titanium Gr2, 254SMO', 'Non-rubbing 90-degree rotary action with third offset conical angle ensuring zero-friction engagement and low operating torque.', 'Firesafe API 607 and ISO 10497.')">
+                  View Specs
+                </button>
+                <button
+                  class="py-2 px-3 rounded bg-amber-500 text-slate-950 hover:bg-amber-400 text-xs font-bold uppercase transition-all shadow-[0_2px_8px_rgba(217,119,6,0.2)]"
+                  onclick="requestValveQuote('Triple Offset Butterfly Valve', 'SK-BF-707')">
+                  Quote
+                </button>
+              </div>
+            </div>
+            <!-- Product 8: Y-Strainer -->
+            <div
+              class="valve-card group bg-white hover:bg-white border border-slate-200 rounded-xl p-space-md flex flex-col justify-between transition-all duration-300 shadow-sm hover:-translate-y-1 hover:shadow-xl hover:border-slate-300"
+              data-category="forged-strainer" data-materials="WCB, CF8M, Ductile Iron" data-name="Industrial Y-Strainer"
+              data-rating="150-1500" data-size="1/2 to 24" data-standards="ASME B16.34, EN 558">
+              <div>
+                <div class="flex items-center justify-between mb-space-xs">
+                  <span
+                    class="px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-amber-50 text-amber-700 border border-amber-200/60">Strainer</span>
+                  <span class="text-[11px] font-mono text-slate-400">SK-YS-808</span>
+                </div>
+                <div
+                  class="relative w-full h-48 rounded-lg overflow-hidden bg-slate-900 flex items-center justify-center p-3 mb-space-sm group-hover:bg-slate-950 transition-colors">
+                  <img
+                    class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300"
+                    data-alt="Cast steel Y strainer valve body with drain blow-off plug and internal cylindrical perforated wire mesh screen displayed on technical render"
+                    src="assets/images/products/heavy-duty-y-strainer.jpg" />
+                  <span
+                    class="absolute bottom-2 right-2 text-[10px] font-semibold tracking-wider px-1.5 py-0.5 rounded bg-slate-900/90 text-slate-200">Class
+                    150 - 1500</span>
+                </div>
+                <h3
+                  class="font-['Space_Grotesk'] text-headline-sm text-[#0a1e3b] font-bold group-hover:text-amber-600 transition-colors">
+                  Heavy Duty Y-Strainer</h3>
+                <p class="text-xs text-slate-600 mt-1 line-clamp-2">Continuous mechanical debris and scale protection
+                  for downstream pumps, meters, and turbine regulation assemblies.</p>
+                <div class="mt-space-sm space-y-1 text-xs">
+                  <div class="flex justify-between py-1 bg-slate-50 px-2 rounded border border-slate-100">
+                    <span class="text-slate-500">Size Range</span>
+                    <span class="text-slate-800 font-semibold">1/2" to 24" (DN15 - DN600)</span>
+                  </div>
+                  <div class="flex justify-between py-1 px-2">
+                    <span class="text-slate-500">Screen Mesh</span>
+                    <span class="text-amber-700 font-semibold">20 to 200 Mesh / Perforated SS316</span>
+                  </div>
+                  <div class="flex justify-between py-1 bg-slate-50 px-2 rounded border border-slate-100">
+                    <span class="text-slate-500">Drain Port</span>
+                    <span class="text-slate-800 font-mono text-[11px] font-medium">NPT Blow-off Connection</span>
+                  </div>
+                </div>
+              </div>
+              <div class="pt-space-md flex items-center gap-space-xs">
+                <button
+                  class="flex-1 py-2 px-2 rounded bg-slate-100 hover:bg-slate-200 border border-slate-200 text-xs font-semibold text-slate-700 hover:text-slate-900 transition-all text-center"
+                  onclick="openSpecDetail('Heavy Duty Y-Strainer', 'STRAINER', 'Class 150-1500', '1/2&quot; to 24&quot;', 'ASTM A216 WCB, CF8M, Duplex SS', 'Precision reinforced basket cage with laser perforated filter mesh. Includes inline external drain plug for flush-cleaning.', 'Hydrostatic shell test 1.5x rating.')">
+                  View Specs
+                </button>
+                <button
+                  class="py-2 px-3 rounded bg-amber-500 text-slate-950 hover:bg-amber-400 text-xs font-bold uppercase transition-all shadow-[0_2px_8px_rgba(217,119,6,0.2)]"
+                  onclick="requestValveQuote('Heavy Duty Y-Strainer', 'SK-YS-808')">
+                  Quote
+                </button>
+              </div>
+            </div>
+            <!-- Product 9: Trunnion Mounted Ball Valve -->
+            <div
+              class="valve-card group bg-white hover:bg-white border border-slate-200 rounded-xl p-space-md flex flex-col justify-between transition-all duration-300 shadow-sm hover:-translate-y-1 hover:shadow-xl hover:border-slate-300"
+              data-category="ball" data-materials="A105, LF2, F316, Super Duplex"
+              data-name="Trunnion Mounted Ball Valve" data-rating="150-2500" data-size="2 to 56"
+              data-standards="API 6D, ISO 14313">
+              <div>
+                <div class="flex items-center justify-between mb-space-xs">
+                  <span
+                    class="px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-amber-50 text-amber-700 border border-amber-200/60">Ball
+                    Valve</span>
+                  <span class="text-[11px] font-mono text-slate-400">SK-TB-909</span>
+                </div>
+                <div
+                  class="relative w-full h-48 rounded-lg overflow-hidden bg-slate-900 flex items-center justify-center p-3 mb-space-sm group-hover:bg-slate-950 transition-colors">
+                  <img
+                    class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300"
+                    data-alt="Heavy trunnion mounted pipeline ball valve with worm gear actuator mounted on top, polished metallic finish on deep blue gradient backdrop"
+                    src="assets/images/products/trunnion-mounted-ball-valve.jpg" />
+                  <span
+                    class="absolute bottom-2 right-2 text-[10px] font-semibold tracking-wider px-1.5 py-0.5 rounded bg-slate-900/90 text-slate-200">Class
+                    150 - 2500</span>
+                </div>
+                <h3
+                  class="font-['Space_Grotesk'] text-headline-sm text-[#0a1e3b] font-bold group-hover:text-amber-600 transition-colors">
+                  Trunnion Mounted Ball Valve</h3>
+                <p class="text-xs text-slate-600 mt-1 line-clamp-2">Engineered for extreme high-pressure upstream oil
+                  &amp; gas trunk pipelines with mechanical upper and lower trunnion plates.</p>
+                <div class="mt-space-sm space-y-1 text-xs">
+                  <div class="flex justify-between py-1 bg-slate-50 px-2 rounded border border-slate-100">
+                    <span class="text-slate-500">Size Range</span>
+                    <span class="text-slate-800 font-semibold">2" to 56" (DN50 - DN1400)</span>
+                  </div>
+                  <div class="flex justify-between py-1 px-2">
+                    <span class="text-slate-500">Construction</span>
+                    <span class="text-amber-700 font-semibold">3-Piece Forged Steel / Welded</span>
+                  </div>
+                  <div class="flex justify-between py-1 bg-slate-50 px-2 rounded border border-slate-100">
+                    <span class="text-slate-500">Certification</span>
+                    <span class="text-slate-800 font-mono text-[11px] font-medium">API 6D / SIL-3 Ready</span>
+                  </div>
+                </div>
+              </div>
+              <div class="pt-space-md flex items-center gap-space-xs">
+                <button
+                  class="flex-1 py-2 px-2 rounded bg-slate-100 hover:bg-slate-200 border border-slate-200 text-xs font-semibold text-slate-700 hover:text-slate-900 transition-all text-center"
+                  onclick="openSpecDetail('Trunnion Mounted Ball Valve', 'BALL VALVE', 'Class 150-2500', '2&quot; to 56&quot;', 'A105N, A350 LF2, F51, F55, Inconel cladding', 'Spring energized floating seats with double piston effect (DPE) isolation. DBB automatic cavity relief and emergency sealant injection.', 'Firesafe API 6FA and API 607.')">
+                  View Specs
+                </button>
+                <button
+                  class="py-2 px-3 rounded bg-amber-500 text-slate-950 hover:bg-amber-400 text-xs font-bold uppercase transition-all shadow-[0_2px_8px_rgba(217,119,6,0.2)]"
+                  onclick="requestValveQuote('Trunnion Mounted Ball Valve', 'SK-TB-909')">
+                  Quote
+                </button>
+              </div>
+            </div>
+            <!-- Product 10: Dual Plate Check Valve -->
+            <div
+              class="valve-card group bg-white hover:bg-white border border-slate-200 rounded-xl p-space-md flex flex-col justify-between transition-all duration-300 shadow-sm hover:-translate-y-1 hover:shadow-xl hover:border-slate-300"
+              data-category="check" data-materials="WCB, CF8M, Aluminium Bronze" data-name="Dual Plate Check Valve"
+              data-rating="150-1500" data-size="2 to 48" data-standards="API 594, ASME B16.34">
+              <div>
+                <div class="flex items-center justify-between mb-space-xs">
+                  <span
+                    class="px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-amber-50 text-amber-700 border border-amber-200/60">Check
+                    Valve</span>
+                  <span class="text-[11px] font-mono text-slate-400">SK-DP-010</span>
+                </div>
+                <div
+                  class="relative w-full h-48 rounded-lg overflow-hidden bg-slate-900 flex items-center justify-center p-3 mb-space-sm group-hover:bg-slate-950 transition-colors">
+                  <img
+                    class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300"
+                    data-alt="Compact dual plate wafer check valve with twin hinged disc plates and torsion spring in high tech industrial render"
+                    src="assets/images/products/dual-plate-check-valve.jpg" />
+                  <span
+                    class="absolute bottom-2 right-2 text-[10px] font-semibold tracking-wider px-1.5 py-0.5 rounded bg-slate-900/90 text-slate-200">Class
+                    150 - 1500</span>
+                </div>
+                <h3
+                  class="font-['Space_Grotesk'] text-headline-sm text-[#0a1e3b] font-bold group-hover:text-amber-600 transition-colors">
+                  Dual Plate Check Valve</h3>
+                <p class="text-xs text-slate-600 mt-1 line-clamp-2">Ultra-compact wafer design with torsion spring
+                  assisted rapid closing disc plates to mitigate hydraulic surge and water hammer.</p>
+                <div class="mt-space-sm space-y-1 text-xs">
+                  <div class="flex justify-between py-1 bg-slate-50 px-2 rounded border border-slate-100">
+                    <span class="text-slate-500">Size Range</span>
+                    <span class="text-slate-800 font-semibold">2" to 48" (DN50 - DN1200)</span>
+                  </div>
+                  <div class="flex justify-between py-1 px-2">
+                    <span class="text-slate-500">Body Pattern</span>
+                    <span class="text-amber-700 font-semibold">Wafer, Lugged &amp; Double Flanged</span>
+                  </div>
+                  <div class="flex justify-between py-1 bg-slate-50 px-2 rounded border border-slate-100">
+                    <span class="text-slate-500">Standard</span>
+                    <span class="text-slate-800 font-mono text-[11px] font-medium">API 594 / API 598</span>
+                  </div>
+                </div>
+              </div>
+              <div class="pt-space-md flex items-center gap-space-xs">
+                <button
+                  class="flex-1 py-2 px-2 rounded bg-slate-100 hover:bg-slate-200 border border-slate-200 text-xs font-semibold text-slate-700 hover:text-slate-900 transition-all text-center"
+                  onclick="openSpecDetail('Dual Plate Check Valve', 'CHECK VALVE', 'Class 150-1500', '2&quot; to 48&quot;', 'WCB, CF8M, Ni-Al Bronze', 'Twin butterfly disc plates with independent Inconel X-750 torsion springs, designed for horizontal and vertical-upward pipeline installations.', 'Zero water hammer dynamic closing response within 0.15s.')">
+                  View Specs
+                </button>
+                <button
+                  class="py-2 px-3 rounded bg-amber-500 text-slate-950 hover:bg-amber-400 text-xs font-bold uppercase transition-all shadow-[0_2px_8px_rgba(217,119,6,0.2)]"
+                  onclick="requestValveQuote('Dual Plate Check Valve', 'SK-DP-010')">
+                  Quote
+                </button>
+              </div>
+            </div>
+          </div>
+          <!-- Empty State for Search Filter -->
+          <div class="hidden text-center py-space-xl space-y-3" id="noResults">
+            <span class="material-symbols-outlined text-4xl text-slate-400">search_off</span>
+            <h4 class="font-['Space_Grotesk'] text-headline-sm text-slate-900">No valve configuration matches your
+              criteria</h4>
+            <p class="text-xs text-slate-500 max-w-md mx-auto">Try broadening your search term or switch back to the
+              'All Valves' category view to view our standard production series.</p>
+            <button
+              class="px-4 py-2 rounded bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs uppercase font-semibold"
+              onclick="resetFilters()">Clear Filters</button>
+          </div>
+        </section>
+        <!-- Technical Specifications Reference Table Section -->
+        <section class="w-full bg-slate-50 border-t border-slate-200 py-space-xl font-['Poppins']" id="specs-table">
+          <div class="max-w-[1440px] mx-auto px-gutter md:px-gutter-lg space-y-space-lg">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
+              <div class="space-y-1">
+                <span
+                  class="text-xs uppercase tracking-widest text-amber-700 font-bold font-['Space_Grotesk']">Manufacturing
+                  Rigor</span>
+                <h2 class="font-['Space_Grotesk'] text-headline-lg text-slate-900 font-bold">Technical Compliance &amp;
+                  Testing Matrix</h2>
+                <p class="text-xs text-slate-600 max-w-xl">Every SHAIKON valve is subjected to 100% factory hydrostatic
+                  shell testing and high/low-pressure closure inspection per API 598 before international dispatch.</p>
+              </div>
+              <div class="flex items-center gap-space-xs">
+                <span
+                  class="px-3 py-1 bg-white border border-slate-200 rounded text-xs text-amber-700 font-mono font-semibold shadow-sm">EN
+                  10204 3.1 / 3.2 MTC</span>
+                <span
+                  class="px-3 py-1 bg-white border border-slate-200 rounded text-xs text-amber-700 font-mono font-semibold shadow-sm">ASME
+                  Section IX Welder Qual</span>
+              </div>
+            </div>
+            <!-- Master Specs Table -->
+            <div class="overflow-x-auto rounded-xl bg-white border border-slate-200 shadow-md">
+              <table class="w-full text-left border-collapse text-xs">
+                <thead>
+                  <tr
+                    class="bg-slate-100 text-slate-800 text-[11px] font-['Space_Grotesk'] uppercase tracking-wider border-b border-slate-200">
+                    <th class="py-3.5 px-4 font-bold">Parameter</th>
+                    <th class="py-3.5 px-4 font-bold">Cast Carbon Steel (WCB)</th>
+                    <th class="py-3.5 px-4 font-bold">Low Temp Carbon Steel (LCB/LCC)</th>
+                    <th class="py-3.5 px-4 font-bold">Stainless Steel (CF8M/316)</th>
+                    <th class="py-3.5 px-4 font-bold">High-Alloy (Duplex / Inconel)</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 text-slate-600">
+                  <tr class="hover:bg-slate-50/80 transition-colors">
+                    <td class="py-3 px-4 font-semibold text-slate-900">Applicable Temperature Range</td>
+                    <td class="py-3 px-4">-29°C to +425°C</td>
+                    <td class="py-3 px-4">-46°C to +345°C</td>
+                    <td class="py-3 px-4">-196°C to +538°C</td>
+                    <td class="py-3 px-4">-50°C to +650°C</td>
+                  </tr>
+                  <tr class="hover:bg-slate-50/80 transition-colors">
+                    <td class="py-3 px-4 font-semibold text-slate-900">Shell Hydro Test (Class 150)</td>
+                    <td class="py-3 px-4 font-mono text-amber-700 font-semibold">31.0 bar (450 psig)</td>
+                    <td class="py-3 px-4 font-mono text-amber-700 font-semibold">30.3 bar (440 psig)</td>
+                    <td class="py-3 px-4 font-mono text-amber-700 font-semibold">29.6 bar (430 psig)</td>
+                    <td class="py-3 px-4 font-mono text-amber-700 font-semibold">34.5 bar (500 psig)</td>
+                  </tr>
+                  <tr class="hover:bg-slate-50/80 transition-colors">
+                    <td class="py-3 px-4 font-semibold text-slate-900">Shell Hydro Test (Class 300)</td>
+                    <td class="py-3 px-4 font-mono text-amber-700 font-semibold">77.5 bar (1125 psig)</td>
+                    <td class="py-3 px-4 font-mono text-amber-700 font-semibold">75.8 bar (1100 psig)</td>
+                    <td class="py-3 px-4 font-mono text-amber-700 font-semibold">74.1 bar (1075 psig)</td>
+                    <td class="py-3 px-4 font-mono text-amber-700 font-semibold">86.2 bar (1250 psig)</td>
+                  </tr>
+                  <tr class="hover:bg-slate-50/80 transition-colors">
+                    <td class="py-3 px-4 font-semibold text-slate-900">Shell Hydro Test (Class 600)</td>
+                    <td class="py-3 px-4 font-mono text-amber-700 font-semibold">155.0 bar (2250 psig)</td>
+                    <td class="py-3 px-4 font-mono text-amber-700 font-semibold">151.7 bar (2200 psig)</td>
+                    <td class="py-3 px-4 font-mono text-amber-700 font-semibold">148.2 bar (2150 psig)</td>
+                    <td class="py-3 px-4 font-mono text-amber-700 font-semibold">172.4 bar (2500 psig)</td>
+                  </tr>
+                  <tr class="hover:bg-slate-50/80 transition-colors">
+                    <td class="py-3 px-4 font-semibold text-slate-900">Shell Hydro Test (Class 1500)</td>
+                    <td class="py-3 px-4 font-mono text-amber-700 font-semibold">387.5 bar (5625 psig)</td>
+                    <td class="py-3 px-4 font-mono text-amber-700 font-semibold">379.2 bar (5500 psig)</td>
+                    <td class="py-3 px-4 font-mono text-amber-700 font-semibold">370.6 bar (5375 psig)</td>
+                    <td class="py-3 px-4 font-mono text-amber-700 font-semibold">431.0 bar (6250 psig)</td>
+                  </tr>
+                  <tr class="hover:bg-slate-50/80 transition-colors">
+                    <td class="py-3 px-4 font-semibold text-slate-900">High Pressure Seat Closure Test</td>
+                    <td class="py-3 px-4">1.1x Rated Working Pressure</td>
+                    <td class="py-3 px-4">1.1x Rated Working Pressure</td>
+                    <td class="py-3 px-4">1.1x Rated Working Pressure</td>
+                    <td class="py-3 px-4">1.1x Rated Working Pressure</td>
+                  </tr>
+                  <tr class="hover:bg-slate-50/80 transition-colors">
+                    <td class="py-3 px-4 font-semibold text-slate-900">Low Pressure Air Seat Test</td>
+                    <td class="py-3 px-4">6 bar Air / Inert Gas (Zero bubbles)</td>
+                    <td class="py-3 px-4">6 bar Air / Inert Gas (Zero bubbles)</td>
+                    <td class="py-3 px-4">6 bar Air / Inert Gas (Zero bubbles)</td>
+                    <td class="py-3 px-4">6 bar Air / Inert Gas (Zero bubbles)</td>
+                  </tr>
+                  <tr class="hover:bg-slate-50/80 transition-colors">
+                    <td class="py-3 px-4 font-semibold text-slate-900">Standard End Connections</td>
+                    <td class="py-3 px-4">Flanged RF, RTJ (ASME B16.5)</td>
+                    <td class="py-3 px-4">Flanged RF, RTJ, Buttweld (BW)</td>
+                    <td class="py-3 px-4">Flanged RF, RTJ, SW, BW</td>
+                    <td class="py-3 px-4">ASME B16.5, B16.47 Series A/B, Hub</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <!-- Engineering Trust Badges -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-space-sm pt-space-xs text-center font-['Poppins']">
+              <div class="p-space-sm bg-white border border-slate-200 rounded-lg shadow-sm">
+                <span class="material-symbols-outlined text-amber-600 text-2xl mb-1">precision_manufacturing</span>
+                <div class="font-bold text-slate-900 text-xs uppercase">CNC Multi-Axis Milling</div>
+                <div class="text-[11px] text-slate-500 font-medium">Tolerance +/- 0.005mm</div>
+              </div>
+              <div class="p-space-sm bg-white border border-slate-200 rounded-lg shadow-sm">
+                <span class="material-symbols-outlined text-amber-600 text-2xl mb-1">biotech</span>
+                <div class="font-bold text-slate-900 text-xs uppercase">100% PMI Spectro-Analysis</div>
+                <div class="text-[11px] text-slate-500 font-medium">Optical Emission Confirmed</div>
+              </div>
+              <div class="p-space-sm bg-white border border-slate-200 rounded-lg shadow-sm">
+                <span class="material-symbols-outlined text-amber-600 text-2xl mb-1">local_fire_department</span>
+                <div class="font-bold text-slate-900 text-xs uppercase">Fire Safe API 607 / 6FA</div>
+                <div class="text-[11px] text-slate-500 font-medium">Burn testing at 1000°C</div>
+              </div>
+              <div class="p-space-sm bg-white border border-slate-200 rounded-lg shadow-sm">
+                <span class="material-symbols-outlined text-amber-600 text-2xl mb-1">gavel</span>
+                <div class="font-bold text-slate-900 text-xs uppercase">NACE MR0175 / ISO 15156</div>
+                <div class="text-[11px] text-slate-500 font-medium">H2S Sour Gas Resilient</div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Bottom Engineering Inquiry CTA Banner -->
+        <section class="max-w-[1440px] mx-auto px-gutter md:px-gutter-lg py-space-xl font-['Poppins']">
+          <div
+            class="bg-gradient-to-r from-slate-900 via-[#0a1e3b] to-slate-900 p-space-lg md:p-space-xl rounded-xl shadow-xl relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-space-lg">
+            <div
+              class="absolute -right-20 -bottom-20 w-80 h-80 bg-amber-500/15 rounded-full blur-3xl pointer-events-none">
+            </div>
+            <div class="space-y-space-xs max-w-2xl relative z-10">
+              <span class="text-xs uppercase tracking-widest text-amber-400 font-bold font-['Space_Grotesk']">Custom
+                Production &amp; Heavy Turnkey Packages</span>
+              <h3 class="font-['Space_Grotesk'] text-headline-lg text-white font-bold">Require Non-Standard Dimensions
+                or Exotic Alloys?</h3>
+              <p class="text-body-sm text-slate-300">Our engineering department delivers custom valve trims, extended
+                cryo bonnets, electric/pneumatic actuator packages, and specialized metallurgy including Hastelloy C276,
+                Titanium Gr2, and Super Duplex 2507.</p>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-space-sm shrink-0 w-full md:w-auto relative z-10">
+              <button
+                class="px-space-lg py-space-sm rounded bg-amber-500 text-slate-950 font-bold uppercase tracking-wider text-xs hover:bg-amber-400 transition-all shadow-[0_0_20px_rgba(245,158,11,0.35)] text-center"
+                onclick="document.getElementById('inquiryModal').classList.remove('hidden')">
+                Submit RFQ Package
+              </button>
+              <a class="px-space-md py-space-sm rounded bg-white/10 border border-white/20 text-white hover:bg-white hover:text-slate-900 transition-all text-xs uppercase font-semibold text-center flex items-center justify-center gap-1"
+                href="mailto:trade@shaikon-eng.com">
+                <span class="material-symbols-outlined text-[16px]">mail</span> trade@shaikon-eng.com
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
+      <!-- Interactive Spec Detail Modal (Drawer) -->
+      <div
+        class="hidden fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 backdrop-blur-sm p-space-md font-['Poppins']"
+        id="specModal">
+        <div
+          class="bg-white max-w-2xl w-full rounded-xl p-space-lg shadow-2xl space-y-space-md relative border-t-4 border-amber-500">
+          <button class="absolute top-4 right-4 text-slate-400 hover:text-slate-700 transition-colors"
+            onclick="closeSpecModal()">
+            <span class="material-symbols-outlined">close</span>
+          </button>
+          <div class="flex items-center gap-2">
+            <span
+              class="px-2.5 py-0.5 rounded text-[10px] font-bold uppercase bg-amber-50 text-amber-700 border border-amber-200"
+              id="modalCategory">VALVE CATEGORY</span>
+            <span class="text-xs text-slate-500 font-mono font-medium">SPECIFICATION OVERVIEW</span>
+          </div>
+          <h3 class="font-['Space_Grotesk'] text-headline-md text-slate-900 font-bold" id="modalTitle">Valve Model</h3>
+          <div class="grid grid-cols-2 gap-space-sm text-xs">
+            <div class="p-space-sm bg-slate-50 border border-slate-100 rounded">
+              <div class="text-slate-500 text-[11px] font-medium">Pressure Class</div>
+              <div class="text-amber-700 font-mono font-bold text-sm" id="modalPressure">Class 150-2500</div>
+            </div>
+            <div class="p-space-sm bg-slate-50 border border-slate-100 rounded">
+              <div class="text-slate-500 text-[11px] font-medium">Size Dimension</div>
+              <div class="text-slate-900 font-semibold text-sm" id="modalSize">1/2" to 24"</div>
+            </div>
+            <div class="col-span-2 p-space-sm bg-slate-50 border border-slate-100 rounded">
+              <div class="text-slate-500 text-[11px] font-medium">Metallurgy Portfolio</div>
+              <div class="text-slate-800 font-semibold" id="modalMaterials">WCB, CF8M, Inconel</div>
+            </div>
+          </div>
+          <div class="space-y-1">
+            <div class="text-xs font-bold text-slate-800 uppercase tracking-wider">Engineering Features</div>
+            <p class="text-xs text-slate-600 leading-relaxed bg-slate-50 border border-slate-100 p-space-sm rounded"
+              id="modalDescription">Detailed technical specs.</p>
+          </div>
+          <div class="space-y-1">
+            <div class="text-xs font-bold text-slate-800 uppercase tracking-wider">Factory Pressure Quality Verification
+            </div>
+            <div
+              class="text-xs text-amber-800 font-mono font-medium bg-amber-50/60 border border-amber-200/60 p-space-sm rounded"
+              id="modalTest">100% Hydrostatic and Pneumatic tested.</div>
+          </div>
+          <div class="flex items-center justify-end gap-space-sm pt-space-xs">
+            <button
+              class="px-4 py-2 rounded bg-slate-100 border border-slate-200 text-xs text-slate-700 hover:bg-slate-200 font-semibold transition-colors"
+              onclick="closeSpecModal()">Close</button>
+            <button
+              class="px-5 py-2 rounded bg-amber-500 text-slate-950 text-xs font-bold uppercase hover:bg-amber-400 transition-all shadow-[0_2px_8px_rgba(217,119,6,0.25)]"
+              onclick="quoteFromModal()">Request Immediate Quote</button>
+          </div>
+        </div>
+      </div>
+      <!-- Interactive RFQ Inquiry Modal -->
+      <div
+        class="hidden fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 backdrop-blur-sm p-space-md font-['Poppins']"
+        id="inquiryModal">
+        <div
+          class="bg-white max-w-xl w-full rounded-xl p-space-lg shadow-2xl space-y-space-md relative border-t-4 border-amber-500">
+          <button class="absolute top-4 right-4 text-slate-400 hover:text-slate-700 transition-colors"
+            onclick="document.getElementById('inquiryModal').classList.add('hidden')">
+            <span class="material-symbols-outlined">close</span>
+          </button>
+          <div class="space-y-1">
+            <span class="text-xs uppercase tracking-widest text-amber-700 font-bold font-['Space_Grotesk']">Procurement
+              Division</span>
+            <h3 class="font-['Space_Grotesk'] text-headline-md text-slate-900 font-bold">Request Valve Specification
+              Quote</h3>
+            <p class="text-xs text-slate-600">Submit process fluid parameters, design pressure, quantity, and required
+              delivery timeline for technical pricing.</p>
+          </div>
+          <form class="space-y-space-sm text-xs" id="quoteForm" onsubmit="handleQuoteSubmit(event)">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+              <div>
+                <label class="block text-slate-600 text-[11px] mb-1 uppercase font-semibold">Valve Model / Type</label>
+                <input
+                  class="w-full bg-slate-50 border border-slate-200 px-3 py-2 rounded text-slate-800 focus:outline-none focus:ring-1 focus:ring-amber-500"
+                  id="formValveModel" required="" type="text" value="Floating Ball Valve" />
+              </div>
+              <div>
+                <label class="block text-slate-600 text-[11px] mb-1 uppercase font-semibold">Pressure Class &amp;
+                  Size</label>
+                <input
+                  class="w-full bg-slate-50 border border-slate-200 px-3 py-2 rounded text-slate-800 focus:outline-none focus:ring-1 focus:ring-amber-500"
+                  id="formPressureClass" placeholder="e.g. Class 600, 6 inch" required="" type="text" />
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+              <div>
+                <label class="block text-slate-600 text-[11px] mb-1 uppercase font-semibold">Corporate Email</label>
+                <input
+                  class="w-full bg-slate-50 border border-slate-200 px-3 py-2 rounded text-slate-800 focus:outline-none focus:ring-1 focus:ring-amber-500"
+                  placeholder="procurement@organization.com" required="" type="email" />
+              </div>
+              <div>
+                <label class="block text-slate-600 text-[11px] mb-1 uppercase font-semibold">Project Location /
+                  Port</label>
+                <input
+                  class="w-full bg-slate-50 border border-slate-200 px-3 py-2 rounded text-slate-800 focus:outline-none focus:ring-1 focus:ring-amber-500"
+                  placeholder="e.g. Port of Rotterdam / Mumbai" required="" type="text" />
+              </div>
+            </div>
+            <div>
+              <label class="block text-slate-600 text-[11px] mb-1 uppercase font-semibold">Special Metallurgy or Trim
+                Notes (Optional)</label>
+              <textarea
+                class="w-full bg-slate-50 border border-slate-200 px-3 py-2 rounded text-slate-800 focus:outline-none focus:ring-1 focus:ring-amber-500"
+                placeholder="Specify NACE MR0175, Inconel overlay, gear actuator or hydrostatic witness requirements..."
+                rows="3"></textarea>
+            </div>
+            <div class="flex items-center justify-between pt-space-xs">
+              <span class="text-[11px] text-slate-500 flex items-center gap-1 font-medium">
+                <span class="material-symbols-outlined text-[14px] text-amber-600">verified_user</span> 24h Engineering
+                Response
+              </span>
+              <button
+                class="px-6 py-2.5 rounded bg-amber-500 text-slate-950 font-bold uppercase tracking-wider text-xs hover:bg-amber-400 transition-all shadow-[0_2px_10px_rgba(217,119,6,0.3)]"
+                type="submit">
+                Transmit RFQ
+              </button>
+            </div>
+          </form>
+          <div class="hidden p-space-sm bg-slate-50 border border-slate-200 rounded text-center text-xs space-y-1"
+            id="formSuccess">
+            <span class="material-symbols-outlined text-amber-600 text-2xl">check_circle</span>
+            <div class="font-bold text-slate-900">RFQ Transmitted Successfully</div>
+            <div class="text-slate-600">Our valve engineering desk in Mumbai will respond with technical datasheets
+              within 24 working hours.</div>
+          </div>
+        </div>
+      </div>
+      <!-- Inline Vanilla Script for Interactive Category Filtering, Search, and Modals -->
+      <script>
+        // Category pill filtering
+        const pills = document.querySelectorAll('.cat-pill');
+        const cards = document.querySelectorAll('.valve-card');
+        const searchInput = document.getElementById('valveSearch');
+        const noResults = document.getElementById('noResults');
+
+        let currentCategory = 'all';
+
+        pills.forEach(pill => {
+          pill.addEventListener('click', () => {
+            pills.forEach(p => {
+              p.classList.remove('bg-[#0a1e3b]', 'text-white', 'shadow-sm');
+              p.classList.add('text-slate-700', 'bg-slate-100');
+            });
+            pill.classList.remove('text-slate-700', 'bg-slate-100');
+            pill.classList.add('bg-[#0a1e3b]', 'text-white', 'shadow-sm');
+
+            currentCategory = pill.getAttribute('data-cat');
+            filterGrid();
+          });
+        });
+
+        if (searchInput) {
+          searchInput.addEventListener('input', () => {
+            filterGrid();
+          });
+        }
+
+        function filterGrid() {
+          const query = (searchInput ? searchInput.value : '').toLowerCase().trim();
+          let visibleCount = 0;
+
+          cards.forEach(card => {
+            const cat = card.getAttribute('data-category');
+            const name = (card.getAttribute('data-name') || '').toLowerCase();
+            const rating = (card.getAttribute('data-rating') || '').toLowerCase();
+            const materials = (card.getAttribute('data-materials') || '').toLowerCase();
+            const standards = (card.getAttribute('data-standards') || '').toLowerCase();
+
+            const matchCat = (currentCategory === 'all') || (cat === currentCategory);
+            const matchQuery = !query || name.includes(query) || rating.includes(query) || materials.includes(query) || standards.includes(query);
+
+            if (matchCat && matchQuery) {
+              card.classList.remove('hidden');
+              visibleCount++;
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+
+          if (noResults) {
+            if (visibleCount === 0) {
+              noResults.classList.remove('hidden');
+            } else {
+              noResults.classList.add('hidden');
+            }
+          }
+        }
+
+        function resetFilters() {
+          if (searchInput) searchInput.value = '';
+          const allPill = document.querySelector('.cat-pill[data-cat="all"]');
+          if (allPill) allPill.click();
+        }
+
+        // Modal Details Handler
+        function openSpecDetail(title, cat, pressure, size, materials, desc, test) {
+          document.getElementById('modalTitle').textContent = title;
+          document.getElementById('modalCategory').textContent = cat;
+          document.getElementById('modalPressure').textContent = pressure;
+          document.getElementById('modalSize').textContent = size;
+          document.getElementById('modalMaterials').textContent = materials;
+          document.getElementById('modalDescription').textContent = desc;
+          document.getElementById('modalTest').textContent = test;
+          document.getElementById('specModal').classList.remove('hidden');
+        }
+
+        function closeSpecModal() {
+          document.getElementById('specModal').classList.add('hidden');
+        }
+
+        function quoteFromModal() {
+          const title = document.getElementById('modalTitle').textContent;
+          closeSpecModal();
+          requestValveQuote(title, 'CUSTOM');
+        }
+
+        function requestValveQuote(valveName, code) {
+          document.getElementById('formValveModel').value = valveName + (code ? ' (' + code + ')' : '');
+          document.getElementById('inquiryModal').classList.remove('hidden');
+        }
+
+        function handleQuoteSubmit(e) {
+          e.preventDefault();
+          document.getElementById('quoteForm').classList.add('hidden');
+          document.getElementById('formSuccess').classList.remove('hidden');
+          setTimeout(() => {
+            document.getElementById('inquiryModal').classList.add('hidden');
+            document.getElementById('quoteForm').classList.remove('hidden');
+            document.getElementById('formSuccess').classList.add('hidden');
+          }, 3500);
+        }
+
+        function downloadAllSpecs() {
+          alert("Preparing SHAIKON High-Pressure Valve Complete 2025 PDF Specification Dossier. Download will commence immediately.");
+        }
+      </script>
+    </div>
+  </main>
+  <footer class="w-full bg-[#051424] border-t border-slate-800 text-slate-400 font-['Inter']">
+    <div class="max-w-[1440px] mx-auto px-gutter md:px-gutter pt-space-xl pb-space-lg">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-space-lg mb-space-xl">
+        <div class="lg:col-span-4 space-y-space-md">
+          <div class="flex items-center gap-space-sm"><img alt="SHAIKON" class="h-10 w-auto object-contain"
+              src="assets/images/logo.jpg">
+            <div class="flex flex-col"><span
+                class="font-['Space_Grotesk'] text-xl font-bold text-white tracking-tight uppercase">SHAIKON</span><span
+                class="text-[10px] uppercase font-semibold text-amber-400 tracking-widest leading-none font-['Space_Grotesk']">ENGINEERING CO.</span></div>
+          </div>
+          <p class="text-sm text-slate-400 leading-relaxed max-w-sm">Pioneering precision heavy engineering,
+            high-integrity mechanical fabrication, and international industrial trade logistics for marine, energy, and
+            defense infrastructures.</p>
+          <div class="pt-space-xs"><span
+              class="text-xs text-amber-400 font-bold font-['Space_Grotesk'] block uppercase tracking-widest mb-space-xs">Certified
+              Standards</span>
+            <div class="flex flex-wrap gap-space-xs"><span
+                class="px-2.5 py-1 bg-slate-800 border border-slate-700 font-['Space_Grotesk'] text-xs font-semibold text-amber-400 rounded">ISO
+                9001:2015</span><span
+                class="px-2.5 py-1 bg-slate-800 border border-slate-700 font-['Space_Grotesk'] text-xs font-semibold text-amber-400 rounded">ISO
+                14001:2015</span><span
+                class="px-2.5 py-1 bg-slate-800 border border-slate-700 font-['Space_Grotesk'] text-xs font-semibold text-amber-400 rounded">ISO
+                45001:2018</span></div>
+          </div>
+        </div>
+        <div class="lg:col-span-2 space-y-space-sm"><span
+            class="font-['Space_Grotesk'] text-sm font-bold text-white block uppercase tracking-wider">Navigation</span>
+          <ul class="space-y-space-xs">
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="home" href="#">Home Overview</a></li>
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="about-us" href="#">Corporate Profile</a></li>
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="products" href="#">Precision Components</a></li>
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="trading" href="#">Global Sourcing</a></li>
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="applications" href="#">Industry Sectors</a></li>
+          </ul>
+        </div>
+        <div class="lg:col-span-3 space-y-space-sm"><span
+            class="font-['Space_Grotesk'] text-sm font-bold text-white block uppercase tracking-wider">Technical
+            Hub</span>
+          <ul class="space-y-space-xs">
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="catalogue" href="#">Product Spec Sheet (PDF)</a></li>
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="request-a-quote" href="#">Procurement Portal</a></li>
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="applications" href="#">Metallurgical Testing</a></li>
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="contact-us" href="#">Vendor Registration</a></li>
+          </ul>
+        </div>
+        <div class="lg:col-span-3 space-y-space-sm"><span
+            class="font-['Space_Grotesk'] text-sm font-bold text-white block uppercase tracking-wider">Headquarters</span>
+          <div class="space-y-space-xs text-sm text-slate-400">
+            <p class="text-white font-medium">SHAIKON Engineering Works Ltd.</p>
+            <p class="">Plot 48, Industrial Growth Zone, MIDC Industrial Area, Andheri East, Mumbai, Maharashtra 400093,
+              India</p>
+            <div class="pt-space-xs space-y-space-xs">
+              <p class="flex items-center gap-2"><span
+                  class="text-xs text-amber-400 font-bold uppercase font-['Space_Grotesk']">Direct:</span> +91 (22)
+                6890-4100</p>
+              <p class="flex items-center gap-2"><span
+                  class="text-xs text-amber-400 font-bold uppercase font-['Space_Grotesk']">Inquiries:</span>
+                trade@shaikon-eng.com</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="pt-space-lg border-t border-slate-800 flex flex-col md:flex-row items-center justify-between gap-space-md">
+        <p class="text-xs text-slate-400 text-center md:text-left">© 2025 SHAIKON Engineering Company. All rights
+          reserved. Precision Manufacturing &amp; Global Trade Division.</p>
+        <p class="text-xs text-slate-500 font-['Space_Grotesk'] text-center md:text-right">ISO 9001 / 14001 / 45001
+          Integrated Management System Certified Entity.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta content="web_standard" name="shell-type">
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Poppins:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet">
+  <style>
+    @layer base {
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        overscroll-behavior: none;
+      }
+
+      main> :first-child {
+        margin-top: 0 !important;
+      }
+
+      main> :last-child {
+        margin-bottom: 0 !important;
+      }
+    }
+
+    ::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "background": "#f8f9ff",
+            "surface-container-high": "#dce9ff",
+            "surface-container-highest": "#d3e4fe",
+            "on-tertiary-fixed-variant": "#31476e",
+            "on-secondary": "#ffffff",
+            "on-secondary-fixed-variant": "#6e3900",
+            "secondary-container": "#fe932c",
+            "tertiary": "#000412",
+            "on-primary-fixed": "#071b38",
+            "primary": "#0a1e3b",
+            "on-tertiary": "#ffffff",
+            "on-surface": "#0b1c30",
+            "on-secondary-container": "#663500",
+            "outline-variant": "#c5c6ce",
+            "surface": "#f8f9ff",
+            "surface-container": "#e5eeff",
+            "tertiary-fixed": "#d7e2ff",
+            "tertiary-container": "#011d43",
+            "on-background": "#0b1c30",
+            "primary-fixed": "#d6e3ff",
+            "surface-container-lowest": "#ffffff",
+            "primary-container": "#0a1e3b",
+            "on-secondary-fixed": "#2f1500",
+            "surface-tint": "#4d5f7f",
+            "surface-variant": "#d3e4fe",
+            "inverse-surface": "#213145",
+            "tertiary-fixed-dim": "#b1c7f6",
+            "on-surface-variant": "#44474d",
+            "on-tertiary-fixed": "#001b3f",
+            "on-tertiary-container": "#7086b1",
+            "on-error-container": "#93000a",
+            "on-primary-fixed-variant": "#364766",
+            "inverse-primary": "#b5c7ec",
+            "on-error": "#ffffff",
+            "inverse-on-surface": "#eaf1ff",
+            "secondary": "#d97706",
+            "on-primary": "#ffffff",
+            "error-container": "#ffdad6",
+            "surface-container-low": "#eff4ff",
+            "surface-dim": "#cbdbf5",
+            "primary-fixed-dim": "#b5c7ec",
+            "surface-bright": "#f8f9ff",
+            "outline": "#75777e",
+            "on-primary-container": "#7586a9",
+            "secondary-fixed-dim": "#ffb77d",
+            "error": "#ba1a1a",
+            "secondary-fixed": "#ffdcc3"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-xl": "2.5rem",
+            "space-lg": "1.5rem",
+            "gutter-mobile": "0.75rem",
+            "gutter": "1.5rem",
+            "margin": "3rem",
+            "space-xs": "0.25rem",
+            "space-md": "1rem",
+            "margin-mobile": "1rem",
+            "space-sm": "0.5rem"
+          },
+          "fontFamily": {
+            "body-sm": ["Inter"],
+            "body-md": ["Inter"],
+            "body-lg": ["Inter"],
+            "headline-sm": ["Space Grotesk"],
+            "headline-md": ["Space Grotesk"],
+            "headline-lg": ["Space Grotesk"],
+            "display-hero": ["Space Grotesk"],
+            "label-sm": ["Space Grotesk"],
+            "label-md": ["Space Grotesk"],
+            "label-lg": ["Space Grotesk"]
+          }
+        }
+      }
+    };</script>
+</head>
+
+<body
+  class="bg-background font-body-md text-body-md text-slate-800 min-h-screen selection:bg-amber-500 selection:text-white">
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-xl border-b border-slate-200/80 shadow-sm">
+    <div
+      class="h-20 w-full max-w-[1440px] mx-auto px-gutter md:px-gutter flex items-center justify-between gap-space-md">
+      <a href="index.html" class="flex items-center gap-space-md shrink-0"><img alt="SHAIKON" class="h-12 w-auto object-contain"
+          src="assets/images/logo.jpg">
+        <div class="flex flex-col"><span
+            class="font-['Space_Grotesk'] text-[26px] font-bold text-slate-900 tracking-tight leading-none uppercase"><span
+              class="text-amber-600">SHAI</span><span class="text-slate-900">KON</span></span><span
+            class="text-[11px] text-slate-600 uppercase tracking-widest font-semibold font-['Space_Grotesk']">Engineering
+            Co.</span></div>
+        </a>
+      <nav class="hidden xl:flex items-center gap-space-xs p-space-xs bg-slate-100 rounded-lg"><a aria-current="page"
+          class="px-space-md py-space-sm rounded font-['Space_Grotesk'] text-m font-semibold tracking-wide whitespace-nowrap transition-all duration-200 bg-white text-amber-600 shadow-sm border border-slate-200/50"
+          data-path="home" href="index.html">Home</a><a
+          class="px-space-md py-space-sm rounded font-['Space_Grotesk'] text-m tracking-wide whitespace-nowrap text-slate-800 hover:text-slate-900 hover:bg-white/60 transition-all duration-200"
+          data-path="about-us" href="about_us.html">About Us</a><a
+          class="px-space-md py-space-sm rounded font-['Space_Grotesk'] text-m tracking-wide whitespace-nowrap text-slate-800 hover:text-slate-900 hover:bg-white/60 transition-all duration-200"
+          data-path="products" href="products.html">Products</a><a
+          class="px-space-md py-space-sm rounded font-['Space_Grotesk'] text-m tracking-wide whitespace-nowrap text-slate-800 hover:text-slate-900 hover:bg-white/60 transition-all duration-200"
+          data-path="trading" href="trading.html">Trading</a><a
+          class="px-space-md py-space-sm rounded font-['Space_Grotesk'] text-m tracking-wide whitespace-nowrap text-slate-800 hover:text-slate-900 hover:bg-white/60 transition-all duration-200"
+          data-path="applications" href="applications.html">Applications</a><a
+          class="px-space-md py-space-sm rounded font-['Space_Grotesk'] text-m tracking-wide whitespace-nowrap text-slate-800 hover:text-slate-900 hover:bg-white/60 transition-all duration-200"
+          data-path="contact-us" href="contact_us.html">Contact Us</a></nav>
+      <div class="flex items-center gap-space-md shrink-0"><a
+          class="hidden sm:inline-flex items-center justify-center px-space-md py-space-sm font-['Space_Grotesk'] text-xs text-slate-700 hover:text-amber-600 transition-colors uppercase tracking-wider font-semibold"
+          data-path="catalogue" href="#">Catalogue</a><a
+          class="p-[1px] rounded bg-gradient-to-r from-amber-500 via-amber-400 to-amber-600 shadow-[0_2px_10px_rgba(217,119,6,0.25)] transition-all duration-200 hover:shadow-[0_4px_16px_rgba(217,119,6,0.35)]"
+          data-path="request-a-quote" href="#rfq-section">
+          <div class="px-space-md py-space-sm bg-white hover:bg-amber-50/50 rounded transition-colors"><span
+              class="font-['Space_Grotesk'] text-xs text-amber-700 tracking-wider uppercase font-bold">Request a
+              Quote</span></div>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main class="w-full pt-20 bg-background">
+    <div class="flex flex-col w-full font-['Inter']">
+      <!-- ==================== HERO SLIDER SECTION ==================== -->
+      <section class="relative w-full overflow-hidden bg-white">
+        <!-- Slider Container -->
+        <div class="relative w-full h-[620px] md:h-[700px] lg:h-[740px]" id="hero-slider">
+          <!-- Slide 1: Modern Clean Energy Power Plant -->
+          <div class="hero-slide absolute inset-0 transition-opacity duration-700 ease-in-out opacity-100 z-10">
+            <div class="absolute inset-0 bg-cover bg-center"
+              style="background-image: url(assets/images/banners/oil-gas-banner.jpg);">
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-r from-white via-white/90 to-transparent lg:w-3/4"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-white via-transparent to-white/40"></div>
+            <div class="relative h-full max-w-[1440px] mx-auto px-gutter md:px-gutter flex items-center">
+              <div class="max-w-3xl space-y-6 pt-4">
+                <div
+                  class="inline-flex items-center gap-2 px-3 py-1 rounded bg-amber-50 border border-amber-200 text-amber-800 backdrop-blur-md">
+                  <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
+                  <span class="text-xs uppercase tracking-widest font-semibold font-['Space_Grotesk']">Turnkey Energy
+                    Infrastructures</span>
+                </div>
+                <h1
+                  class="font-['Space_Grotesk'] text-3xl md:text-5xl lg:text-6xl font-bold tracking-tight text-[#0a1e3b] leading-[1.12]">
+                  Sustainable Energy &amp; <span
+                    class="text-transparent bg-clip-text bg-gradient-to-r from-amber-600 via-amber-700 to-[#0a1e3b]">Turnkey
+                    Industrial Systems</span>
+                </h1>
+                <p class="text-base md:text-lg text-slate-600 max-w-2xl leading-relaxed">
+                  Pioneering green hydrogen conduits, supercritical steam balancing, and renewable plant integrations
+                  with zero-emission mechanical reliability and automated flow intelligence.
+                </p>
+                <div class="flex flex-wrap items-center gap-4 pt-2">
+                  <a class="px-7 py-3.5 rounded bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs uppercase tracking-wider font-['Space_Grotesk'] transition-all shadow-[0_4px_16px_rgba(217,119,6,0.3)] flex items-center gap-2"
+                    href="#trading-network">
+                    <span class="">Our Trading Divisions</span>
+                    <span class="material-symbols-outlined text-[18px]">hub</span>
+                  </a>
+                  <a class="px-7 py-3.5 rounded bg-white border border-slate-200 text-slate-800 hover:text-amber-700 hover:bg-slate-50 transition-all font-semibold text-xs uppercase tracking-wider font-['Space_Grotesk'] shadow-sm flex items-center gap-2"
+                    href="#featured-products">
+                    <span class="material-symbols-outlined text-[18px] text-amber-600">download</span>
+                    <span class="">Download Catalogue</span>
+                  </a>
+                </div>
+                <div class="flex flex-wrap items-center gap-6 pt-2 text-xs text-slate-500 font-medium">
+                  <span class="flex items-center gap-1.5"><span
+                      class="material-symbols-outlined text-amber-600 text-sm">energy_savings_leaf</span> Zero-Methane
+                    Slip Tech</span>
+                  <span class="flex items-center gap-1.5"><span
+                      class="material-symbols-outlined text-amber-600 text-sm">bolt</span> Ultra-High Pressure
+                    Hydronics</span>
+                  <span class="flex items-center gap-1.5"><span
+                      class="material-symbols-outlined text-amber-600 text-sm">verified</span> API 6D / ISO 14313</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 2: Oil & Gas Heavy Refinery -->
+          <div
+            class="hero-slide absolute inset-0 transition-opacity duration-700 ease-in-out opacity-0 pointer-events-none z-0">
+            <div class="absolute inset-0 bg-cover bg-center"
+              style="background-image: url(assets/images/banners/banner-3.png);">
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-r from-white via-white/90 to-transparent lg:w-3/4"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-white via-transparent to-white/40"></div>
+            <div class="relative h-full max-w-[1440px] mx-auto px-gutter md:px-gutter flex items-center">
+              <div class="max-w-3xl space-y-6 pt-4">
+                <div
+                  class="inline-flex items-center gap-2 px-3 py-1 rounded bg-amber-50 border border-amber-200 text-amber-800 backdrop-blur-md">
+                  <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
+                  <span class="text-xs uppercase tracking-widest font-semibold font-['Space_Grotesk']">Engineering the
+                    Future, Building with Trust</span>
+                </div>
+                <h2
+                  class="font-['Space_Grotesk'] text-3xl md:text-5xl lg:text-6xl font-bold tracking-tight text-[#0a1e3b] leading-[1.12]">
+                  Precision Valves &amp; <span
+                    class="text-transparent bg-clip-text bg-gradient-to-r from-amber-600 to-[#0a1e3b]">Industrial Flow
+                    Solutions</span>
+                </h2>
+                <p class="text-base md:text-lg text-slate-600 max-w-2xl leading-relaxed">
+                  SHAIKON delivers mission-critical heavy industrial valves, cryogenic actuation, and integrated turnkey
+                  fluid-control assemblies engineered for high-pressure harsh environments.
+                </p>
+                <div class="flex flex-wrap items-center gap-4 pt-2">
+                  <a class="px-7 py-3.5 rounded bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs uppercase tracking-wider font-['Space_Grotesk'] transition-all shadow-[0_4px_16px_rgba(217,119,6,0.3)] flex items-center gap-2"
+                    href="#featured-products">
+                    <span class="">Explore Products</span>
+                    <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                  </a>
+                  <a class="px-7 py-3.5 rounded bg-white border border-slate-200 text-slate-800 hover:text-amber-700 hover:bg-slate-50 transition-all font-semibold text-xs uppercase tracking-wider font-['Space_Grotesk'] shadow-sm flex items-center gap-2"
+                    href="#rfq-section">
+                    <span class="material-symbols-outlined text-[18px] text-amber-600">request_quote</span>
+                    <span class="">Request a Quote</span>
+                  </a>
+                </div>
+                <div class="flex flex-wrap items-center gap-6 pt-2 text-xs text-slate-500 font-medium">
+                  <span class="flex items-center gap-1.5"><span
+                      class="material-symbols-outlined text-amber-600 text-sm">verified</span> API 6D Certified</span>
+                  <span class="flex items-center gap-1.5"><span
+                      class="material-symbols-outlined text-amber-600 text-sm">verified</span> ISO 14313
+                    Compliant</span>
+                  <span class="flex items-center gap-1.5"><span
+                      class="material-symbols-outlined text-amber-600 text-sm">ac_unit</span> Cryogenic -196°C to
+                    +550°C</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Navigation Arrows -->
+          <div class="absolute right-6 md:right-16 bottom-14 z-30 flex items-center gap-3">
+            <button aria-label="Previous Slide"
+              class="w-11 h-11 rounded-lg bg-white border border-slate-200 hover:border-amber-500 text-slate-800 hover:text-amber-600 shadow-md flex items-center justify-center transition-all"
+              id="prevSlideBtn">
+              <span class="material-symbols-outlined text-xl">chevron_left</span>
+            </button>
+            <button aria-label="Next Slide"
+              class="w-11 h-11 rounded-lg bg-white border border-slate-200 hover:border-amber-500 text-slate-800 hover:text-amber-600 shadow-md flex items-center justify-center transition-all"
+              id="nextSlideBtn">
+              <span class="material-symbols-outlined text-xl">chevron_right</span>
+            </button>
+          </div>
+          <!-- Dash Pagination Indicators -->
+          <div class="absolute left-6 md:left-16 bottom-14 z-30 flex items-center gap-2">
+            <button aria-label="Slide 1" class="slider-dash h-1.5 rounded transition-all duration-300 w-10 bg-amber-500"
+              data-index="0"></button>
+            <button aria-label="Slide 2"
+              class="slider-dash h-1.5 hover:bg-slate-300 rounded transition-all duration-300 w-6 bg-slate-200"
+              data-index="1"></button>
+          </div>
+        </div>
+        <!-- ==================== HERO METRICS STRIP ==================== -->
+        <div class="relative z-20 max-w-[1440px] mx-auto px-gutter md:px-gutter -mt-8 mb-16">
+          <div
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 p-3 bg-white border border-slate-200/90 rounded-xl shadow-lg">
+            <div
+              class="group p-5 rounded-lg bg-slate-50/70 border border-slate-100 hover:border-amber-200 hover:bg-white hover:shadow-md transition-all duration-300">
+              <div class="flex items-center justify-between mb-2">
+                <span
+                  class="material-symbols-outlined text-amber-600 text-2xl group-hover:scale-110 transition-transform">location_city</span>
+                <span
+                  class="text-[10px] uppercase font-bold text-slate-400 font-['Space_Grotesk'] tracking-wider">Operational
+                  HQ</span>
+              </div>
+              <div
+                class="font-['Space_Grotesk'] text-lg font-bold text-[#0a1e3b] group-hover:text-amber-600 transition-colors">
+                Mumbai Global HQ</div>
+              <p class="text-xs text-slate-500 mt-1 leading-relaxed">Direct access to primary international deep-water
+                seaports &amp; cargo corridors.</p>
+            </div>
+            <div
+              class="group p-5 rounded-lg bg-slate-50/70 border border-slate-100 hover:border-amber-200 hover:bg-white hover:shadow-md transition-all duration-300">
+              <div class="flex items-center justify-between mb-2">
+                <span
+                  class="material-symbols-outlined text-amber-600 text-2xl group-hover:scale-110 transition-transform">verified_user</span>
+                <span
+                  class="text-[10px] uppercase font-bold text-slate-400 font-['Space_Grotesk'] tracking-wider">Accreditation</span>
+              </div>
+              <div
+                class="font-['Space_Grotesk'] text-lg font-bold text-[#0a1e3b] group-hover:text-amber-600 transition-colors">
+                ISO 9001 / 14001 / 45001</div>
+              <p class="text-xs text-slate-500 mt-1 leading-relaxed">Rigid QA/QC testing, material traceability &amp;
+                multi-tier factory inspection.</p>
+            </div>
+            <div
+              class="group p-5 rounded-lg bg-slate-50/70 border border-slate-100 hover:border-amber-200 hover:bg-white hover:shadow-md transition-all duration-300">
+              <div class="flex items-center justify-between mb-2">
+                <span
+                  class="material-symbols-outlined text-amber-600 text-2xl group-hover:scale-110 transition-transform">public</span>
+                <span
+                  class="text-[10px] uppercase font-bold text-slate-400 font-['Space_Grotesk'] tracking-wider">Logistics</span>
+              </div>
+              <div
+                class="font-['Space_Grotesk'] text-lg font-bold text-[#0a1e3b] group-hover:text-amber-600 transition-colors">
+                Worldwide Export</div>
+              <p class="text-xs text-slate-500 mt-1 leading-relaxed">Supplying turnkey systems across 42+ nations in
+                Middle East, APAC &amp; Europe.</p>
+            </div>
+            <div
+              class="group p-5 rounded-lg bg-slate-50/70 border border-slate-100 hover:border-amber-200 hover:bg-white hover:shadow-md transition-all duration-300">
+              <div class="flex items-center justify-between mb-2">
+                <span
+                  class="material-symbols-outlined text-amber-600 text-2xl group-hover:scale-110 transition-transform">precision_manufacturing</span>
+                <span
+                  class="text-[10px] uppercase font-bold text-slate-400 font-['Space_Grotesk'] tracking-wider">Ecosystem</span>
+              </div>
+              <div
+                class="font-['Space_Grotesk'] text-lg font-bold text-[#0a1e3b] group-hover:text-amber-600 transition-colors">
+                Integrated R&amp;D &amp; Trade</div>
+              <p class="text-xs text-slate-500 mt-1 leading-relaxed">Precision CNC fabrication paired with direct global
+                tier-1 brand distribution.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ==================== OUR PURPOSE SECTION (MISSION & VISION) ==================== -->
+      <section class="w-full py-16 md:py-20 bg-background relative border-t border-slate-200/60">
+        <div class="max-w-[1440px] mx-auto px-gutter md:px-gutter">
+          <!-- Section Header -->
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+            <div>
+              <div
+                class="inline-flex items-center gap-2 px-2.5 py-1 rounded bg-amber-50 border border-amber-200 text-amber-800 text-xs uppercase font-semibold font-['Space_Grotesk'] tracking-widest mb-3">
+                <span class="material-symbols-outlined text-sm">flag</span>
+                Strategic Blueprint
+              </div>
+              <h2 class="font-['Space_Grotesk'] text-3xl md:text-4xl font-bold text-[#0a1e3b]">Our Corporate Purpose
+              </h2>
+            </div>
+            <p class="text-slate-600 text-sm md:text-base max-w-lg leading-relaxed">
+              Operating at the nexus of industrial reliability and environmental stewardship, our ethos guides every
+              project from design to commissioning.
+            </p>
+          </div>
+          <!-- Purpose Cards Grid -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <!-- Mission Card -->
+            <div
+              class="relative p-8 md:p-10 rounded-xl bg-white border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden group">
+              <div class="absolute top-0 left-0 w-28 h-1.5 bg-gradient-to-r from-amber-500 to-amber-300"></div>
+              <div class="flex items-center justify-between mb-6">
+                <div class="flex items-center gap-3">
+                  <div
+                    class="w-12 h-12 rounded-lg bg-amber-50 border border-amber-200 flex items-center justify-center text-amber-600">
+                    <span class="material-symbols-outlined text-2xl">rocket_launch</span>
+                  </div>
+                  <div>
+                    <span
+                      class="text-[11px] uppercase tracking-widest text-slate-400 block font-semibold font-['Space_Grotesk']">Core
+                      Mandate</span>
+                    <h3 class="font-['Space_Grotesk'] text-2xl font-bold text-[#0a1e3b]">Our Mission</h3>
+                  </div>
+                </div>
+                <span
+                  class="px-2.5 py-1 rounded bg-amber-50 border border-amber-200 text-amber-700 text-[11px] font-bold font-['Space_Grotesk'] tracking-wider uppercase">Value
+                  Driven</span>
+              </div>
+              <p class="text-slate-600 text-sm md:text-[15px] leading-relaxed">
+                We utilize cutting-edge and highly efficient technology-driven solutions, emphasizing the use of
+                renewable resources. Our offerings include products, turnkey solutions, and project development services
+                tailored for the Power, Oil &amp; Gas, and related sectors. We uphold our corporate values and operate
+                our business in a manner that is efficient, sustainable, profitable, and responsible, ensuring that our
+                solutions benefit nature, the environment, and the climate, all while maintaining the highest quality
+                standards for our deliverables.
+              </p>
+              <div
+                class="pt-6 mt-6 border-t border-slate-100 flex flex-wrap items-center gap-6 text-xs text-slate-600 font-medium">
+                <div class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-amber-500"></span>
+                  <span class="">Efficiency Driven</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-amber-500"></span>
+                  <span class="">Ecological Balance</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-amber-500"></span>
+                  <span class="">Total Traceability</span>
+                </div>
+              </div>
+            </div>
+            <!-- Vision Card -->
+            <div
+              class="relative p-8 md:p-10 rounded-xl bg-white border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden group">
+              <div class="absolute top-0 left-0 w-28 h-1.5 bg-gradient-to-r from-[#0a1e3b] to-amber-500"></div>
+              <div class="flex items-center justify-between mb-6">
+                <div class="flex items-center gap-3">
+                  <div
+                    class="w-12 h-12 rounded-lg bg-blue-50 border border-blue-100 flex items-center justify-center text-[#0a1e3b]">
+                    <span class="material-symbols-outlined text-2xl">visibility</span>
+                  </div>
+                  <div>
+                    <span
+                      class="text-[11px] uppercase tracking-widest text-slate-400 block font-semibold font-['Space_Grotesk']">Future
+                      Horizon</span>
+                    <h3 class="font-['Space_Grotesk'] text-2xl font-bold text-[#0a1e3b]">Our Vision</h3>
+                  </div>
+                </div>
+                <span
+                  class="px-2.5 py-1 rounded bg-blue-50 border border-blue-200 text-[#0a1e3b] text-[11px] font-bold font-['Space_Grotesk'] tracking-wider uppercase">Zero
+                  Incident</span>
+              </div>
+              <p class="text-slate-600 text-sm md:text-[15px] leading-relaxed">
+                SHAIKON is dedicated to delivering the most effective technology-driven solutions for the power
+                generation, oil &amp; gas, and operations &amp; maintenance sectors, while rigorously monitoring
+                environment and adhering to the highest health, safety, and environmental standards.
+              </p>
+              <div
+                class="pt-6 mt-6 border-t border-slate-100 flex flex-wrap items-center gap-6 text-xs text-slate-600 font-medium">
+                <div class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-[#0a1e3b]"></span>
+                  <span class="">Stringent HSE Policy</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-[#0a1e3b]"></span>
+                  <span class="">Predictive M&amp;O</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-[#0a1e3b]"></span>
+                  <span class="">High Integrity Assets</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ==================== FEATURED PRODUCTS SECTION ==================== -->
+      <section class="w-full py-16 md:py-20 bg-white relative border-t border-slate-200/80" id="featured-products">
+        <div class="max-w-[1440px] mx-auto px-gutter md:px-gutter">
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+            <div>
+              <div
+                class="inline-flex items-center gap-2 px-2.5 py-1 rounded bg-amber-50 border border-amber-200 text-amber-800 text-xs uppercase font-semibold font-['Space_Grotesk'] tracking-widest mb-3">
+                <span class="material-symbols-outlined text-sm">settings_input_component</span>
+                Heavy Industry Manufacturing
+              </div>
+              <h2 class="font-['Space_Grotesk'] text-3xl md:text-4xl font-bold text-[#0a1e3b]">Featured Engineering
+                Products</h2>
+            </div>
+            <p class="text-slate-600 text-sm md:text-base max-w-md leading-relaxed">
+              Engineered for supercritical steam, sour gas processing, hydrocarbon transport, and aggressive chemical
+              flow streams.
+            </p>
+          </div>
+          <!-- Product Cards Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Card 1: Trunnion Mounted Ball Valve -->
+            <div
+              class="group rounded-xl bg-white border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1.5 overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="relative w-full h-52 bg-slate-900 flex items-center justify-center p-4 overflow-hidden">
+                  <span
+                    class="absolute top-3 left-3 px-2 py-0.5 rounded bg-amber-500/90 text-slate-950 font-bold text-[10px] tracking-wider uppercase font-['Space_Grotesk']">Ball
+                    Valves</span>
+                  <span
+                    class="absolute top-3 right-3 text-[10px] text-slate-300 uppercase font-mono bg-slate-800/80 px-1.5 py-0.5 rounded">Class
+                    150 - 2500</span>
+                  <img alt="Industrial Trunnion Ball Valve"
+                    class="h-40 w-auto object-contain transition-transform duration-500 group-hover:scale-105"
+                    src="assets/images/products/ball-valve.jpg">
+                </div>
+                <div class="p-5 space-y-3">
+                  <h3
+                    class="font-['Space_Grotesk'] text-lg font-bold text-[#0a1e3b] group-hover:text-amber-600 transition-colors">
+                    Trunnion Mounted Ball Valve</h3>
+                  <p class="text-xs text-slate-600 leading-relaxed">Two-piece and three-piece forged steel body designed
+                    for extreme high-pressure mainline block service.</p>
+                  <div class="pt-2 border-t border-slate-100 space-y-1.5 text-xs">
+                    <div class="flex items-center justify-between py-0.5">
+                      <span class="text-slate-500">Size Range:</span>
+                      <span class="font-semibold text-slate-800">2" – 56" (DN50 – DN1400)</span>
+                    </div>
+                    <div class="flex items-center justify-between py-0.5">
+                      <span class="text-slate-500">Design Standard:</span>
+                      <span class="font-mono text-amber-700 font-semibold text-[11px]">API 6D / ISO 14313</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="p-5 pt-0">
+                <a class="w-full py-2.5 rounded bg-slate-100 hover:bg-amber-500 hover:text-slate-950 text-slate-800 text-xs uppercase tracking-wider font-bold font-['Space_Grotesk'] transition-all flex items-center justify-center gap-1.5"
+                  href="javascript:void(0)">
+                  <span class="">View Technical Specs</span>
+                  <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+                </a>
+              </div>
+            </div>
+            <!-- Card 2: Cast & Forged Gate Valve -->
+            <div
+              class="group rounded-xl bg-white border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1.5 overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="relative w-full h-52 bg-slate-900 flex items-center justify-center p-4 overflow-hidden">
+                  <span
+                    class="absolute top-3 left-3 px-2 py-0.5 rounded bg-amber-500/90 text-slate-950 font-bold text-[10px] tracking-wider uppercase font-['Space_Grotesk']">Gate
+                    Valves</span>
+                  <span
+                    class="absolute top-3 right-3 text-[10px] text-slate-300 uppercase font-mono bg-slate-800/80 px-1.5 py-0.5 rounded">Pressure
+                    Seal</span>
+                  <img alt="High Pressure Cast Steel Gate Valve"
+                    class="h-40 w-auto object-contain transition-transform duration-500 group-hover:scale-105"
+                    src="assets/images/products/gate-valve.jpg">
+                </div>
+                <div class="p-5 space-y-3">
+                  <h3
+                    class="font-['Space_Grotesk'] text-lg font-bold text-[#0a1e3b] group-hover:text-amber-600 transition-colors">
+                    Cast &amp; Forged Gate Valve</h3>
+                  <p class="text-xs text-slate-600 leading-relaxed">Flexible wedge, bolted bonnet, and pressure seal
+                    configurations for minimum fluid turbulence.</p>
+                  <div class="pt-2 border-t border-slate-100 space-y-1.5 text-xs">
+                    <div class="flex items-center justify-between py-0.5">
+                      <span class="text-slate-500">Size Range:</span>
+                      <span class="font-semibold text-slate-800">1/2" – 48" (DN15 – DN1200)</span>
+                    </div>
+                    <div class="flex items-center justify-between py-0.5">
+                      <span class="text-slate-500">Design Standard:</span>
+                      <span class="font-mono text-amber-700 font-semibold text-[11px]">API 600 / API 602</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="p-5 pt-0">
+                <a class="w-full py-2.5 rounded bg-slate-100 hover:bg-amber-500 hover:text-slate-950 text-slate-800 text-xs uppercase tracking-wider font-bold font-['Space_Grotesk'] transition-all flex items-center justify-center gap-1.5"
+                  href="javascript:void(0)">
+                  <span class="">View Technical Specs</span>
+                  <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+                </a>
+              </div>
+            </div>
+            <!-- Card 3: Heavy Duty Globe Valve -->
+            <div
+              class="group rounded-xl bg-white border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1.5 overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="relative w-full h-52 bg-slate-900 flex items-center justify-center p-4 overflow-hidden">
+                  <span
+                    class="absolute top-3 left-3 px-2 py-0.5 rounded bg-amber-500/90 text-slate-950 font-bold text-[10px] tracking-wider uppercase font-['Space_Grotesk']">Globe
+                    Valves</span>
+                  <span
+                    class="absolute top-3 right-3 text-[10px] text-slate-300 uppercase font-mono bg-slate-800/80 px-1.5 py-0.5 rounded">Precision
+                    Throttling</span>
+                  <img alt="High Performance Globe Valve"
+                    class="h-40 w-auto object-contain transition-transform duration-500 group-hover:scale-105"
+                    src="assets/images/products/globe-valve.jpg">
+                </div>
+                <div class="p-5 space-y-3">
+                  <h3
+                    class="font-['Space_Grotesk'] text-lg font-bold text-[#0a1e3b] group-hover:text-amber-600 transition-colors">
+                    Heavy Duty Globe Valve</h3>
+                  <p class="text-xs text-slate-600 leading-relaxed">Conical plug disc and stellited seat faces
+                    engineered for precise throttling and shutoff duty.</p>
+                  <div class="pt-2 border-t border-slate-100 space-y-1.5 text-xs">
+                    <div class="flex items-center justify-between py-0.5">
+                      <span class="text-slate-500">Size Range:</span>
+                      <span class="font-semibold text-slate-800">1/2" – 24" (DN15 – DN600)</span>
+                    </div>
+                    <div class="flex items-center justify-between py-0.5">
+                      <span class="text-slate-500">Design Standard:</span>
+                      <span class="font-mono text-amber-700 font-semibold text-[11px]">BS 1873 / ASME B16.34</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="p-5 pt-0">
+                <a class="w-full py-2.5 rounded bg-slate-100 hover:bg-amber-500 hover:text-slate-950 text-slate-800 text-xs uppercase tracking-wider font-bold font-['Space_Grotesk'] transition-all flex items-center justify-center gap-1.5"
+                  href="javascript:void(0)">
+                  <span class="">View Technical Specs</span>
+                  <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+                </a>
+              </div>
+            </div>
+            <!-- Card 4: Triple Offset Butterfly Valve -->
+            <div
+              class="group rounded-xl bg-white border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1.5 overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="relative w-full h-52 bg-slate-900 flex items-center justify-center p-4 overflow-hidden">
+                  <span
+                    class="absolute top-3 left-3 px-2 py-0.5 rounded bg-amber-500/90 text-slate-950 font-bold text-[10px] tracking-wider uppercase font-['Space_Grotesk']">Butterfly
+                    Valves</span>
+                  <span
+                    class="absolute top-3 right-3 text-[10px] text-slate-300 uppercase font-mono bg-slate-800/80 px-1.5 py-0.5 rounded">Triple
+                    Offset Metal Seat</span>
+                  <img alt="Triple Offset Butterfly Valve"
+                    class="h-40 w-auto object-contain transition-transform duration-500 group-hover:scale-105"
+                    src="assets/images/products/butterfly-valve.jpg">
+                </div>
+                <div class="p-5 space-y-3">
+                  <h3
+                    class="font-['Space_Grotesk'] text-lg font-bold text-[#0a1e3b] group-hover:text-amber-600 transition-colors">
+                    Triple Offset Butterfly Valve</h3>
+                  <p class="text-xs text-slate-600 leading-relaxed">Zero-friction angular rotation with bi-directional
+                    zero-leakage closure under thermal cycling.</p>
+                  <div class="pt-2 border-t border-slate-100 space-y-1.5 text-xs">
+                    <div class="flex items-center justify-between py-0.5">
+                      <span class="text-slate-500">Size Range:</span>
+                      <span class="font-semibold text-slate-800">3" – 80" (DN80 – DN2000)</span>
+                    </div>
+                    <div class="flex items-center justify-between py-0.5">
+                      <span class="text-slate-500">Design Standard:</span>
+                      <span class="font-mono text-amber-700 font-semibold text-[11px]">API 609 Cat. B / ASME</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="p-5 pt-0">
+                <a class="w-full py-2.5 rounded bg-slate-100 hover:bg-amber-500 hover:text-slate-950 text-slate-800 text-xs uppercase tracking-wider font-bold font-['Space_Grotesk'] transition-all flex items-center justify-center gap-1.5"
+                  href="javascript:void(0)">
+                  <span class="">View Technical Specs</span>
+                  <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- Action Button Centered -->
+          <div class="mt-12 text-center">
+            <a class="inline-flex items-center gap-3 px-8 py-4 rounded bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs uppercase tracking-wider font-['Space_Grotesk'] shadow-md hover:shadow-lg transition-all"
+              href="#">
+              <span class="material-symbols-outlined text-lg">menu_book</span>
+              <span class="">View Complete Valve Catalog (500+ Items)</span>
+            </a>
+          </div>
+        </div>
+      </section>
+      <!-- ==================== GLOBAL TRADING & SOURCING NETWORK ==================== -->
+      <section class="w-full py-16 md:py-20 bg-background relative border-t border-slate-200/80 overflow-hidden"
+        id="trading-network">
+        <div class="max-w-[1440px] mx-auto px-gutter md:px-gutter relative z-10">
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+            <div>
+              <div
+                class="inline-flex items-center gap-2 px-2.5 py-1 rounded bg-amber-50 border border-amber-200 text-amber-800 text-xs uppercase font-semibold font-['Space_Grotesk'] tracking-widest mb-3">
+                <span class="material-symbols-outlined text-sm">hub</span>
+                Procurement &amp; Strategic Logistics
+              </div>
+              <h2 class="font-['Space_Grotesk'] text-3xl md:text-4xl font-bold text-[#0a1e3b]">Global Trading &amp;
+                Sourcing Network</h2>
+            </div>
+            <p class="text-slate-600 text-sm md:text-base max-w-lg leading-relaxed">
+              Connecting tier-one international industrial original equipment manufacturers with downstream process
+              industries across the globe.
+            </p>
+          </div>
+          <!-- Interactive Category Switcher -->
+          <div class="flex flex-wrap gap-2 mb-8" id="trading-tabs">
+            <button
+              class="trade-tab px-5 py-2.5 rounded text-xs font-bold uppercase tracking-wider font-['Space_Grotesk'] bg-[#0a1e3b] text-white shadow-sm transition-all"
+              data-target="automation">Industrial Automation</button>
+            <button
+              class="trade-tab px-5 py-2.5 rounded text-xs font-semibold uppercase tracking-wider font-['Space_Grotesk'] bg-white border border-slate-200 text-slate-700 hover:text-slate-900 hover:bg-slate-50 transition-all"
+              data-target="electrical">Electrical &amp; Switchgear</button>
+            <button
+              class="trade-tab px-5 py-2.5 rounded text-xs font-semibold uppercase tracking-wider font-['Space_Grotesk'] bg-white border border-slate-200 text-slate-700 hover:text-slate-900 hover:bg-slate-50 transition-all"
+              data-target="pumps">Heavy Pumps &amp; Compression</button>
+            <button
+              class="trade-tab px-5 py-2.5 rounded text-xs font-semibold uppercase tracking-wider font-['Space_Grotesk'] bg-white border border-slate-200 text-slate-700 hover:text-slate-900 hover:bg-slate-50 transition-all"
+              data-target="instrumentation">Field Instrumentation</button>
+          </div>
+          <!-- Tab Content Area -->
+          <div class="p-6 md:p-8 rounded-xl bg-white border border-slate-200 shadow-sm">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6" id="tab-content">
+              <div class="p-5 rounded-lg bg-slate-50 border border-slate-100 hover:border-amber-200 transition-all">
+                <div class="flex items-center gap-3 mb-3"><span
+                    class="material-symbols-outlined text-amber-600 text-2xl">memory</span>
+                  <h4 class="font-['Space_Grotesk'] text-base font-bold text-[#0a1e3b]">PLC &amp; Distributed DCS</h4>
+                </div>
+                <p class="text-xs text-slate-600 leading-relaxed">Certified supplier of Emerson DeltaV, Siemens S7-1500,
+                  ABB Ability, and Schneider Modicon control architectures.</p>
+              </div>
+              <div class="p-5 rounded-lg bg-slate-50 border border-slate-100 hover:border-amber-200 transition-all">
+                <div class="flex items-center gap-3 mb-3"><span
+                    class="material-symbols-outlined text-amber-600 text-2xl">speed</span>
+                  <h4 class="font-['Space_Grotesk'] text-base font-bold text-[#0a1e3b]">Variable Frequency Drives</h4>
+                </div>
+                <p class="text-xs text-slate-600 leading-relaxed">Danfoss VLT series, ABB ACS880 heavy torque drives,
+                  and Siemens Sinamics engineered cabinets.</p>
+              </div>
+              <div class="p-5 rounded-lg bg-slate-50 border border-slate-100 hover:border-amber-200 transition-all">
+                <div class="flex items-center gap-3 mb-3"><span
+                    class="material-symbols-outlined text-amber-600 text-2xl">troubleshoot</span>
+                  <h4 class="font-['Space_Grotesk'] text-base font-bold text-[#0a1e3b]">Condition Monitoring</h4>
+                </div>
+                <p class="text-xs text-slate-600 leading-relaxed">SKF Multilog systems, vibration sensors, and thermal
+                  diagnostic telemetry for remote predictive maintenance.</p>
+              </div>
+            </div>
+          </div>
+          <!-- OEM Partner Brand Strip -->
+          <div class="mt-10 pt-6">
+            <span
+              class="text-xs uppercase tracking-widest text-slate-400 font-bold font-['Space_Grotesk'] block text-center mb-6">Tier-1
+              Authorized Global Sourcing Alliances</span>
+            <div class="flex flex-wrap items-center justify-center gap-4 md:gap-6">
+              <div
+                class="px-6 py-3 rounded-lg bg-white border w-32 h-24 shadow-sm flex items-center tracking-wider hover:border-amber-400 transition-colors">
+                <img src="assets/images/brands/abb.png" alt="abb"></div>
+              <div
+                class="px-6 py-3 rounded-lg bg-white border w-32 h-24 shadow-sm flex items-center tracking-wider hover:border-amber-400 transition-colors">
+                <img src="assets/images/brands/siemens.png" alt="siemens"></div>
+              <div
+                class="px-6 py-3 rounded-lg bg-white border w-32 h-24 shadow-sm flex items-center tracking-wider hover:border-amber-400 transition-colors">
+                <img src="assets/images/brands/schneider-electric.jpg" alt="schneider-electric"></div>
+              <div
+                class="px-6 py-3 rounded-lg bg-white border w-32 h-24 shadow-sm flex items-center tracking-wider hover:border-amber-400 transition-colors">
+                <img src="assets/images/brands/emerson.png" alt="emerson"></div>
+              <div
+                class="px-6 py-3 rounded-lg bg-white border w-32 h-24 shadow-sm flex items-center tracking-wider hover:border-amber-400 transition-colors">
+                <img src="assets/images/brands/honeywell.png" alt="honeywell"></div>
+              <div
+                class="px-6 py-3 rounded-lg bg-white border w-32 h-24 shadow-sm flex items-center tracking-wider hover:border-amber-400 transition-colors">
+                <img src="assets/images/brands/danfoss.jpg" alt="danfoss"></div>
+              <div
+                class="px-6 py-3 rounded-lg bg-white border w-32 h-24 shadow-sm flex items-center tracking-wider hover:border-amber-400 transition-colors">
+                <img src="assets/images/brands/skf.jpg" alt="skf"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ==================== INDUSTRIES & APPLICATIONS ==================== -->
+      <section class="w-full py-16 md:py-20 bg-white relative border-t border-slate-200/80">
+        <div class="max-w-[1440px] mx-auto px-gutter md:px-gutter">
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+            <div>
+              <div
+                class="inline-flex items-center gap-2 px-2.5 py-1 rounded bg-amber-50 border border-amber-200 text-amber-800 text-xs uppercase font-semibold font-['Space_Grotesk'] tracking-widest mb-3">
+                <span class="material-symbols-outlined text-sm">domain</span>
+                Deployments
+              </div>
+              <h2 class="font-['Space_Grotesk'] text-3xl md:text-4xl font-bold text-[#0a1e3b]">Industries &amp;
+                Applications</h2>
+            </div>
+            <p class="text-slate-600 text-sm md:text-base max-w-md leading-relaxed">
+              Proven performance in critical operating loops where failure is not an option.
+            </p>
+          </div>
+          <!-- Bento Grid of Industries -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Petroleum -->
+            <div
+              class="p-6 rounded-xl bg-white border border-slate-200 shadow-sm hover:shadow-xl hover:border-slate-300 transition-all duration-300 group">
+              <div
+                class="w-14 h-14 rounded-lg bg-amber-50 border border-amber-200 flex items-center justify-center text-amber-600 mb-5 group-hover:scale-105 transition-transform">
+                <span class="material-symbols-outlined text-3xl">oil_barrel</span>
+              </div>
+              <h3
+                class="font-['Space_Grotesk'] text-lg font-bold text-[#0a1e3b] group-hover:text-amber-600 transition-colors">
+                Petroleum Refining</h3>
+              <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                Distillation units, hydrocrackers, delayed cokers, and crude oil offloading terminal transfer loops.
+              </p>
+              <ul class="mt-4 space-y-1.5 text-[11px] text-slate-500 font-medium">
+                <li class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>NACE
+                  MR0175 / Sour gas</li>
+                <li class="flex items-center gap-1.5"><span
+                    class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>Fugitive emissions compliance</li>
+              </ul>
+            </div>
+            <!-- Natural Gas -->
+            <div
+              class="p-6 rounded-xl bg-white border border-slate-200 shadow-sm hover:shadow-xl hover:border-slate-300 transition-all duration-300 group">
+              <div
+                class="w-14 h-14 rounded-lg bg-amber-50 border border-amber-200 flex items-center justify-center text-amber-600 mb-5 group-hover:scale-105 transition-transform">
+                <span class="material-symbols-outlined text-3xl">mode_fan</span>
+              </div>
+              <h3
+                class="font-['Space_Grotesk'] text-lg font-bold text-[#0a1e3b] group-hover:text-amber-600 transition-colors">
+                Natural Gas &amp; LNG</h3>
+              <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                Liquefaction trains, high-pressure pipeline compressor stations, and cryogenic storage tanks.
+              </p>
+              <ul class="mt-4 space-y-1.5 text-[11px] text-slate-500 font-medium">
+                <li class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>-196°C
+                  Cryogenic extended bonnets</li>
+                <li class="flex items-center gap-1.5"><span
+                    class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>Emergency Shutdown (ESD) valves</li>
+              </ul>
+            </div>
+            <!-- Chemical Industry -->
+            <div
+              class="p-6 rounded-xl bg-white border border-slate-200 shadow-sm hover:shadow-xl hover:border-slate-300 transition-all duration-300 group">
+              <div
+                class="w-14 h-14 rounded-lg bg-amber-50 border border-amber-200 flex items-center justify-center text-amber-600 mb-5 group-hover:scale-105 transition-transform">
+                <span class="material-symbols-outlined text-3xl">science</span>
+              </div>
+              <h3
+                class="font-['Space_Grotesk'] text-lg font-bold text-[#0a1e3b] group-hover:text-amber-600 transition-colors">
+                Chemical &amp; Polymer</h3>
+              <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                Corrosive acids, chlor-alkali systems, polymer slurries, and high-temp heat transfer fluids.
+              </p>
+              <ul class="mt-4 space-y-1.5 text-[11px] text-slate-500 font-medium">
+                <li class="flex items-center gap-1.5"><span
+                    class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>Hastelloy / Monel / Inconel metallurgy</li>
+                <li class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>PTFE /
+                  PFA lined flow components</li>
+              </ul>
+            </div>
+            <!-- Electric Power -->
+            <div
+              class="p-6 rounded-xl bg-white border border-slate-200 shadow-sm hover:shadow-xl hover:border-slate-300 transition-all duration-300 group">
+              <div
+                class="w-14 h-14 rounded-lg bg-amber-50 border border-amber-200 flex items-center justify-center text-amber-600 mb-5 group-hover:scale-105 transition-transform">
+                <span class="material-symbols-outlined text-3xl">flash_on</span>
+              </div>
+              <h3
+                class="font-['Space_Grotesk'] text-lg font-bold text-[#0a1e3b] group-hover:text-amber-600 transition-colors">
+                Electric Power</h3>
+              <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                Combined cycle plants, supercritical steam bypass, boiler feedwater loops, and solar-thermal salts.
+              </p>
+              <ul class="mt-4 space-y-1.5 text-[11px] text-slate-500 font-medium">
+                <li class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>Main
+                  steam isolation valves</li>
+                <li class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>High
+                  temperature turbine protection</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ==================== FAST-TRACK RFQ SECTION ==================== -->
+      <section class="w-full py-16 md:py-20 bg-background relative border-t border-slate-200/80" id="rfq-section">
+        <div class="max-w-[1440px] mx-auto px-gutter md:px-gutter relative z-10">
+          <div
+            class="p-8 md:p-12 rounded-2xl bg-gradient-to-r from-slate-900 via-[#0a1e3b] to-slate-900 text-white shadow-xl relative overflow-hidden">
+            <div
+              class="absolute -right-20 -bottom-20 w-80 h-80 bg-amber-500/15 rounded-full blur-3xl pointer-events-none">
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+              <div class="lg:col-span-7 space-y-4">
+                <div
+                  class="inline-flex items-center gap-2 px-2.5 py-1 rounded bg-amber-500/20 text-amber-400 text-xs uppercase font-bold font-['Space_Grotesk'] tracking-wider">
+                  <span class="material-symbols-outlined text-sm">bolt</span>
+                  Fast-Track Engineering RFQ
+                </div>
+                <h2 class="font-['Space_Grotesk'] text-2xl md:text-4xl font-bold text-white leading-tight">
+                  Need Immediate Technical Specifications or Turnkey Procurement?
+                </h2>
+                <p class="text-sm md:text-base text-slate-300 leading-relaxed">
+                  Connect directly with our engineering sales team in Mumbai. We provide certified datasheets, MTC 3.1
+                  material certificates, 3D CAD models, and formal commercial tenders within 24 business hours.
+                </p>
+                <div class="flex flex-wrap gap-6 pt-2 text-xs text-slate-400">
+                  <div class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-amber-400 text-base">support_agent</span>
+                    <span class="">Dedicated Project Engineer Assigned</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-amber-400 text-base">schedule</span>
+                    <span class="">Sub-24h Technical Dispatch</span>
+                  </div>
+                </div>
+              </div>
+              <div class="lg:col-span-5 bg-white text-slate-800 p-6 rounded-xl shadow-lg border border-slate-200">
+                <form class="space-y-4" id="quickRfqForm"
+                  onsubmit="event.preventDefault(); alert('Inquiry received. A SHAIKON engineer will respond within 24 hours.');">
+                  <div>
+                    <label
+                      class="block text-[11px] font-bold text-slate-600 uppercase tracking-wider font-['Space_Grotesk'] mb-1">Company
+                      / Organization</label>
+                    <input
+                      class="w-full px-3.5 py-2.5 rounded bg-slate-50 border border-slate-200 text-sm text-slate-900 placeholder:text-slate-400 outline-none focus:border-amber-500 transition-colors"
+                      placeholder="e.g. National Petrochem Corp" required="" type="text">
+                  </div>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                      <label
+                        class="block text-[11px] font-bold text-slate-600 uppercase tracking-wider font-['Space_Grotesk'] mb-1">Work
+                        Email</label>
+                      <input
+                        class="w-full px-3.5 py-2.5 rounded bg-slate-50 border border-slate-200 text-sm text-slate-900 placeholder:text-slate-400 outline-none focus:border-amber-500 transition-colors"
+                        placeholder="procurement@corp.com" required="" type="email">
+                    </div>
+                    <div>
+                      <label
+                        class="block text-[11px] font-bold text-slate-600 uppercase tracking-wider font-['Space_Grotesk'] mb-1">Scope
+                        Requirement</label>
+                      <select
+                        class="w-full px-3.5 py-2.5 rounded bg-slate-50 border border-slate-200 text-sm text-slate-900 outline-none focus:border-amber-500 transition-colors font-medium">
+                        <option>Ball Valves &amp; Actuation</option>
+                        <option>Gate / Globe / Check Valves</option>
+                        <option>Triple Offset Butterfly Valves</option>
+                        <option>Global Trading &amp; Automation</option>
+                        <option>Turnkey Energy Systems</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div>
+                    <label
+                      class="block text-[11px] font-bold text-slate-600 uppercase tracking-wider font-['Space_Grotesk'] mb-1">Project
+                      Details / Tag Numbers</label>
+                    <textarea
+                      class="w-full px-3.5 py-2 rounded bg-slate-50 border border-slate-200 text-sm text-slate-900 placeholder:text-slate-400 outline-none focus:border-amber-500 transition-colors resize-none"
+                      placeholder="Class rating, size, quantity, delivery port..." rows="2"></textarea>
+                  </div>
+                  <button
+                    class="w-full py-3.5 rounded bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs uppercase tracking-widest font-['Space_Grotesk'] transition-all shadow-md flex items-center justify-center gap-2"
+                    type="submit">
+                    <span class="">Submit RFQ to Engineering Desk</span>
+                    <span class="material-symbols-outlined text-sm">send</span>
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <script>
+      // Banner Slider Logic
+      (function () {
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.hero-slide');
+        const dashes = document.querySelectorAll('.slider-dash');
+        const totalSlides = slides.length;
+        let autoplayInterval;
+
+        function goToSlide(index) {
+          currentSlide = (index + totalSlides) % totalSlides;
+          slides.forEach((slide, idx) => {
+            if (idx === currentSlide) {
+              slide.classList.remove('opacity-0', 'pointer-events-none', 'z-0');
+              slide.classList.add('opacity-100', 'z-10');
+            } else {
+              slide.classList.remove('opacity-100', 'z-10');
+              slide.classList.add('opacity-0', 'pointer-events-none', 'z-0');
+            }
+          });
+
+          dashes.forEach((dash, idx) => {
+            if (idx === currentSlide) {
+              dash.classList.remove('w-6', 'bg-slate-200');
+              dash.classList.add('w-10', 'bg-amber-500');
+            } else {
+              dash.classList.remove('w-10', 'bg-amber-500');
+              dash.classList.add('w-6', 'bg-slate-200');
+            }
+          });
+        }
+
+        const prevBtn = document.getElementById('prevSlideBtn');
+        const nextBtn = document.getElementById('nextSlideBtn');
+
+        if (prevBtn && nextBtn) {
+          prevBtn.addEventListener('click', () => {
+            resetAutoplay();
+            goToSlide(currentSlide - 1);
+          });
+          nextBtn.addEventListener('click', () => {
+            resetAutoplay();
+            goToSlide(currentSlide + 1);
+          });
+        }
+
+        dashes.forEach(dash => {
+          dash.addEventListener('click', (e) => {
+            resetAutoplay();
+            const index = parseInt(e.currentTarget.getAttribute('data-index'), 10);
+            goToSlide(index);
+          });
+        });
+
+        function startAutoplay() {
+          autoplayInterval = setInterval(() => {
+            goToSlide(currentSlide + 1);
+          }, 7000);
+        }
+
+        function resetAutoplay() {
+          clearInterval(autoplayInterval);
+          startAutoplay();
+        }
+
+        startAutoplay();
+
+        // Trading tabs switcher
+        const tabButtons = document.querySelectorAll('.trade-tab');
+        const tabContentContainer = document.getElementById('tab-content');
+
+        const tabData = {
+          automation: [
+            { title: 'PLC & Distributed DCS', icon: 'memory', desc: 'Certified supplier of Emerson DeltaV, Siemens S7-1500, ABB Ability, and Schneider Modicon control architectures.' },
+            { title: 'Variable Frequency Drives', icon: 'speed', desc: 'Danfoss VLT series, ABB ACS880 heavy torque drives, and Siemens Sinamics engineered cabinets.' },
+            { title: 'Condition Monitoring', icon: 'troubleshoot', desc: 'SKF Multilog systems, vibration sensors, and thermal diagnostic telemetry for remote predictive maintenance.' }
+          ],
+          electrical: [
+            { title: 'Medium & High Voltage Switchgear', icon: 'electric_meter', desc: 'SF6 gas-insulated switchgear (GIS), air-insulated panels, vacuum breakers from ABB & Schneider.' },
+            { title: 'Power Transformers & Busducts', icon: 'electrical_services', desc: 'Oil-immersed, dry type cast resin power transformers and sandwich isolated phase busbar systems.' },
+            { title: 'Motor Control Centers (MCC)', icon: 'settings_power', desc: 'Intelligent draw-out low voltage MCCs with Arc-fault containment to IEC TR 61641.' }
+          ],
+          pumps: [
+            { title: 'API 610 Process Pumps', icon: 'water', desc: 'End suction, between-bearing, and vertical turbine multi-stage pumping units for high pressure.' },
+            { title: 'Centrifugal Gas Compressors', icon: 'compress', desc: 'Heavy duty barrel-type gas booster compressors for gas turbine fuel conditioning.' },
+            { title: 'Mechanical Seals & Auxiliary', icon: 'cyclone', desc: 'Dry gas seals, API Plan 53B closed pressurized barrier fluid systems for volatile media.' }
+          ],
+          instrumentation: [
+            { title: 'Smart Pressure Transmitters', icon: 'speed', desc: 'Rosemount 3051S differential, gauge, and absolute transmitters with WirelessHART capability.' },
+            { title: 'Coriolis & Vortex Flow Meters', icon: 'waves', desc: 'High accuracy mass flow rate measurement under extreme thermal and multiphase liquid conditions.' },
+            { title: 'Guided Wave Radar Level', icon: 'height', desc: 'Interface level measurement in crude settling drums and high-temp boiler steam drums.' }
+          ]
+        };
+
+        tabButtons.forEach(btn => {
+          btn.addEventListener('click', () => {
+            const target = btn.getAttribute('data-target');
+
+            tabButtons.forEach(b => {
+              b.classList.remove('bg-[#0a1e3b]', 'text-white', 'shadow-sm');
+              b.classList.add('bg-white', 'border', 'border-slate-200', 'text-slate-700');
+            });
+
+            btn.classList.remove('bg-white', 'border', 'border-slate-200', 'text-slate-700');
+            btn.classList.add('bg-[#0a1e3b]', 'text-white', 'shadow-sm');
+
+            if (tabData[target] && tabContentContainer) {
+              tabContentContainer.innerHTML = tabData[target].map(item => `
+            <div class="p-5 rounded-lg bg-slate-50 border border-slate-100 hover:border-amber-200 transition-all">
+              <div class="flex items-center gap-3 mb-3">
+                <span class="material-symbols-outlined text-amber-600 text-2xl">${item.icon}</span>
+                <h4 class="font-['Space_Grotesk'] text-base font-bold text-[#0a1e3b]">${item.title}</h4>
+              </div>
+              <p class="text-xs text-slate-600 leading-relaxed">${item.desc}</p>
+            </div>
+          `).join('');
+            }
+          });
+        });
+
+      })();
+    </script>
+  </main>
+  <footer class="w-full bg-[#051424] border-t border-slate-800 text-slate-400 font-['Inter']">
+    <div class="max-w-[1440px] mx-auto px-gutter md:px-gutter pt-space-xl pb-space-lg">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-space-lg mb-space-xl">
+        <div class="lg:col-span-4 space-y-space-md">
+          <div class="flex items-center gap-space-sm"><img alt="SHAIKON" class="h-10 w-auto object-contain"
+              src="assets/images/logo.jpg">
+            <div class="flex flex-col"><span
+                class="font-['Space_Grotesk'] text-xl font-bold text-white tracking-tight uppercase">SHAIKON</span><span
+                class="text-[10px] uppercase font-semibold text-amber-400 tracking-widest leading-none font-['Space_Grotesk']">ENGINEERING CO.</span></div>
+          </div>
+          <p class="text-sm text-slate-400 leading-relaxed max-w-sm">Pioneering precision heavy engineering,
+            high-integrity mechanical fabrication, and international industrial trade logistics for marine, energy, and
+            defense infrastructures.</p>
+          <div class="pt-space-xs"><span
+              class="text-xs text-amber-400 font-bold font-['Space_Grotesk'] block uppercase tracking-widest mb-space-xs">Certified
+              Standards</span>
+            <div class="flex flex-wrap gap-space-xs"><span
+                class="px-2.5 py-1 bg-slate-800 border border-slate-700 font-['Space_Grotesk'] text-xs font-semibold text-amber-400 rounded">ISO
+                9001:2015</span><span
+                class="px-2.5 py-1 bg-slate-800 border border-slate-700 font-['Space_Grotesk'] text-xs font-semibold text-amber-400 rounded">ISO
+                14001:2015</span><span
+                class="px-2.5 py-1 bg-slate-800 border border-slate-700 font-['Space_Grotesk'] text-xs font-semibold text-amber-400 rounded">ISO
+                45001:2018</span></div>
+          </div>
+        </div>
+        <div class="lg:col-span-2 space-y-space-sm"><span
+            class="font-['Space_Grotesk'] text-sm font-bold text-white block uppercase tracking-wider">Navigation</span>
+          <ul class="space-y-space-xs">
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="home" href="#">Home Overview</a></li>
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="about-us" href="#">Corporate Profile</a></li>
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="products" href="#">Precision Components</a></li>
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="trading" href="#">Global Sourcing</a></li>
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="applications" href="#">Industry Sectors</a></li>
+          </ul>
+        </div>
+        <div class="lg:col-span-3 space-y-space-sm"><span
+            class="font-['Space_Grotesk'] text-sm font-bold text-white block uppercase tracking-wider">Technical
+            Hub</span>
+          <ul class="space-y-space-xs">
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="catalogue" href="#">Product Spec Sheet (PDF)</a></li>
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="request-a-quote" href="#">Procurement Portal</a></li>
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="applications" href="#">Metallurgical Testing</a></li>
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="contact-us" href="#">Vendor Registration</a></li>
+          </ul>
+        </div>
+        <div class="lg:col-span-3 space-y-space-sm"><span
+            class="font-['Space_Grotesk'] text-sm font-bold text-white block uppercase tracking-wider">Headquarters</span>
+          <div class="space-y-space-xs text-sm text-slate-400">
+            <p class="text-white font-medium">SHAIKON Engineering Works Ltd.</p>
+            <p class="">Plot 48, Industrial Growth Zone, MIDC Industrial Area, Andheri East, Mumbai, Maharashtra 400093,
+              India</p>
+            <div class="pt-space-xs space-y-space-xs">
+              <p class="flex items-center gap-2"><span
+                  class="text-xs text-amber-400 font-bold uppercase font-['Space_Grotesk']">Direct:</span> +91 (22)
+                6890-4100</p>
+              <p class="flex items-center gap-2"><span
+                  class="text-xs text-amber-400 font-bold uppercase font-['Space_Grotesk']">Inquiries:</span>
+                trade@shaikon-eng.com</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="pt-space-lg border-t border-slate-800 flex flex-col md:flex-row items-center justify-between gap-space-md">
+        <p class="text-xs text-slate-400 text-center md:text-left">© 2025 SHAIKON Engineering Company. All rights
+          reserved. Precision Manufacturing &amp; Global Trade Division.</p>
+        <p class="text-xs text-slate-500 font-['Space_Grotesk'] text-center md:text-right">ISO 9001 / 14001 / 45001
+          Integrated Management System Certified Entity.</p>
+      </div>
+    </div>
+  </footer>
+
+
+</body>
+
+</html>

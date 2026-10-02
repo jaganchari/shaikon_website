@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <meta content="web_standard" name="shell-type" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Poppins:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <style>
+    @layer base {
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        overscroll-behavior: none;
+      }
+
+      main> :first-child {
+        margin-top: 0 !important;
+      }
+
+      main> :last-child {
+        margin-bottom: 0 !important;
+      }
+    }
+
+    ::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script
+    id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "secondary-fixed": "#ffdcc3", "secondary-fixed-dim": "#ffb77d", "on-primary-container": "#7586a9", "tertiary-container": "#011d43", "tertiary-fixed": "#d7e2ff", "tertiary-fixed-dim": "#b1c7f6", "on-tertiary-container": "#7086b1", "surface-container-highest": "#d3e4fe", "primary-container": "#0a1e3b", "on-background": "#0b1c30", "surface-container": "#e5eeff", "primary-fixed": "#d6e3ff", "on-primary-fixed-variant": "#364766", "error-container": "#ffdad6", "on-primary-fixed": "#071b38", "on-secondary-fixed-variant": "#6e3900", "surface-dim": "#cbdbf5", "on-secondary-container": "#663500", "outline": "#75777e", "surface-tint": "#4d5f7f", "on-secondary-fixed": "#2f1500", "inverse-on-surface": "#eaf1ff", "on-secondary": "#ffffff", "on-tertiary-fixed": "#001b3f", "inverse-primary": "#b5c7ec", "error": "#ba1a1a", "surface-container-low": "#eff4ff", "secondary": "#d97706", "primary": "#0a1e3b", "secondary-container": "#f59e0b", "outline-variant": "#c5c6ce", "on-primary": "#ffffff", "surface-bright": "#f8f9ff", "primary-fixed-dim": "#b5c7ec", "on-error-container": "#93000a", "inverse-surface": "#213145", "tertiary": "#000412", "surface-container-lowest": "#ffffff", "surface-variant": "#d3e4fe", "on-tertiary": "#ffffff", "on-surface-variant": "#44474d", "surface-container-high": "#dce9ff", "on-error": "#ffffff", "surface": "#f8f9ff", "on-tertiary-fixed-variant": "#31476e", "background": "#f8f9ff", "on-surface": "#0b1c30" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "gutter": "1.5rem", "space-xl": "2.5rem", "margin-md": "3rem", "space-md": "1rem", "gutter-sm": "1rem", "margin-lg": "5rem", "space-xs": "0.25rem", "gutter-lg": "2rem", "space-sm": "0.5rem", "space-lg": "1.5rem", "margin": "1.5rem" }, "fontFamily": { "display-hero-mobile": ["Space Grotesk"], "body-sm": ["Inter"], "headline-sm": ["Space Grotesk"], "label-sm": ["Space Grotesk"], "headline-md": ["Space Grotesk"], "headline-xl-mobile": ["Space Grotesk"], "body-lg": ["Inter"], "headline-lg-mobile": ["Space Grotesk"], "label-numeric": ["Space Grotesk"], "body-md": ["Inter"], "label-lg": ["Space Grotesk"], "headline-lg": ["Space Grotesk"], "headline-xl": ["Space Grotesk"], "display-hero": ["Space Grotesk"] }, "fontSize": { "display-hero-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-sm": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "400" }], "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "500" }], "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "600" }], "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "500" }], "headline-xl-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "600" }], "label-numeric": ["48px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "display-hero": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "700" }] } } } };</script>
+</head>
+
+<body
+  class="bg-surface font-body-md text-body-md text-slate-800 min-h-screen selection:bg-amber-500 selection:text-white">
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-xl border-b border-slate-200/80 shadow-sm">
+    <div
+      class="h-20 w-full max-w-[1440px] mx-auto px-gutter md:px-gutter flex items-center justify-between gap-space-md">
+      <a href="index.html" class="flex items-center gap-space-md shrink-0"><img alt="SHAIKON" class="h-12 w-auto object-contain"
+          src="assets/images/logo.jpg">
+        <div class="flex flex-col"><span
+            class="font-['Space_Grotesk'] text-[26px] font-bold text-slate-900 tracking-tight leading-none uppercase"><span
+              class="text-amber-600">SHAI</span><span class="text-slate-900">KON</span></span><span
+            class="text-[11px] text-slate-600 uppercase tracking-widest font-semibold font-['Space_Grotesk']">Engineering
+            Co.</span></div>
+        </a>
+      <nav class="hidden xl:flex items-center gap-space-xs p-space-xs bg-slate-100 rounded-lg"><a aria-current="page"
+          class="px-space-md py-space-sm rounded font-['Space_Grotesk'] text-m tracking-wide whitespace-nowrap text-slate-800 hover:text-slate-900 hover:bg-white/60 transition-all duration-200"
+          data-path="home" href="index.html">Home</a><a
+          class="px-space-md py-space-sm rounded font-['Space_Grotesk'] text-m tracking-wide whitespace-nowrap text-slate-800 hover:text-slate-900 hover:bg-white/60 transition-all duration-200"
+          data-path="about-us" href="about_us.html">About Us</a><a
+          class="px-space-md py-space-sm rounded font-['Space_Grotesk'] text-m tracking-wide whitespace-nowrap text-slate-800 hover:text-slate-900 hover:bg-white/60 transition-all duration-200"
+          data-path="products" href="products.html">Products</a><a
+          class="px-space-md py-space-sm rounded font-['Space_Grotesk'] text-m font-semibold tracking-wide whitespace-nowrap transition-all duration-200 bg-white text-amber-600 shadow-sm border border-slate-200/50"
+          data-path="trading" href="trading.html">Trading</a><a
+          class="px-space-md py-space-sm rounded font-['Space_Grotesk'] text-m tracking-wide whitespace-nowrap text-slate-800 hover:text-slate-900 hover:bg-white/60 transition-all duration-200"
+          data-path="applications" href="applications.html">Applications</a><a
+          class="px-space-md py-space-sm rounded font-['Space_Grotesk'] text-m tracking-wide whitespace-nowrap text-slate-800 hover:text-slate-900 hover:bg-white/60 transition-all duration-200"
+          data-path="contact-us" href="contact_us.html">Contact Us</a></nav>
+      <div class="flex items-center gap-space-md shrink-0"><a
+          class="hidden sm:inline-flex items-center justify-center px-space-md py-space-sm font-['Space_Grotesk'] text-xs text-slate-700 hover:text-amber-600 transition-colors uppercase tracking-wider font-semibold"
+          data-path="catalogue" href="#">Catalogue</a><a
+          class="p-[1px] rounded bg-gradient-to-r from-amber-500 via-amber-400 to-amber-600 shadow-[0_2px_10px_rgba(217,119,6,0.25)] transition-all duration-200 hover:shadow-[0_4px_16px_rgba(217,119,6,0.35)]"
+          data-path="request-a-quote" href="#rfq-section">
+          <div class="px-space-md py-space-sm bg-white hover:bg-amber-50/50 rounded transition-colors"><span
+              class="font-['Space_Grotesk'] text-xs text-amber-700 tracking-wider uppercase font-bold">Request a
+              Quote</span></div>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main class="w-full pt-20 bg-[#f8f9ff]">
+    <div class="flex flex-col w-full font-['Poppins']">
+      <!-- TOP HERO BANNER (Clean Light Surface with subtle ambient glow) -->
+      <section class="relative w-full overflow-hidden bg-white pt-10 pb-20 md:pb-24 border-b border-slate-200">
+        <div class="absolute -top-32 -left-32 w-96 h-96 bg-amber-400/10 rounded-full blur-3xl pointer-events-none">
+        </div>
+        <div
+          class="absolute top-1/2 -right-40 w-[30rem] h-[30rem] bg-blue-500/5 rounded-full blur-[100px] pointer-events-none">
+        </div>
+        <div class="relative max-w-[1440px] mx-auto px-gutter md:px-gutter-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-7 space-y-6">
+              <div
+                class="inline-flex items-center gap-2 px-3 py-1 rounded bg-amber-50 border border-amber-200/80 text-amber-800">
+                <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span><span
+                  class="font-label-sm text-label-sm uppercase tracking-widest text-amber-800 font-semibold font-['Space_Grotesk']">Tier-1
+                  Industrial Procurement Network</span></div>
+              <h1
+                class="font-['Space_Grotesk'] text-display-hero text-[#0a1e3b] tracking-tight leading-[1.08] uppercase font-bold">
+                Global Trading &amp; <span class="text-amber-600">Industrial Sourcing</span></h1>
+              <p class="font-body-lg text-body-lg text-slate-600 max-w-2xl leading-relaxed">Comprehensive multi-brand
+                supply chain solutions sourcing premium automation, instrumentation, electrical, mechanical, and
+                renewable energy equipment for EPC contractors, plant operators, and industrial enterprises worldwide.
+              </p>
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-2">
+                <div class="p-4 rounded-xl bg-white border border-slate-200 shadow-sm"><span
+                    class="font-['Space_Grotesk'] text-headline-md sm:text-headline-lg text-amber-600 font-bold block leading-none">120+</span><span
+                    class="font-label-sm text-label-sm text-slate-500 uppercase tracking-wider block mt-2 font-medium">Authorized
+                    OEM Lines</span></div>
+                <div class="p-4 rounded-xl bg-white border border-slate-200 shadow-sm"><span
+                    class="font-['Space_Grotesk'] text-headline-md sm:text-headline-lg text-[#0a1e3b] font-bold block leading-none">48h</span><span
+                    class="font-label-sm text-label-sm text-slate-500 uppercase tracking-wider block mt-2 font-medium">RFQ
+                    Response SLA</span></div>
+                <div class="p-4 rounded-xl bg-white border border-slate-200 shadow-sm"><span
+                    class="font-['Space_Grotesk'] text-headline-md sm:text-headline-lg text-amber-600 font-bold block leading-none">42</span><span
+                    class="font-label-sm text-label-sm text-slate-500 uppercase tracking-wider block mt-2 font-medium">Export
+                    Hubs</span></div>
+                <div class="p-4 rounded-xl bg-white border border-slate-200 shadow-sm"><span
+                    class="font-['Space_Grotesk'] text-headline-md sm:text-headline-lg text-[#0a1e3b] font-bold block leading-none">100%</span><span
+                    class="font-label-sm text-label-sm text-slate-500 uppercase tracking-wider block mt-2 font-medium">MTC
+                    Verified</span></div>
+              </div>
+              <div class="flex flex-wrap items-center gap-4 pt-2"><a
+                  class="px-6 py-3.5 rounded bg-amber-500 text-slate-950 font-['Space_Grotesk'] text-label-lg font-bold uppercase tracking-wider transition-all duration-200 hover:bg-amber-400 shadow-[0_4px_16px_rgba(217,119,6,0.25)] flex items-center gap-2"
+                  href="#rfq-section"><span>Submit RFQ Schedule</span><span
+                    class="material-symbols-outlined text-[18px]">arrow_forward</span></a><a
+                  class="px-6 py-3.5 rounded bg-white text-slate-800 border border-slate-200 shadow-sm font-['Space_Grotesk'] text-label-lg font-semibold uppercase tracking-wider transition-all duration-200 hover:bg-slate-50 hover:text-amber-700 flex items-center gap-2"
+                  href="#brands-showcase"><span>Explore Brand Matrix</span><span
+                    class="material-symbols-outlined text-[18px]">grid_view</span></a></div>
+            </div>
+            <div class="lg:col-span-5 relative">
+              <div
+                class="relative w-full h-[460px] rounded-xl overflow-hidden shadow-xl bg-slate-900 border border-slate-200">
+                <img class="w-full h-full object-cover"
+                  data-alt="High tech industrial machinery control room showing modern SCADA interface monitors, glowing fiber optic server cables, automated robotic arm components in deep marine blue ambient lighting with sharp gold highlights, ultra realistic industrial manufacturing atmosphere."
+                  src="assets/images/global-trading_industrial-sourcing.png" />
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+                <div
+                  class="absolute bottom-4 left-4 right-4 p-4 rounded-lg bg-white/95 backdrop-blur-md shadow-lg flex items-center justify-between border border-slate-200">
+                  <div class="flex items-center gap-3 min-w-0">
+                    <div
+                      class="w-10 h-10 rounded bg-amber-50 border border-amber-200 flex items-center justify-center shrink-0">
+                      <span class="material-symbols-outlined text-amber-600">verified_user</span></div>
+                    <div class="min-w-0">
+                      <p class="font-['Space_Grotesk'] text-label-lg text-slate-900 truncate font-bold">Global
+                        Distribution Terminal</p>
+                      <p class="font-body-sm text-[12px] text-slate-500 truncate">Active Dispatch: Europe, MENA, APAC
+                        &amp; Americas</p>
+                    </div>
+                  </div><span
+                    class="px-2.5 py-1 rounded bg-amber-100 text-amber-800 font-['Space_Grotesk'] text-label-sm uppercase tracking-wider shrink-0 font-bold">Live</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 6 CORE TRADING DIVISIONS SECTION (Light Slate Section) -->
+      <section class="py-24 bg-slate-50 relative border-b border-slate-200">
+        <div class="max-w-[1440px] mx-auto px-gutter md:px-gutter-lg">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
+            <div class="space-y-2"><span
+                class="font-['Space_Grotesk'] text-label-sm uppercase tracking-widest text-amber-700 font-bold block">Engineered
+                Sourcing Divisions</span>
+              <h2 class="font-['Space_Grotesk'] text-headline-xl text-slate-900 font-bold uppercase tracking-tight">6
+                Core Trading Divisions</h2>
+            </div>
+            <p class="font-body-md text-body-md text-slate-600 max-w-md">End-to-end procurement contracts spanning
+              critical automation, electromechanical frameworks, fluid process units, and renewable micro-grids.</p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div
+              class="group p-8 rounded-xl bg-white border border-slate-200 transition-all duration-300 hover:shadow-xl hover:-translate-y-1 shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-6"><span
+                    class="font-['Space_Grotesk'] text-3xl text-amber-600 font-bold">01</span><span
+                    class="material-symbols-outlined text-slate-700 text-3xl group-hover:text-amber-600 transition-colors">precision_manufacturing</span>
+                </div>
+                <h3
+                  class="font-['Space_Grotesk'] text-headline-sm text-[#0a1e3b] font-bold mb-3 group-hover:text-amber-600 transition-colors">
+                  Automation &amp; Process Instrumentation</h3>
+                <p class="font-body-sm text-body-sm text-slate-600 mb-6 leading-relaxed">Real-time telemetry and
+                  supervisory logic units engineered for continuous industrial operations.</p>
+                <div class="space-y-2 mb-6">
+                  <div class="flex items-center gap-2 text-slate-700 font-body-sm text-body-sm"><span
+                      class="w-1.5 h-1.5 rounded-full bg-amber-500"></span><span>PLCs, DCS Modules &amp; SCADA
+                      Gateways</span></div>
+                  <div class="flex items-center gap-2 text-slate-700 font-body-sm text-body-sm"><span
+                      class="w-1.5 h-1.5 rounded-full bg-amber-500"></span><span>HMIs &amp; Industrial Operator
+                      Terminals</span></div>
+                  <div class="flex items-center gap-2 text-slate-700 font-body-sm text-body-sm"><span
+                      class="w-1.5 h-1.5 rounded-full bg-amber-500"></span><span>Pressure, Temperature &amp; Flow
+                      Transmitters</span></div>
+                  <div class="flex items-center gap-2 text-slate-700 font-body-sm text-body-sm"><span
+                      class="w-1.5 h-1.5 rounded-full bg-amber-500"></span><span>Level Sensors &amp; Online Analytical
+                      Instruments</span></div>
+                </div>
+              </div>
+              <div class="pt-4 flex items-center justify-between border-t border-slate-100"><span
+                  class="font-['Space_Grotesk'] font-medium text-label-sm text-slate-500 uppercase tracking-wider">Lead
+                  Time: 3-10 Days</span><a
+                  class="font-['Space_Grotesk'] text-label-sm uppercase text-amber-600 font-bold flex items-center gap-1 group-hover:translate-x-1 transition-transform"
+                  href="#rfq-section"><span>Source Items</span><span
+                    class="material-symbols-outlined text-[16px]">arrow_forward</span></a></div>
+            </div>
+            <div
+              class="group p-8 rounded-xl bg-white border border-slate-200 transition-all duration-300 hover:shadow-xl hover:-translate-y-1 shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-6"><span
+                    class="font-['Space_Grotesk'] text-3xl text-amber-600 font-bold">02</span><span
+                    class="material-symbols-outlined text-slate-700 text-3xl group-hover:text-amber-600 transition-colors">electric_bolt</span>
+                </div>
+                <h3
+                  class="font-['Space_Grotesk'] text-headline-sm text-[#0a1e3b] font-bold mb-3 group-hover:text-amber-600 transition-colors">
+                  Electrical Hardware &amp; Power Distribution</h3>
+                <p class="font-body-sm text-body-sm text-slate-600 mb-6 leading-relaxed">Industrial grade medium and low
+                  voltage balance of plant equipment built to IEC/NEMA standards.</p>
+                <div class="space-y-2 mb-6">
+                  <div class="flex items-center gap-2 text-slate-700 font-body-sm text-body-sm"><span
+                      class="w-1.5 h-1.5 rounded-full bg-amber-500"></span><span>MV/LV Switchgear &amp; Motor Control
+                      Centers</span></div>
+                  <div class="flex items-center gap-2 text-slate-700 font-body-sm text-body-sm"><span
+                      class="w-1.5 h-1.5 rounded-full bg-amber-500"></span><span>Circuit Breakers (ACB, MCCB, VCB
+                      Units)</span></div>
+                  <div class="flex items-center gap-2 text-slate-700 font-body-sm text-body-sm"><span
+                      class="w-1.5 h-1.5 rounded-full bg-amber-500"></span><span>Contactors &amp; Solid-State Overload
+                      Relays</span></div>
+                  <div class="flex items-center gap-2 text-slate-700 font-body-sm text-body-sm"><span
+                      class="w-1.5 h-1.5 rounded-full bg-amber-500"></span><span>Variable Frequency Drives (VFD) &amp;
+                      Heavy UPS</span></div>
+                </div>
+              </div>
+              <div class="pt-4 flex items-center justify-between border-t border-slate-100"><span
+                  class="font-['Space_Grotesk'] font-medium text-label-sm text-slate-500 uppercase tracking-wider">Lead
+                  Time: 5-14 Days</span><a
+                  class="font-['Space_Grotesk'] text-label-sm uppercase text-amber-600 font-bold flex items-center gap-1 group-hover:translate-x-1 transition-transform"
+                  href="#rfq-section"><span>Source Items</span><span
+                    class="material-symbols-outlined text-[16px]">arrow_forward</span></a></div>
+            </div>
+            <div
+              class="group p-8 rounded-xl bg-white border border-slate-200 transition-all duration-300 hover:shadow-xl hover:-translate-y-1 shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-6"><span
+                    class="font-['Space_Grotesk'] text-3xl text-amber-600 font-bold">03</span><span
+                    class="material-symbols-outlined text-slate-700 text-3xl group-hover:text-amber-600 transition-colors">settings_slow_motion</span>
+                </div>
+                <h3
+                  class="font-['Space_Grotesk'] text-headline-sm text-[#0a1e3b] font-bold mb-3 group-hover:text-amber-600 transition-colors">
+                  Pumps, Motors &amp; Precision Bearings</h3>
+                <p class="font-body-sm text-body-sm text-slate-600 mb-6 leading-relaxed">Extreme-duty rotating machinery
+                  engineered for heavy chemical, offshore, and mineral processing environments.</p>
+                <div class="space-y-2 mb-6">
+                  <div class="flex items-center gap-2 text-slate-700 font-body-sm text-body-sm"><span
+                      class="w-1.5 h-1.5 rounded-full bg-amber-500"></span><span>Heavy Industrial Centrifugal &amp; API
+                      610 Pumps</span></div>
+                  <div class="flex items-center gap-2 text-slate-700 font-body-sm text-body-sm"><span
+                      class="w-1.5 h-1.5 rounded-full bg-amber-500"></span><span>Electric IE3/IE4 Energy-Efficient
+                      Motors</span></div>
+                  <div class="flex items-center gap-2 text-slate-700 font-body-sm text-body-sm"><span
+                      class="w-1.5 h-1.5 rounded-full bg-amber-500"></span><span>Heavy Duty Geared Motors &amp;
+                      Transmission Units</span></div>
+                  <div class="flex items-center gap-2 text-slate-700 font-body-sm text-body-sm"><span
+                      class="w-1.5 h-1.5 rounded-full bg-amber-500"></span><span>Cartridge Mechanical Seals &amp;
+                      Precision Bearings</span></div>
+                </div>
+              </div>
+              <div class="pt-4 flex items-center justify-between border-t border-slate-100"><span
+                  class="font-['Space_Grotesk'] font-medium text-label-sm text-slate-500 uppercase tracking-wider">Lead
+                  Time: 7-21 Days</span><a
+                  class="font-['Space_Grotesk'] text-label-sm uppercase text-amber-600 font-bold flex items-center gap-1 group-hover:translate-x-1 transition-transform"
+                  href="#rfq-section"><span>Source Items</span><span
+                    class="material-symbols-outlined text-[16px]">arrow_forward</span></a></div>
+            </div>
+            <div
+              class="group p-8 rounded-xl bg-white border border-slate-200 transition-all duration-300 hover:shadow-xl hover:-translate-y-1 shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-6"><span
+                    class="font-['Space_Grotesk'] text-3xl text-amber-600 font-bold">04</span><span
+                    class="material-symbols-outlined text-slate-700 text-3xl group-hover:text-amber-600 transition-colors">valve</span>
+                </div>
+                <h3
+                  class="font-['Space_Grotesk'] text-headline-sm text-[#0a1e3b] font-bold mb-3 group-hover:text-amber-600 transition-colors">
+                  Specialized Industrial Valves &amp; Actuation</h3>
+                <p class="font-body-sm text-body-sm text-slate-600 mb-6 leading-relaxed">Critical flow regulation
+                  systems capable of handling corrosive slurries, superheated steam, and cryogenic fluids.</p>
+                <div class="space-y-2 mb-6">
+                  <div class="flex items-center gap-2 text-slate-700 font-body-sm text-body-sm"><span
+                      class="w-1.5 h-1.5 rounded-full bg-amber-500"></span><span>Pneumatic &amp; Electric Quarter-Turn
+                      Actuators</span></div>
+                  <div class="flex items-center gap-2 text-slate-700 font-body-sm text-body-sm"><span
+                      class="w-1.5 h-1.5 rounded-full bg-amber-500"></span><span>Explosion-Proof Solenoid Valves &amp;
+                      Positioners</span></div>
+                  <div class="flex items-center gap-2 text-slate-700 font-body-sm text-body-sm"><span
+                      class="w-1.5 h-1.5 rounded-full bg-amber-500"></span><span>ASME Pilot-Operated Safety Relief
+                      Valves</span></div>
+                  <div class="flex items-center gap-2 text-slate-700 font-body-sm text-body-sm"><span
+                      class="w-1.5 h-1.5 rounded-full bg-amber-500"></span><span>Cryogenic Globe, Gate &amp; Severe
+                      Service Valves</span></div>
+                </div>
+              </div>
+              <div class="pt-4 flex items-center justify-between border-t border-slate-100"><span
+                  class="font-['Space_Grotesk'] font-medium text-label-sm text-slate-500 uppercase tracking-wider">Lead
+                  Time: 5-18 Days</span><a
+                  class="font-['Space_Grotesk'] text-label-sm uppercase text-amber-600 font-bold flex items-center gap-1 group-hover:translate-x-1 transition-transform"
+                  href="#rfq-section"><span>Source Items</span><span
+                    class="material-symbols-outlined text-[16px]">arrow_forward</span></a></div>
+            </div>
+            <div
+              class="group p-8 rounded-xl bg-white border border-slate-200 transition-all duration-300 hover:shadow-xl hover:-translate-y-1 shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-6"><span
+                    class="font-['Space_Grotesk'] text-3xl text-amber-600 font-bold">05</span><span
+                    class="material-symbols-outlined text-slate-700 text-3xl group-hover:text-amber-600 transition-colors">solar_power</span>
+                </div>
+                <h3
+                  class="font-['Space_Grotesk'] text-headline-sm text-[#0a1e3b] font-bold mb-3 group-hover:text-amber-600 transition-colors">
+                  Solar &amp; Clean Energy Storage (BESS)</h3>
+                <p class="font-body-sm text-body-sm text-slate-600 mb-6 leading-relaxed">Industrial and commercial grade
+                  renewable generation components and containerized battery storage.</p>
+                <div class="space-y-2 mb-6">
+                  <div class="flex items-center gap-2 text-slate-700 font-body-sm text-body-sm"><span
+                      class="w-1.5 h-1.5 rounded-full bg-amber-500"></span><span>Tier-1 Bifacial N-Type PV Solar
+                      Modules</span></div>
+                  <div class="flex items-center gap-2 text-slate-700 font-body-sm text-body-sm"><span
+                      class="w-1.5 h-1.5 rounded-full bg-amber-500"></span><span>String &amp; Central Hybrid
+                      Utility-Scale Inverters</span></div>
+                  <div class="flex items-center gap-2 text-slate-700 font-body-sm text-body-sm"><span
+                      class="w-1.5 h-1.5 rounded-full bg-amber-500"></span><span>Containerized LiFePO4 Energy Storage
+                      Systems (BESS)</span></div>
+                  <div class="flex items-center gap-2 text-slate-700 font-body-sm text-body-sm"><span
+                      class="w-1.5 h-1.5 rounded-full bg-amber-500"></span><span>Anodized Aluminum Ground &amp; Rooftop
+                      Mounts</span></div>
+                </div>
+              </div>
+              <div class="pt-4 flex items-center justify-between border-t border-slate-100"><span
+                  class="font-['Space_Grotesk'] font-medium text-label-sm text-slate-500 uppercase tracking-wider">Lead
+                  Time: 10-30 Days</span><a
+                  class="font-['Space_Grotesk'] text-label-sm uppercase text-amber-600 font-bold flex items-center gap-1 group-hover:translate-x-1 transition-transform"
+                  href="#rfq-section"><span>Source Items</span><span
+                    class="material-symbols-outlined text-[16px]">arrow_forward</span></a></div>
+            </div>
+            <div
+              class="group p-8 rounded-xl bg-white border border-slate-200 transition-all duration-300 hover:shadow-xl hover:-translate-y-1 shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-6"><span
+                    class="font-['Space_Grotesk'] text-3xl text-amber-600 font-bold">06</span><span
+                    class="material-symbols-outlined text-slate-700 text-3xl group-hover:text-amber-600 transition-colors">mode_fan</span>
+                </div>
+                <h3
+                  class="font-['Space_Grotesk'] text-headline-sm text-[#0a1e3b] font-bold mb-3 group-hover:text-amber-600 transition-colors">
+                  Small Wind &amp; Micro-Hydro Power Systems</h3>
+                <p class="font-body-sm text-body-sm text-slate-600 mb-6 leading-relaxed">Decentralized off-grid
+                  generation hardware for remote industrial outposts, mining facilities, and island microgrids.</p>
+                <div class="space-y-2 mb-6">
+                  <div class="flex items-center gap-2 text-slate-700 font-body-sm text-body-sm"><span
+                      class="w-1.5 h-1.5 rounded-full bg-amber-500"></span><span>Direct-Drive Compact Industrial Wind
+                      Turbines</span></div>
+                  <div class="flex items-center gap-2 text-slate-700 font-body-sm text-body-sm"><span
+                      class="w-1.5 h-1.5 rounded-full bg-amber-500"></span><span>Micro-Hydro Pelton &amp; Francis
+                      Turbine Sets</span></div>
+                  <div class="flex items-center gap-2 text-slate-700 font-body-sm text-body-sm"><span
+                      class="w-1.5 h-1.5 rounded-full bg-amber-500"></span><span>Industrial MPPT Off-Grid Charge
+                      Controllers</span></div>
+                  <div class="flex items-center gap-2 text-slate-700 font-body-sm text-body-sm"><span
+                      class="w-1.5 h-1.5 rounded-full bg-amber-500"></span><span>Hybrid Renewable Power Management
+                      (HEMS) Units</span></div>
+                </div>
+              </div>
+              <div class="pt-4 flex items-center justify-between border-t border-slate-100"><span
+                  class="font-['Space_Grotesk'] font-medium text-label-sm text-slate-500 uppercase tracking-wider">Lead
+                  Time: 14-35 Days</span><a
+                  class="font-['Space_Grotesk'] text-label-sm uppercase text-amber-600 font-bold flex items-center gap-1 group-hover:translate-x-1 transition-transform"
+                  href="#rfq-section"><span>Source Items</span><span
+                    class="material-symbols-outlined text-[16px]">arrow_forward</span></a></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- INTERACTIVE BRAND SHOWCASE MATRIX (Clean Crisp Light White Cards) -->
+      <section class="py-24 bg-white relative border-b border-slate-200" id="brands-showcase">
+        <div class="max-w-[1440px] mx-auto px-gutter md:px-gutter-lg">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+            <div class="space-y-2">
+              <div
+                class="inline-flex items-center gap-2 px-3 py-1 rounded bg-amber-50 border border-amber-200/80 text-amber-800">
+                <span class="material-symbols-outlined text-sm text-amber-600">hub</span><span
+                  class="font-['Space_Grotesk'] text-label-sm uppercase tracking-widest font-bold">Tier-1 Authorized
+                  Distribution</span></div>
+              <h2 class="font-['Space_Grotesk'] text-headline-xl text-slate-900 font-bold uppercase tracking-tight">
+                Featured Sourced Brands Matrix</h2>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 bg-slate-100 p-1.5 rounded-lg border border-slate-200"
+              id="brand-filter-bar"><button
+                class="filter-btn active-filter px-4 py-2 rounded bg-[#0a1e3b] text-white font-['Space_Grotesk'] text-label-sm uppercase tracking-wider font-bold transition-all shadow-sm"
+                data-category="all" type="button">All Brands (16)</button><button
+                class="filter-btn px-4 py-2 rounded text-slate-700 hover:text-slate-900 hover:bg-white font-['Space_Grotesk'] text-label-sm uppercase tracking-wider font-semibold transition-all"
+                data-category="automation" type="button">Automation</button><button
+                class="filter-btn px-4 py-2 rounded text-slate-700 hover:text-slate-900 hover:bg-white font-['Space_Grotesk'] text-label-sm uppercase tracking-wider font-semibold transition-all"
+                data-category="electrical" type="button">Electrical</button><button
+                class="filter-btn px-4 py-2 rounded text-slate-700 hover:text-slate-900 hover:bg-white font-['Space_Grotesk'] text-label-sm uppercase tracking-wider font-semibold transition-all"
+                data-category="mechanical" type="button">Mechanical &amp; Flow</button></div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" id="brand-grid">
+            <div
+              class="brand-card p-6 rounded-xl bg-white border border-slate-200 hover:border-amber-500 hover:shadow-xl transition-all duration-200 group flex flex-col justify-between shadow-sm"
+              data-cat="electrical automation">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div
+                    class="px-3 py-1.5 rounded bg-slate-100 w-20 tracking-widest"><img src="assets/images/brands/abb.png" alt="abb" /></div><span
+                    class="px-2 py-0.5 rounded bg-amber-50 border border-amber-200 text-amber-700 font-['Space_Grotesk'] text-[10px] uppercase font-bold">Global
+                    Stock</span>
+                </div>
+                <h4 class="font-['Space_Grotesk'] text-base text-slate-900 font-bold mb-2">ABB Group</h4>
+                <p class="font-body-sm text-body-sm text-slate-600 mb-4">Low &amp; Medium Voltage Variable Frequency
+                  Drives, Switchgear, and IE4 Electric Motors.</p>
+                <div class="flex flex-wrap gap-1.5 mb-4"><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">ACS880
+                    Drives</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">Emax2
+                    Breakers</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">M3BP
+                    Motors</span></div>
+              </div><button
+                class="w-full py-2 px-3 rounded bg-slate-100 hover:bg-amber-500 hover:text-slate-950 text-slate-800 font-['Space_Grotesk'] text-label-sm uppercase font-bold transition-colors flex items-center justify-center gap-1 border border-slate-200"
+                onclick="selectBrandForQuote('ABB')" type="button"><span>Inquire Inventory</span><span
+                  class="material-symbols-outlined text-[16px]">chevron_right</span></button>
+            </div>
+            <div
+              class="brand-card p-6 rounded-xl bg-white border border-slate-200 hover:border-amber-500 hover:shadow-xl transition-all duration-200 group flex flex-col justify-between shadow-sm"
+              data-cat="automation electrical">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div
+                    class="px-3 py-1.5 rounded bg-slate-100 w-20 tracking-widest"><img src="assets/images/brands/siemens.png" alt="siemens" /></div><span
+                    class="px-2 py-0.5 rounded bg-amber-50 border border-amber-200 text-amber-700 font-['Space_Grotesk'] text-[10px] uppercase font-bold">Priority
+                    Line</span>
+                </div>
+                <h4 class="font-['Space_Grotesk'] text-base text-slate-900 font-bold mb-2">Siemens AG</h4>
+                <p class="font-body-sm text-body-sm text-slate-600 mb-4">Industrial Automation S7-1200 / S7-1500,
+                  Sinamics Drives, and Sirius Controlgear.</p>
+                <div class="flex flex-wrap gap-1.5 mb-4"><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">SIMATIC
+                    S7</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">SINAMICS
+                    G120</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">TIA
+                    Portal Ready</span></div>
+              </div><button
+                class="w-full py-2 px-3 rounded bg-slate-100 hover:bg-amber-500 hover:text-slate-950 text-slate-800 font-['Space_Grotesk'] text-label-sm uppercase font-bold transition-colors flex items-center justify-center gap-1 border border-slate-200"
+                onclick="selectBrandForQuote('Siemens')" type="button"><span>Inquire Inventory</span><span
+                  class="material-symbols-outlined text-[16px]">chevron_right</span></button>
+            </div>
+            <div
+              class="brand-card p-6 rounded-xl bg-white border border-slate-200 hover:border-amber-500 hover:shadow-xl transition-all duration-200 group flex flex-col justify-between shadow-sm"
+              data-cat="electrical automation">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div
+                    class="px-3 py-1.5 rounded bg-slate-100 w-20 tracking-widest"><img src="assets/images/brands/schneider-electric.jpg" alt="schneider-electric" /></div><span
+                    class="px-2 py-0.5 rounded bg-amber-50 border border-amber-200 text-amber-700 font-['Space_Grotesk'] text-[10px] uppercase font-bold">Direct
+                    Hub</span>
+                </div>
+                <h4 class="font-['Space_Grotesk'] text-base text-slate-900 font-bold mb-2">Schneider Electric</h4>
+                <p class="font-body-sm text-body-sm text-slate-600 mb-4">Modicon PAC/PLCs, TeSys Contactors &amp;
+                  Relays, and Masterpact Air Circuit Breakers.</p>
+                <div class="flex flex-wrap gap-1.5 mb-4"><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">Modicon
+                    M580</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">TeSys
+                    Island</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">Masterpact
+                    MTZ</span></div>
+              </div><button
+                class="w-full py-2 px-3 rounded bg-slate-100 hover:bg-amber-500 hover:text-slate-950 text-slate-800 font-['Space_Grotesk'] text-label-sm uppercase font-bold transition-colors flex items-center justify-center gap-1 border border-slate-200"
+                onclick="selectBrandForQuote('Schneider Electric')" type="button"><span>Inquire Inventory</span><span
+                  class="material-symbols-outlined text-[16px]">chevron_right</span></button>
+            </div>
+            <div
+              class="brand-card p-6 rounded-xl bg-white border border-slate-200 hover:border-amber-500 hover:shadow-xl transition-all duration-200 group flex flex-col justify-between shadow-sm"
+              data-cat="mechanical automation">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div
+                    class="px-3 py-1.5 rounded bg-slate-100 w-20 tracking-widest"><img src="assets/images/brands/emerson.png" alt="emerson" /></div><span
+                    class="px-2 py-0.5 rounded bg-amber-50 border border-amber-200 text-amber-700 font-['Space_Grotesk'] text-[10px] uppercase font-bold">Global
+                    Stock</span>
+                </div>
+                <h4 class="font-['Space_Grotesk'] text-base text-slate-900 font-bold mb-2">Emerson Process</h4>
+                <p class="font-body-sm text-body-sm text-slate-600 mb-4">World-standard Fisher Control Valves and
+                  Rosemount Pressure/DP Flow Transmitters.</p>
+                <div class="flex flex-wrap gap-1.5 mb-4"><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">Fisher
+                    Valves</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">Rosemount
+                    3051</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">Micro
+                    Motion</span></div>
+              </div><button
+                class="w-full py-2 px-3 rounded bg-slate-100 hover:bg-amber-500 hover:text-slate-950 text-slate-800 font-['Space_Grotesk'] text-label-sm uppercase font-bold transition-colors flex items-center justify-center gap-1 border border-slate-200"
+                onclick="selectBrandForQuote('Emerson')" type="button"><span>Inquire Inventory</span><span
+                  class="material-symbols-outlined text-[16px]">chevron_right</span></button>
+            </div>
+            <div
+              class="brand-card p-6 rounded-xl bg-white border border-slate-200 hover:border-amber-500 hover:shadow-xl transition-all duration-200 group flex flex-col justify-between shadow-sm"
+              data-cat="automation">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div
+                    class="px-3 py-1.5 rounded bg-slate-100 w-20 tracking-widest"><img src="assets/images/brands/honeywell.png" alt="honeywell" /></div><span
+                    class="px-2 py-0.5 rounded bg-amber-50 border border-amber-200 text-amber-700 font-['Space_Grotesk'] text-[10px] uppercase font-bold">OEM
+                    Direct</span>
+                </div>
+                <h4 class="font-['Space_Grotesk'] text-base text-slate-900 font-bold mb-2">Honeywell Process</h4>
+                <p class="font-body-sm text-body-sm text-slate-600 mb-4">Experion PKS DCS modules, SmartLine
+                  Transmitters, and Flame Safety Scanners.</p>
+                <div class="flex flex-wrap gap-1.5 mb-4"><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">Experion
+                    DCS</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">SmartLine
+                    ST800</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">Safety
+                    Manager</span></div>
+              </div><button
+                class="w-full py-2 px-3 rounded bg-slate-100 hover:bg-amber-500 hover:text-slate-950 text-slate-800 font-['Space_Grotesk'] text-label-sm uppercase font-bold transition-colors flex items-center justify-center gap-1 border border-slate-200"
+                onclick="selectBrandForQuote('Honeywell')" type="button"><span>Inquire Inventory</span><span
+                  class="material-symbols-outlined text-[16px]">chevron_right</span></button>
+            </div>
+            <div
+              class="brand-card p-6 rounded-xl bg-white border border-slate-200 hover:border-amber-500 hover:shadow-xl transition-all duration-200 group flex flex-col justify-between shadow-sm"
+              data-cat="automation">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div
+                    class="px-3 py-1.5 rounded bg-slate-100 w-20 tracking-widest"><img src="assets/images/brands/yokogawa.png" alt="yokogawa" /></div><span
+                    class="px-2 py-0.5 rounded bg-amber-50 border border-amber-200 text-amber-700 font-['Space_Grotesk'] text-[10px] uppercase font-bold">Fast
+                    Dispatch</span>
+                </div>
+                <h4 class="font-['Space_Grotesk'] text-base text-slate-900 font-bold mb-2">Yokogawa Electric</h4>
+                <p class="font-body-sm text-body-sm text-slate-600 mb-4">Centum VP architecture, ProSafe-RS safety
+                  instrumented systems, DPharp Transmitters.</p>
+                <div class="flex flex-wrap gap-1.5 mb-4"><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">Centum
+                    VP</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">EJX
+                    Series</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">Rotamass
+                    TI</span></div>
+              </div><button
+                class="w-full py-2 px-3 rounded bg-slate-100 hover:bg-amber-500 hover:text-slate-950 text-slate-800 font-['Space_Grotesk'] text-label-sm uppercase font-bold transition-colors flex items-center justify-center gap-1 border border-slate-200"
+                onclick="selectBrandForQuote('Yokogawa')" type="button"><span>Inquire Inventory</span><span
+                  class="material-symbols-outlined text-[16px]">chevron_right</span></button>
+            </div>
+            <div
+              class="brand-card p-6 rounded-xl bg-white border border-slate-200 hover:border-amber-500 hover:shadow-xl transition-all duration-200 group flex flex-col justify-between shadow-sm"
+              data-cat="automation">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div
+                    class="px-3 py-1.5 rounded bg-slate-100 w-20 tracking-widest"><img src="assets/images/brands/endress+hauser.png" alt="endress+hauser" /></div><span
+                    class="px-2 py-0.5 rounded bg-amber-50 border border-amber-200 text-amber-700 font-['Space_Grotesk'] text-[10px] uppercase font-bold">Calibrated</span>
+                </div>
+                <h4 class="font-['Space_Grotesk'] text-base text-slate-900 font-bold mb-2">Endress+Hauser</h4>
+                <p class="font-body-sm text-body-sm text-slate-600 mb-4">Electromagnetic and Coriolis flowmeters, radar
+                  level sensors, and liquid analysis.</p>
+                <div class="flex flex-wrap gap-1.5 mb-4"><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">Promag
+                    300</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">Micropilot
+                    Radar</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">Cerabar
+                    P</span></div>
+              </div><button
+                class="w-full py-2 px-3 rounded bg-slate-100 hover:bg-amber-500 hover:text-slate-950 text-slate-800 font-['Space_Grotesk'] text-label-sm uppercase font-bold transition-colors flex items-center justify-center gap-1 border border-slate-200"
+                onclick="selectBrandForQuote('Endress+Hauser')" type="button"><span>Inquire Inventory</span><span
+                  class="material-symbols-outlined text-[16px]">chevron_right</span></button>
+            </div>
+            <div
+              class="brand-card p-6 rounded-xl bg-white border border-slate-200 hover:border-amber-500 hover:shadow-xl transition-all duration-200 group flex flex-col justify-between shadow-sm"
+              data-cat="electrical mechanical">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div
+                    class="px-3 py-1.5 rounded bg-slate-100 w-20 tracking-widest"><img src="assets/images/brands/danfoss.jpg" alt="danfoss" /></div><span
+                    class="px-2 py-0.5 rounded bg-amber-50 border border-amber-200 text-amber-700 font-['Space_Grotesk'] text-[10px] uppercase font-bold">In
+                    Stock</span>
+                </div>
+                <h4 class="font-['Space_Grotesk'] text-base text-slate-900 font-bold mb-2">Danfoss Drives</h4>
+                <p class="font-body-sm text-body-sm text-slate-600 mb-4">VLT frequency inverters, fluid pressure
+                  transmitters, thermostatic valves.</p>
+                <div class="flex flex-wrap gap-1.5 mb-4"><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">VLT
+                    Automation</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">VACON
+                    100</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">MBS
+                    Sensors</span></div>
+              </div><button
+                class="w-full py-2 px-3 rounded bg-slate-100 hover:bg-amber-500 hover:text-slate-950 text-slate-800 font-['Space_Grotesk'] text-label-sm uppercase font-bold transition-colors flex items-center justify-center gap-1 border border-slate-200"
+                onclick="selectBrandForQuote('Danfoss')" type="button"><span>Inquire Inventory</span><span
+                  class="material-symbols-outlined text-[16px]">chevron_right</span></button>
+            </div>
+            <div
+              class="brand-card p-6 rounded-xl bg-white border border-slate-200 hover:border-amber-500 hover:shadow-xl transition-all duration-200 group flex flex-col justify-between shadow-sm"
+              data-cat="electrical mechanical">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div
+                    class="px-3 py-1.5 rounded bg-slate-100 w-20 tracking-widest"><img src="assets/images/brands/eaton-corporation.jpg" alt="eaton" /></div><span
+                    class="px-2 py-0.5 rounded bg-amber-50 border border-amber-200 text-amber-700 font-['Space_Grotesk'] text-[10px] uppercase font-bold">Power
+                    Hub</span>
+                </div>
+                <h4 class="font-['Space_Grotesk'] text-base text-slate-900 font-bold mb-2">Eaton Corporation</h4>
+                <p class="font-body-sm text-body-sm text-slate-600 mb-4">Heavy industrial UPS systems, Vickers hydraulic
+                  pumps, and Eaton power distribution.</p>
+                <div class="flex flex-wrap gap-1.5 mb-4"><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">Vickers
+                    Hydraulics</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">93PM
+                    UPS</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">Bussmann
+                    Fuses</span></div>
+              </div><button
+                class="w-full py-2 px-3 rounded bg-slate-100 hover:bg-amber-500 hover:text-slate-950 text-slate-800 font-['Space_Grotesk'] text-label-sm uppercase font-bold transition-colors flex items-center justify-center gap-1 border border-slate-200"
+                onclick="selectBrandForQuote('Eaton')" type="button"><span>Inquire Inventory</span><span
+                  class="material-symbols-outlined text-[16px]">chevron_right</span></button>
+            </div>
+            <div
+              class="brand-card p-6 rounded-xl bg-white border border-slate-200 hover:border-amber-500 hover:shadow-xl transition-all duration-200 group flex flex-col justify-between shadow-sm"
+              data-cat="mechanical">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div
+                    class="px-3 py-1.5 rounded bg-slate-100 w-20 tracking-widest"><img src="assets/images/brands/skf.jpg" alt="skf" /></div><span
+                    class="px-2 py-0.5 rounded bg-amber-50 border border-amber-200 text-amber-700 font-['Space_Grotesk'] text-[10px] uppercase font-bold">Authentic
+                    MTC</span>
+                </div>
+                <h4 class="font-['Space_Grotesk'] text-base text-slate-900 font-bold mb-2">SKF Bearings</h4>
+                <p class="font-body-sm text-body-sm text-slate-600 mb-4">High-load spherical roller bearings, CARB
+                  toroidal bearings, automatic lubrication systems.</p>
+                <div class="flex flex-wrap gap-1.5 mb-4"><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">Explorer
+                    Series</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">Pillow
+                    Blocks</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">Condition
+                    Sensors</span></div>
+              </div><button
+                class="w-full py-2 px-3 rounded bg-slate-100 hover:bg-amber-500 hover:text-slate-950 text-slate-800 font-['Space_Grotesk'] text-label-sm uppercase font-bold transition-colors flex items-center justify-center gap-1 border border-slate-200"
+                onclick="selectBrandForQuote('SKF')" type="button"><span>Inquire Inventory</span><span
+                  class="material-symbols-outlined text-[16px]">chevron_right</span></button>
+            </div>
+            <div
+              class="brand-card p-6 rounded-xl bg-white border border-slate-200 hover:border-amber-500 hover:shadow-xl transition-all duration-200 group flex flex-col justify-between shadow-sm"
+              data-cat="automation electrical">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div
+                    class="px-3 py-1.5 rounded bg-slate-100 w-20 tracking-widest"><img src="assets/images/brands/rockwell.png" alt="rockwell" /></div><span
+                    class="px-2 py-0.5 rounded bg-amber-50 border border-amber-200 text-amber-700 font-['Space_Grotesk'] text-[10px] uppercase font-bold">Quick-Ship</span>
+                </div>
+                <h4 class="font-['Space_Grotesk'] text-base text-slate-900 font-bold mb-2">Allen-Bradley</h4>
+                <p class="font-body-sm text-body-sm text-slate-600 mb-4">ControlLogix 5580, CompactLogix processors,
+                  PowerFlex variable speed drives.</p>
+                <div class="flex flex-wrap gap-1.5 mb-4"><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">ControlLogix</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">PowerFlex
+                    755</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">PanelView
+                    Plus</span></div>
+              </div><button
+                class="w-full py-2 px-3 rounded bg-slate-100 hover:bg-amber-500 hover:text-slate-950 text-slate-800 font-['Space_Grotesk'] text-label-sm uppercase font-bold transition-colors flex items-center justify-center gap-1 border border-slate-200"
+                onclick="selectBrandForQuote('Allen-Bradley / Rockwell')" type="button"><span>Inquire
+                  Inventory</span><span class="material-symbols-outlined text-[16px]">chevron_right</span></button>
+            </div>
+            <div
+              class="brand-card p-6 rounded-xl bg-white border border-slate-200 hover:border-amber-500 hover:shadow-xl transition-all duration-200 group flex flex-col justify-between shadow-sm"
+              data-cat="mechanical">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div
+                    class="px-3 py-1.5 rounded bg-slate-100 w-20 tracking-widest"><img src="assets/images/brands/grundfos.png" alt="grundfos" /></div><span
+                    class="px-2 py-0.5 rounded bg-amber-50 border border-amber-200 text-amber-700 font-['Space_Grotesk'] text-[10px] uppercase font-bold">Global
+                    Stock</span>
+                </div>
+                <h4 class="font-['Space_Grotesk'] text-base text-slate-900 font-bold mb-2">Grundfos Pumps</h4>
+                <p class="font-body-sm text-body-sm text-slate-600 mb-4">CR vertical multistage pumps, chemical dosing
+                  skids, and booster systems for heavy industry.</p>
+                <div class="flex flex-wrap gap-1.5 mb-4"><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">CR
+                    Series</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">SMART
+                    Digital</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">Hydro
+                    MPC</span></div>
+              </div><button
+                class="w-full py-2 px-3 rounded bg-slate-100 hover:bg-amber-500 hover:text-slate-950 text-slate-800 font-['Space_Grotesk'] text-label-sm uppercase font-bold transition-colors flex items-center justify-center gap-1 border border-slate-200"
+                onclick="selectBrandForQuote('Grundfos')" type="button"><span>Inquire Inventory</span><span
+                  class="material-symbols-outlined text-[16px]">chevron_right</span></button>
+            </div>
+            <div
+              class="brand-card p-6 rounded-xl bg-white border border-slate-200 hover:border-amber-500 hover:shadow-xl transition-all duration-200 group flex flex-col justify-between shadow-sm"
+              data-cat="mechanical">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div
+                    class="px-3 py-1.5 rounded bg-slate-100 w-20 tracking-widest"><img src="assets/images/brands/parker-hannifin.png" alt="parker-hannifin" /></div><span
+                    class="px-2 py-0.5 rounded bg-amber-50 border border-amber-200 text-amber-700 font-['Space_Grotesk'] text-[10px] uppercase font-bold">High
+                    Spec</span>
+                </div>
+                <h4 class="font-['Space_Grotesk'] text-base text-slate-900 font-bold mb-2">Parker Hannifin</h4>
+                <p class="font-body-sm text-body-sm text-slate-600 mb-4">A-LOK tube fittings, directional control
+                  valves, hydraulic cylinders, and air prep units.</p>
+                <div class="flex flex-wrap gap-1.5 mb-4"><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">A-LOK
+                    Fittings</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">Proportional
+                    Valves</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">ParFit
+                    Elements</span></div>
+              </div><button
+                class="w-full py-2 px-3 rounded bg-slate-100 hover:bg-amber-500 hover:text-slate-950 text-slate-800 font-['Space_Grotesk'] text-label-sm uppercase font-bold transition-colors flex items-center justify-center gap-1 border border-slate-200"
+                onclick="selectBrandForQuote('Parker Hannifin')" type="button"><span>Inquire Inventory</span><span
+                  class="material-symbols-outlined text-[16px]">chevron_right</span></button>
+            </div>
+            <div
+              class="brand-card p-6 rounded-xl bg-white border border-slate-200 hover:border-amber-500 hover:shadow-xl transition-all duration-200 group flex flex-col justify-between shadow-sm"
+              data-cat="automation mechanical">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div
+                    class="px-3 py-1.5 rounded bg-slate-100 w-20 tracking-widest"><img src="assets/images/brands/WIKA-group.png" alt="WIKA-group" /></div><span
+                    class="px-2 py-0.5 rounded bg-amber-50 border border-amber-200 text-amber-700 font-['Space_Grotesk'] text-[10px] uppercase font-bold">In
+                    Stock</span>
+                </div>
+                <h4 class="font-['Space_Grotesk'] text-base text-slate-900 font-bold mb-2">WIKA Group</h4>
+                <p class="font-body-sm text-body-sm text-slate-600 mb-4">Bourdon tube pressure gauges, thermowells,
+                  diaphragm seals, and SF6 gas handling.</p>
+                <div class="flex flex-wrap gap-1.5 mb-4"><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">232.50
+                    Gauges</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">Diaphragm
+                    Seals</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">RTD
+                    Sensors</span></div>
+              </div><button
+                class="w-full py-2 px-3 rounded bg-slate-100 hover:bg-amber-500 hover:text-slate-950 text-slate-800 font-['Space_Grotesk'] text-label-sm uppercase font-bold transition-colors flex items-center justify-center gap-1 border border-slate-200"
+                onclick="selectBrandForQuote('WIKA')" type="button"><span>Inquire Inventory</span><span
+                  class="material-symbols-outlined text-[16px]">chevron_right</span></button>
+            </div>
+            <div
+              class="brand-card p-6 rounded-xl bg-white border border-slate-200 hover:border-amber-500 hover:shadow-xl transition-all duration-200 group flex flex-col justify-between shadow-sm"
+              data-cat="mechanical">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div
+                    class="px-3 py-1.5 rounded bg-slate-100 w-20 tracking-widest"><img src="assets/images/brands/swagelok.png" alt="swagelok" /></div><span
+                    class="px-2 py-0.5 rounded bg-amber-50 border border-amber-200 text-amber-700 font-['Space_Grotesk'] text-[10px] uppercase font-bold">Certified</span>
+                </div>
+                <h4 class="font-['Space_Grotesk'] text-base text-slate-900 font-bold mb-2">Swagelok</h4>
+                <p class="font-body-sm text-body-sm text-slate-600 mb-4">Double-ferrule tube fittings, instrumentation
+                  manifolds, needle &amp; ball valves.</p>
+                <div class="flex flex-wrap gap-1.5 mb-4"><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">SS316
+                    Tube Fittings</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">60
+                    Series Valves</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">Sampling
+                    Cylinders</span></div>
+              </div><button
+                class="w-full py-2 px-3 rounded bg-slate-100 hover:bg-amber-500 hover:text-slate-950 text-slate-800 font-['Space_Grotesk'] text-label-sm uppercase font-bold transition-colors flex items-center justify-center gap-1 border border-slate-200"
+                onclick="selectBrandForQuote('Swagelok')" type="button"><span>Inquire Inventory</span><span
+                  class="material-symbols-outlined text-[16px]">chevron_right</span></button>
+            </div>
+            <div
+              class="brand-card p-6 rounded-xl bg-white border border-slate-200 hover:border-amber-500 hover:shadow-xl transition-all duration-200 group flex flex-col justify-between shadow-sm"
+              data-cat="mechanical">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div
+                    class="px-3 py-1.5 rounded bg-slate-100 w-20 tracking-widest"><img src="assets/images/brands/hydac-technology.png" alt="hydac-technology" /></div><span
+                    class="px-2 py-0.5 rounded bg-amber-50 border border-amber-200 text-amber-700 font-['Space_Grotesk'] text-[10px] uppercase font-bold">Heavy
+                    Spec</span>
+                </div>
+                <h4 class="font-['Space_Grotesk'] text-base text-slate-900 font-bold mb-2">HYDAC Technology</h4>
+                <p class="font-body-sm text-body-sm text-slate-600 mb-4">High-pressure hydraulic filtration, bladder
+                  accumulators, and fluid sensors.</p>
+                <div class="flex flex-wrap gap-1.5 mb-4"><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">Filter
+                    Elements</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">SB330
+                    Accumulators</span><span
+                    class="px-2 py-1 rounded bg-slate-100 text-slate-800 font-['Space_Grotesk'] text-[10px] uppercase font-semibold">Condition
+                    Monitoring</span></div>
+              </div><button
+                class="w-full py-2 px-3 rounded bg-slate-100 hover:bg-amber-500 hover:text-slate-950 text-slate-800 font-['Space_Grotesk'] text-label-sm uppercase font-bold transition-colors flex items-center justify-center gap-1 border border-slate-200"
+                onclick="selectBrandForQuote('HYDAC')" type="button"><span>Inquire Inventory</span><span
+                  class="material-symbols-outlined text-[16px]">chevron_right</span></button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- SUPPLY CHAIN VALUE PROPOSITION SECTION (Light Crisp Surface) -->
+      <section class="py-24 bg-slate-50 relative border-b border-slate-200">
+        <div class="max-w-[1440px] mx-auto px-gutter md:px-gutter-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-5 relative">
+              <div class="p-8 rounded-2xl bg-white border border-slate-200 shadow-md">
+                <div class="flex items-center justify-between mb-6"><span
+                    class="font-['Space_Grotesk'] text-label-sm text-amber-700 uppercase font-bold tracking-wider">Live
+                    Freight Matrix</span><span
+                    class="px-2.5 py-1 rounded bg-amber-50 border border-amber-200 text-amber-800 font-['Space_Grotesk'] text-label-sm uppercase font-bold">Air
+                    &amp; Sea Lanes</span></div>
+                <div
+                  class="w-full h-56 rounded-lg bg-slate-900 p-4 relative flex items-center justify-center overflow-hidden border border-slate-800">
+                  <svg class="w-full h-full text-slate-700" fill="none" viewbox="0 0 400 200"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="80" cy="70" fill="#d97706" r="4"></circle>
+                    <circle cx="170" cy="60" fill="#d97706" r="5"></circle>
+                    <circle cx="210" cy="85" fill="#38bdf8" r="4"></circle>
+                    <circle cx="280" cy="95" fill="#d97706" r="6"></circle>
+                    <circle cx="340" cy="140" fill="#38bdf8" r="4"></circle>
+                    <circle cx="120" cy="130" fill="#38bdf8" r="4"></circle>
+                    <path d="M 80 70 Q 125 30 170 60" stroke="#d97706" stroke-dasharray="4 3" stroke-width="1.5"></path>
+                    <path d="M 170 60 Q 220 50 280 95" stroke="#d97706" stroke-dasharray="4 3" stroke-width="1.5">
+                    </path>
+                    <path d="M 280 95 Q 310 120 340 140" stroke="#38bdf8" stroke-dasharray="4 3" stroke-width="1.5">
+                    </path>
+                    <path d="M 170 60 Q 140 100 120 130" stroke="#38bdf8" stroke-dasharray="4 3" stroke-width="1.5">
+                    </path>
+                    <path d="M 170 60 Q 190 75 210 85" stroke="#d97706" stroke-dasharray="2 2" stroke-width="1.5">
+                    </path>
+                    <circle cx="170" cy="60" fill="#d97706" fill-opacity="0.25" r="12"></circle>
+                    <circle cx="280" cy="95" fill="#d97706" fill-opacity="0.2" r="14"></circle>
+                  </svg>
+                  <div
+                    class="absolute bottom-3 left-3 bg-slate-950/85 px-3 py-1 rounded backdrop-blur font-['Space_Grotesk'] text-[11px] text-slate-200 border border-slate-700 font-medium">
+                    Consolidated Cargo Routes: ROTTERDAM • DUBAI • SINGAPORE • HOUSTON</div>
+                </div>
+                <div class="grid grid-cols-2 gap-4 mt-6">
+                  <div class="p-3.5 rounded-lg bg-slate-50 border border-slate-200"><span
+                      class="font-['Space_Grotesk'] text-xl text-amber-600 font-bold block">99.8%</span><span
+                      class="font-['Space_Grotesk'] text-[11px] text-slate-600 uppercase font-semibold">Accuracy
+                      Verification</span></div>
+                  <div class="p-3.5 rounded-lg bg-slate-50 border border-slate-200"><span
+                      class="font-['Space_Grotesk'] text-xl text-[#0a1e3b] font-bold block">Zero Defect</span><span
+                      class="font-['Space_Grotesk'] text-[11px] text-slate-600 uppercase font-semibold">Factory Sealed
+                      OEM</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="lg:col-span-7 space-y-6">
+              <div class="space-y-2"><span
+                  class="font-['Space_Grotesk'] text-label-sm uppercase tracking-widest text-amber-700 font-bold block">The
+                  SHAIKON Advantage</span>
+                <h2 class="font-['Space_Grotesk'] text-headline-xl text-slate-900 font-bold uppercase tracking-tight">
+                  Engineered Supply Chain Value Proposition</h2>
+                <p class="font-body-md text-body-md text-slate-600 leading-relaxed">We bridge overseas heavy
+                  manufacturers and mission-critical project sites, eliminating procurement bottlenecks, long
+                  distributor markups, and logistics delays.</p>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4">
+                <div class="p-6 rounded-xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition-all">
+                  <div
+                    class="w-12 h-12 rounded-lg bg-amber-50 border border-amber-200 flex items-center justify-center text-amber-600 mb-4">
+                    <span class="material-symbols-outlined text-2xl">flight_takeoff</span></div>
+                  <h4 class="font-['Space_Grotesk'] text-lg text-slate-900 font-bold mb-2">Fast Worldwide Logistics</h4>
+                  <p class="font-body-sm text-body-sm text-slate-600 leading-relaxed">Expedited air charter and priority
+                    sea container routing through strategically located freight consolidation warehouses in Europe,
+                    Asia, and the Gulf.</p>
+                </div>
+                <div class="p-6 rounded-xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition-all">
+                  <div
+                    class="w-12 h-12 rounded-lg bg-blue-50 border border-blue-200 flex items-center justify-center text-[#0a1e3b] mb-4">
+                    <span class="material-symbols-outlined text-2xl">verified</span></div>
+                  <h4 class="font-['Space_Grotesk'] text-lg text-slate-900 font-bold mb-2">OEM Genuine Certification
+                    &amp; MTC</h4>
+                  <p class="font-body-sm text-body-sm text-slate-600 leading-relaxed">100% factory original products
+                    delivered with complete Mill Test Certificates (EN 10204 3.1/3.2), Certificate of Conformity (CoC),
+                    and full manufacturer warranties.</p>
+                </div>
+                <div class="p-6 rounded-xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition-all">
+                  <div
+                    class="w-12 h-12 rounded-lg bg-amber-50 border border-amber-200 flex items-center justify-center text-amber-600 mb-4">
+                    <span class="material-symbols-outlined text-2xl">receipt_long</span></div>
+                  <h4 class="font-['Space_Grotesk'] text-lg text-slate-900 font-bold mb-2">Consolidated Single-Invoice
+                    Sourcing</h4>
+                  <p class="font-body-sm text-body-sm text-slate-600 leading-relaxed">Streamline procurement across 20+
+                    global OEMs into a unified Bill of Materials (BOM) managed under one contractual entity, one
+                    invoice, and coordinated dispatch.</p>
+                </div>
+                <div class="p-6 rounded-xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition-all">
+                  <div
+                    class="w-12 h-12 rounded-lg bg-blue-50 border border-blue-200 flex items-center justify-center text-[#0a1e3b] mb-4">
+                    <span class="material-symbols-outlined text-2xl">engineering</span></div>
+                  <h4 class="font-['Space_Grotesk'] text-lg text-slate-900 font-bold mb-2">Technical Sourcing
+                    Specialists</h4>
+                  <p class="font-body-sm text-body-sm text-slate-600 leading-relaxed">Our in-house instrumentation,
+                    mechanical, and electrical engineers verify part cross-references, obsolete replacements, and
+                    technical spec compatibility before order placement.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- TRADING RFQ QUICK-ORDER FORM BOX SECTION (Crisp Pure White Card) -->
+      <section class="py-24 bg-white relative overflow-hidden" id="rfq-section">
+        <div
+          class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[48rem] h-64 bg-amber-400/5 blur-[120px] pointer-events-none">
+        </div>
+        <div class="relative max-w-[1440px] mx-auto px-gutter md:px-gutter-lg">
+          <div class="max-w-4xl mx-auto">
+            <div
+              class="p-8 md:p-12 rounded-2xl bg-white border border-slate-200 shadow-xl border-t-4 border-t-amber-500">
+              <div class="text-center max-w-2xl mx-auto mb-10 space-y-3"><span
+                  class="font-['Space_Grotesk'] text-label-sm uppercase tracking-widest text-amber-700 font-bold block">Immediate
+                  Quotation Request</span>
+                <h2 class="font-['Space_Grotesk'] text-headline-xl text-slate-900 font-bold uppercase tracking-tight">
+                  Trading RFQ Quick-Order Portal</h2>
+                <p class="font-body-md text-body-md text-slate-600">Submit your parts manifest, technical part numbers,
+                  or project Bill of Materials (BOM). Our trade desk provides formal commercial proposals within 24–48
+                  hours.</p>
+              </div>
+              <form class="space-y-6" id="rfq-form" onsubmit="handleRfqSubmit(event)">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                  <div class="space-y-2"><label
+                      class="block font-['Space_Grotesk'] text-label-sm uppercase tracking-wider text-slate-800 font-semibold"
+                      for="rfq-name">Full Name *</label><input
+                      class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-300 text-slate-900 placeholder:text-slate-400 font-body-sm text-body-sm outline-none focus:bg-white focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 transition-all"
+                      id="rfq-name" placeholder="e.g. David Vance" required="" type="text" /></div>
+                  <div class="space-y-2"><label
+                      class="block font-['Space_Grotesk'] text-label-sm uppercase tracking-wider text-slate-800 font-semibold"
+                      for="rfq-email">Corporate Email *</label><input
+                      class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-300 text-slate-900 placeholder:text-slate-400 font-body-sm text-body-sm outline-none focus:bg-white focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 transition-all"
+                      id="rfq-email" placeholder="name@company.com" required="" type="email" /></div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                  <div class="space-y-2"><label
+                      class="block font-['Space_Grotesk'] text-label-sm uppercase tracking-wider text-slate-800 font-semibold"
+                      for="rfq-company">Company / Organization *</label><input
+                      class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-300 text-slate-900 placeholder:text-slate-400 font-body-sm text-body-sm outline-none focus:bg-white focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 transition-all"
+                      id="rfq-company" placeholder="e.g. PetroTech EPC Ltd." required="" type="text" /></div>
+                  <div class="space-y-2"><label
+                      class="block font-['Space_Grotesk'] text-label-sm uppercase tracking-wider text-slate-800 font-semibold"
+                      for="rfq-phone">Contact / WhatsApp Number</label><input
+                      class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-300 text-slate-900 placeholder:text-slate-400 font-body-sm text-body-sm outline-none focus:bg-white focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 transition-all"
+                      id="rfq-phone" placeholder="+1 (555) 019-2834" type="tel" /></div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                  <div class="space-y-2"><label
+                      class="block font-['Space_Grotesk'] text-label-sm uppercase tracking-wider text-slate-800 font-semibold"
+                      for="rfq-division">Core Trading Division *</label><select
+                      class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-300 text-slate-900 font-body-sm text-body-sm outline-none focus:bg-white focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 transition-all"
+                      id="rfq-division" required="">
+                      <option disabled="" selected="" value="">Select Primary Division...</option>
+                      <option value="automation">01. Automation &amp; Process Instrumentation</option>
+                      <option value="electrical">02. Electrical Hardware &amp; Power Distribution</option>
+                      <option value="mechanical">03. Pumps, Motors &amp; Bearings</option>
+                      <option value="valves">04. Specialized Industrial Valves &amp; Actuation</option>
+                      <option value="solar">05. Solar &amp; Clean Energy Storage (BESS)</option>
+                      <option value="wind">06. Small Wind &amp; Micro-Hydro Power</option>
+                      <option value="multi">Comprehensive Multi-Division Project</option>
+                    </select></div>
+                  <div class="space-y-2"><label
+                      class="block font-['Space_Grotesk'] text-label-sm uppercase tracking-wider text-slate-800 font-semibold"
+                      for="rfq-preferred-brand">Target Brand(s)</label><input
+                      class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-300 text-slate-900 placeholder:text-slate-400 font-body-sm text-body-sm outline-none focus:bg-white focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 transition-all"
+                      id="rfq-preferred-brand" placeholder="e.g. Siemens, ABB, Rosemount, SKF..." type="text" /></div>
+                </div>
+                <div class="space-y-2">
+                  <div class="flex items-center justify-between"><label
+                      class="block font-['Space_Grotesk'] text-label-sm uppercase tracking-wider text-slate-800 font-semibold"
+                      for="rfq-parts">Part Numbers, Models &amp; Quantities *</label><span
+                      class="font-['Space_Grotesk'] text-label-sm text-[11px] text-slate-500 uppercase font-semibold">Paste
+                      BOM or Item List</span></div><textarea
+                    class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-300 text-slate-900 placeholder:text-slate-400 font-body-sm text-body-sm outline-none focus:bg-white focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 transition-all font-mono"
+                    id="rfq-parts" placeholder="Example:
+1. Siemens S7-1500 CPU 1515-2 PN (6ES7515-2AM02-0AB0) - Qty: 4
+2. Rosemount 3051CD Pressure Transmitter - Qty: 12
+3. SKF Explorer 22220 EK Spherical Roller Bearings - Qty: 8" required="" rows="4"></textarea>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                  <div class="space-y-2"><label
+                      class="block font-['Space_Grotesk'] text-label-sm uppercase tracking-wider text-slate-800 font-semibold"
+                      for="rfq-incoterm">Preferred Incoterm</label><select
+                      class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-300 text-slate-900 font-body-sm text-body-sm outline-none focus:bg-white focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 transition-all"
+                      id="rfq-incoterm">
+                      <option value="CIF">CIF - Cost, Insurance &amp; Freight</option>
+                      <option value="FOB">FOB - Free on Board</option>
+                      <option value="EXW">EXW - Ex Works Factory</option>
+                      <option value="DAP">DAP - Delivered at Place</option>
+                      <option value="DDP">DDP - Delivered Duty Paid</option>
+                    </select></div>
+                  <div class="space-y-2"><label
+                      class="block font-['Space_Grotesk'] text-label-sm uppercase tracking-wider text-slate-800 font-semibold"
+                      for="rfq-destination">Delivery Destination (City / Port / Country)</label><input
+                      class="w-full px-4 py-3 rounded-lg bg-slate-50 border border-slate-300 text-slate-900 placeholder:text-slate-400 font-body-sm text-body-sm outline-none focus:bg-white focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 transition-all"
+                      id="rfq-destination" placeholder="e.g. Jebel Ali Port, UAE or Houston, USA" type="text" /></div>
+                </div>
+                <div class="pt-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+                  <div class="flex items-center gap-2 text-slate-600 font-['Space_Grotesk'] text-label-sm text-[12px]">
+                    <span class="material-symbols-outlined text-amber-600 text-sm">lock</span><span>Encrypted Commercial
+                      Inquiry • Direct Procurement Team Access</span></div><button
+                    class="w-full sm:w-auto px-8 py-3.5 rounded bg-amber-500 text-slate-950 font-['Space_Grotesk'] text-label-lg font-bold uppercase tracking-wider hover:bg-amber-400 transition-all shadow-[0_4px_16px_rgba(217,119,6,0.25)] hover:shadow-lg flex items-center justify-center gap-2"
+                    type="submit"><span>Generate Official RFQ</span><span
+                      class="material-symbols-outlined text-lg">send</span></button>
+                </div>
+                <div
+                  class="hidden p-4 rounded-lg bg-amber-50 border border-amber-200 text-amber-800 font-body-sm text-body-sm flex items-center gap-3"
+                  id="rfq-status-alert"><span
+                    class="material-symbols-outlined text-xl text-amber-600">check_circle</span><span
+                    class="font-medium" id="rfq-status-text">Your request has been routed to SHAIKON Global Trading
+                    desk. A sourcing coordinator will issue an official quote within 24 hours.</span></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <script>
+      // Interactive Brand Filter Matrix
+      const filterButtons = document.querySelectorAll('.filter-btn');
+      const brandCards = document.querySelectorAll('.brand-card');
+
+      filterButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterButtons.forEach(b => {
+            b.classList.remove('bg-[#0a1e3b]', 'text-white', 'shadow-sm');
+            b.classList.add('text-slate-700');
+          });
+          btn.classList.remove('text-slate-700');
+          btn.classList.add('bg-[#0a1e3b]', 'text-white', 'shadow-sm');
+
+          const cat = btn.getAttribute('data-category');
+
+          brandCards.forEach(card => {
+            if (cat === 'all') {
+              card.classList.remove('hidden');
+            } else {
+              const cardCats = card.getAttribute('data-cat') || '';
+              if (cardCats.includes(cat)) {
+                card.classList.remove('hidden');
+              } else {
+                card.classList.add('hidden');
+              }
+            }
+          });
+        });
+      });
+
+      // Direct Click from Brand Card into RFQ Form
+      function selectBrandForQuote(brandName) {
+        const brandInput = document.getElementById('rfq-preferred-brand');
+        const rfqSection = document.getElementById('rfq-section');
+        if (brandInput && rfqSection) {
+          brandInput.value = brandName;
+          rfqSection.scrollIntoView({ behavior: 'smooth' });
+          brandInput.focus();
+        }
+      }
+
+      // RFQ Submission Handler
+      function handleRfqSubmit(event) {
+        event.preventDefault();
+        const alertBox = document.getElementById('rfq-status-alert');
+        const submitBtn = event.target.querySelector('button[type="submit"]');
+
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.classList.add('opacity-75');
+        }
+
+        setTimeout(() => {
+          if (alertBox) {
+            alertBox.classList.remove('hidden');
+            alertBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          }
+          if (submitBtn) {
+            submitBtn.innerHTML = '<span>RFQ Dispatched</span><span class="material-symbols-outlined text-lg">check</span>';
+          }
+        }, 400);
+      }
+    </script>
+  </main>
+  <footer class="w-full bg-[#051424] border-t border-slate-800 text-slate-400 font-['Inter']">
+    <div class="max-w-[1440px] mx-auto px-gutter md:px-gutter pt-space-xl pb-space-lg">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-space-lg mb-space-xl">
+        <div class="lg:col-span-4 space-y-space-md">
+          <div class="flex items-center gap-space-sm"><img alt="SHAIKON" class="h-10 w-auto object-contain"
+              src="assets/images/logo.jpg">
+            <div class="flex flex-col"><span
+                class="font-['Space_Grotesk'] text-xl font-bold text-white tracking-tight uppercase">SHAIKON</span><span
+                class="text-[10px] uppercase font-semibold text-amber-400 tracking-widest leading-none font-['Space_Grotesk']">ENGINEERING CO.</span></div>
+          </div>
+          <p class="text-sm text-slate-400 leading-relaxed max-w-sm">Pioneering precision heavy engineering,
+            high-integrity mechanical fabrication, and international industrial trade logistics for marine, energy, and
+            defense infrastructures.</p>
+          <div class="pt-space-xs"><span
+              class="text-xs text-amber-400 font-bold font-['Space_Grotesk'] block uppercase tracking-widest mb-space-xs">Certified
+              Standards</span>
+            <div class="flex flex-wrap gap-space-xs"><span
+                class="px-2.5 py-1 bg-slate-800 border border-slate-700 font-['Space_Grotesk'] text-xs font-semibold text-amber-400 rounded">ISO
+                9001:2015</span><span
+                class="px-2.5 py-1 bg-slate-800 border border-slate-700 font-['Space_Grotesk'] text-xs font-semibold text-amber-400 rounded">ISO
+                14001:2015</span><span
+                class="px-2.5 py-1 bg-slate-800 border border-slate-700 font-['Space_Grotesk'] text-xs font-semibold text-amber-400 rounded">ISO
+                45001:2018</span></div>
+          </div>
+        </div>
+        <div class="lg:col-span-2 space-y-space-sm"><span
+            class="font-['Space_Grotesk'] text-sm font-bold text-white block uppercase tracking-wider">Navigation</span>
+          <ul class="space-y-space-xs">
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="home" href="#">Home Overview</a></li>
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="about-us" href="#">Corporate Profile</a></li>
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="products" href="#">Precision Components</a></li>
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="trading" href="#">Global Sourcing</a></li>
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="applications" href="#">Industry Sectors</a></li>
+          </ul>
+        </div>
+        <div class="lg:col-span-3 space-y-space-sm"><span
+            class="font-['Space_Grotesk'] text-sm font-bold text-white block uppercase tracking-wider">Technical
+            Hub</span>
+          <ul class="space-y-space-xs">
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="catalogue" href="#">Product Spec Sheet (PDF)</a></li>
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="request-a-quote" href="#">Procurement Portal</a></li>
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="applications" href="#">Metallurgical Testing</a></li>
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="contact-us" href="#">Vendor Registration</a></li>
+          </ul>
+        </div>
+        <div class="lg:col-span-3 space-y-space-sm"><span
+            class="font-['Space_Grotesk'] text-sm font-bold text-white block uppercase tracking-wider">Headquarters</span>
+          <div class="space-y-space-xs text-sm text-slate-400">
+            <p class="text-white font-medium">SHAIKON Engineering Works Ltd.</p>
+            <p class="">Plot 48, Industrial Growth Zone, MIDC Industrial Area, Andheri East, Mumbai, Maharashtra 400093,
+              India</p>
+            <div class="pt-space-xs space-y-space-xs">
+              <p class="flex items-center gap-2"><span
+                  class="text-xs text-amber-400 font-bold uppercase font-['Space_Grotesk']">Direct:</span> +91 (22)
+                6890-4100</p>
+              <p class="flex items-center gap-2"><span
+                  class="text-xs text-amber-400 font-bold uppercase font-['Space_Grotesk']">Inquiries:</span>
+                trade@shaikon-eng.com</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="pt-space-lg border-t border-slate-800 flex flex-col md:flex-row items-center justify-between gap-space-md">
+        <p class="text-xs text-slate-400 text-center md:text-left">© 2025 SHAIKON Engineering Company. All rights
+          reserved. Precision Manufacturing &amp; Global Trade Division.</p>
+        <p class="text-xs text-slate-500 font-['Space_Grotesk'] text-center md:text-right">ISO 9001 / 14001 / 45001
+          Integrated Management System Certified Entity.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

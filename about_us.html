@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+
+<html class="" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <meta content="web_standard" name="shell-type" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Poppins:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <style>
+    @layer base {
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        overscroll-behavior: none;
+      }
+
+      main> :first-child {
+        margin-top: 0 !important;
+      }
+
+      main> :last-child {
+        margin-bottom: 0 !important;
+      }
+    }
+
+    ::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "background": "#f8f9ff",
+            "surface-container-high": "#dce9ff",
+            "surface-container-highest": "#d3e4fe",
+            "on-tertiary-fixed-variant": "#31476e",
+            "on-secondary": "#ffffff",
+            "on-secondary-fixed-variant": "#6e3900",
+            "secondary-container": "#f59e0b",
+            "tertiary": "#000412",
+            "on-primary-fixed": "#071b38",
+            "primary": "#0a1e3b",
+            "on-tertiary": "#ffffff",
+            "on-surface": "#0b1c30",
+            "on-secondary-container": "#663500",
+            "outline-variant": "#c5c6ce",
+            "surface": "#f8f9ff",
+            "surface-container": "#e5eeff",
+            "tertiary-fixed": "#d7e2ff",
+            "tertiary-container": "#011d43",
+            "on-background": "#0b1c30",
+            "primary-fixed": "#d6e3ff",
+            "surface-container-lowest": "#ffffff",
+            "primary-container": "#0a1e3b",
+            "on-secondary-fixed": "#2f1500",
+            "surface-tint": "#4d5f7f",
+            "surface-variant": "#d3e4fe",
+            "inverse-surface": "#213145",
+            "tertiary-fixed-dim": "#b1c7f6",
+            "on-surface-variant": "#475569",
+            "on-tertiary-fixed": "#001b3f",
+            "on-tertiary-container": "#7086b1",
+            "on-error-container": "#93000a",
+            "on-primary-fixed-variant": "#364766",
+            "inverse-primary": "#b5c7ec",
+            "on-error": "#ffffff",
+            "inverse-on-surface": "#eaf1ff",
+            "secondary": "#d97706",
+            "on-primary": "#ffffff",
+            "error-container": "#ffdad6",
+            "surface-container-low": "#eff4ff",
+            "surface-dim": "#cbdbf5",
+            "primary-fixed-dim": "#b5c7ec",
+            "surface-bright": "#f8f9ff",
+            "outline": "#75777e",
+            "on-primary-container": "#7586a9",
+            "secondary-fixed-dim": "#ffb77d",
+            "error": "#ba1a1a",
+            "secondary-fixed": "#ffdcc3"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-xl": "2.5rem",
+            "space-lg": "1.5rem",
+            "gutter-mobile": "0.75rem",
+            "gutter": "1.5rem",
+            "gutter-lg": "2rem",
+            "margin": "3rem",
+            "space-xs": "0.25rem",
+            "space-md": "1rem",
+            "margin-mobile": "1rem",
+            "space-sm": "0.5rem"
+          },
+          "fontFamily": {
+            "body-sm": ["Inter"],
+            "label-lg": ["Space Grotesk"],
+            "label-sm": ["Space Grotesk"],
+            "label-technical": ["Space Grotesk"],
+            "display-hero-mobile": ["Space Grotesk"],
+            "body-lg": ["Inter"],
+            "display-hero": ["Space Grotesk"],
+            "headline-md": ["Space Grotesk"],
+            "headline-lg": ["Space Grotesk"],
+            "headline-xl": ["Space Grotesk"],
+            "body-md": ["Inter"],
+            "headline-sm": ["Space Grotesk"],
+            "label-numeric": ["Space Grotesk"],
+            "headline-lg-mobile": ["Space Grotesk"],
+            "label-md": ["Space Grotesk"]
+          },
+          "fontSize": {
+            "body-sm": ["0.875rem", { "lineHeight": "1.25rem", "fontWeight": "400" }],
+            "label-lg": ["0.875rem", { "lineHeight": "1.25rem", "letterSpacing": "0.05em", "fontWeight": "600" }],
+            "label-sm": ["0.6875rem", { "lineHeight": "1rem", "letterSpacing": "0.08em", "fontWeight": "600" }],
+            "display-hero-mobile": ["2.25rem", { "lineHeight": "2.75rem", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "body-lg": ["1.125rem", { "lineHeight": "1.75rem", "fontWeight": "400" }],
+            "display-hero": ["3.5rem", { "lineHeight": "4rem", "letterSpacing": "-0.03em", "fontWeight": "700" }],
+            "headline-md": ["1.5rem", { "lineHeight": "2rem", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "headline-lg": ["2rem", { "lineHeight": "2.5rem", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "headline-xl": ["2.5rem", { "lineHeight": "3rem", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "body-md": ["1rem", { "lineHeight": "1.5rem", "fontWeight": "400" }],
+            "headline-sm": ["1.25rem", { "lineHeight": "1.75rem", "letterSpacing": "0em", "fontWeight": "600" }],
+            "label-numeric": ["3rem", { "lineHeight": "3.25rem", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+          }
+        }
+      }
+    };</script>
+</head>
+
+<body
+  class="bg-background font-body-md text-body-md text-slate-800 min-h-screen selection:bg-amber-500 selection:text-white">
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-xl border-b border-slate-200/80 shadow-sm">
+    <div
+      class="h-20 w-full max-w-[1440px] mx-auto px-gutter md:px-gutter flex items-center justify-between gap-space-md">
+      <a href="index.html" class="flex items-center gap-space-md shrink-0"><img alt="SHAIKON" class="h-12 w-auto object-contain"
+          src="assets/images/logo.jpg">
+        <div class="flex flex-col"><span
+            class="font-['Space_Grotesk'] text-[26px] font-bold text-slate-900 tracking-tight leading-none uppercase"><span
+              class="text-amber-600">SHAI</span><span class="text-slate-900">KON</span></span><span
+            class="text-[11px] text-slate-600 uppercase tracking-widest font-semibold font-['Space_Grotesk']">Engineering
+            Co.</span></div>
+        </a>
+      <nav class="hidden xl:flex items-center gap-space-xs p-space-xs bg-slate-100 rounded-lg"><a aria-current="page"
+          class="px-space-md py-space-sm rounded font-['Space_Grotesk'] text-m tracking-wide whitespace-nowrap text-slate-800 hover:text-slate-900 hover:bg-white/60 transition-all duration-200"
+          data-path="home" href="index.html">Home</a><a
+          class="px-space-md py-space-sm rounded font-['Space_Grotesk'] text-m font-semibold tracking-wide whitespace-nowrap transition-all duration-200 bg-white text-amber-600 shadow-sm border border-slate-200/50"
+          data-path="about-us" href="about_us.html">About Us</a><a
+          class="px-space-md py-space-sm rounded font-['Space_Grotesk'] text-m tracking-wide whitespace-nowrap text-slate-800 hover:text-slate-900 hover:bg-white/60 transition-all duration-200"
+          data-path="products" href="products.html">Products</a><a
+          class="px-space-md py-space-sm rounded font-['Space_Grotesk'] text-m tracking-wide whitespace-nowrap text-slate-800 hover:text-slate-900 hover:bg-white/60 transition-all duration-200"
+          data-path="trading" href="trading.html">Trading</a><a
+          class="px-space-md py-space-sm rounded font-['Space_Grotesk'] text-m tracking-wide whitespace-nowrap text-slate-800 hover:text-slate-900 hover:bg-white/60 transition-all duration-200"
+          data-path="applications" href="applications.html">Applications</a><a
+          class="px-space-md py-space-sm rounded font-['Space_Grotesk'] text-m tracking-wide whitespace-nowrap text-slate-800 hover:text-slate-900 hover:bg-white/60 transition-all duration-200"
+          data-path="contact-us" href="contact_us.html">Contact Us</a></nav>
+      <div class="flex items-center gap-space-md shrink-0"><a
+          class="hidden sm:inline-flex items-center justify-center px-space-md py-space-sm font-['Space_Grotesk'] text-xs text-slate-700 hover:text-amber-600 transition-colors uppercase tracking-wider font-semibold"
+          data-path="catalogue" href="#">Catalogue</a><a
+          class="p-[1px] rounded bg-gradient-to-r from-amber-500 via-amber-400 to-amber-600 shadow-[0_2px_10px_rgba(217,119,6,0.25)] transition-all duration-200 hover:shadow-[0_4px_16px_rgba(217,119,6,0.35)]"
+          data-path="request-a-quote" href="#rfq-section">
+          <div class="px-space-md py-space-sm bg-white hover:bg-amber-50/50 rounded transition-colors"><span
+              class="font-['Space_Grotesk'] text-xs text-amber-700 tracking-wider uppercase font-bold">Request a
+              Quote</span></div>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main class="w-full pt-20 bg-[#f8f9ff]">
+    <div class="flex flex-col w-full"><!-- Hero Section -->
+      <section class="relative w-full overflow-hidden bg-white pt-12 pb-16 md:pb-24 border-b border-slate-200">
+        <div
+          class="absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_50%_-20%,rgba(217,119,6,0.08),rgba(255,255,255,0))]">
+        </div>
+        <div class="absolute -top-32 right-10 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none">
+        </div>
+        <div class="max-w-[1440px] mx-auto px-gutter md:px-gutter-lg relative z-10">
+          <div class="flex flex-col lg:flex-row items-start lg:items-end justify-between gap-space-lg mb-space-xl">
+            <div class="max-w-3xl">
+              <div
+                class="inline-flex items-center gap-space-xs px-space-sm py-1 bg-amber-50 border border-amber-200/80 rounded text-amber-700 mb-space-md shadow-sm">
+                <span class="material-symbols-outlined text-[16px] text-amber-600">verified</span>
+                <span class="font-['Space_Grotesk'] text-label-sm uppercase tracking-widest font-semibold">Corporate
+                  Profile &amp; Heritage</span>
+              </div>
+              <h1 class="font-['Space_Grotesk'] text-display-hero text-[#0a1e3b] tracking-tight uppercase font-bold">
+                About <span class="text-amber-600">SHAIKON</span>
+              </h1>
+              <p class="font-['Space_Grotesk'] text-headline-md text-slate-600 mt-space-sm font-normal">
+                Global Pioneer in Valve Manufacturing, R&amp;D and Industrial Sourcing
+              </p>
+            </div>
+            <div
+              class="flex flex-wrap items-center gap-space-md bg-white border border-slate-200 p-space-md rounded-xl shadow-sm">
+              <div class="flex flex-col pr-space-md border-r border-slate-200">
+                <span
+                  class="font-['Space_Grotesk'] text-[11px] text-slate-500 uppercase tracking-wider font-semibold">Operational
+                  Hub</span>
+                <span class="font-['Space_Grotesk'] text-headline-sm text-amber-600 font-bold">Mumbai, India</span>
+              </div>
+              <div class="flex flex-col">
+                <span
+                  class="font-['Space_Grotesk'] text-[11px] text-slate-500 uppercase tracking-wider font-semibold">Accreditation</span>
+                <span class="font-['Space_Grotesk'] text-headline-sm text-[#0a1e3b] font-bold">ISO Triple
+                  Integrated</span>
+              </div>
+            </div>
+          </div>
+          <!-- Hero Visual Composition with Industrial Facility and Live Stream View -->
+          <div
+            class="relative w-full h-[360px] md:h-[480px] rounded-xl overflow-hidden shadow-xl border border-slate-200">
+            <div
+              class="bg-cover bg-center w-full h-full transform scale-100 hover:scale-105 transition-transform duration-700"
+              data-alt="High-tech futuristic clean energy facility and industrial valve manifold station with solar array background under crisp morning daylight, featuring polished stainless steel pipes, automated cryogenic valves, and engineering technicians in crisp uniform observing digital flow meters, modern industrial photography in deep navy and gold reflections."
+              style="background-image: url('assets/images/banners/banner-1.png')">
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-t from-[#0a1e3b]/80 via-transparent to-transparent"></div>
+            <!-- Floating Telemetry Overlay -->
+            <div
+              class="absolute bottom-6 left-6 right-6 flex flex-col sm:flex-row sm:items-center justify-between gap-space-md p-space-md bg-white/95 border border-slate-200 backdrop-blur-xl rounded-lg shadow-lg">
+              <div class="flex items-center gap-space-md">
+                <div class="w-10 h-10 rounded bg-amber-500/10 flex items-center justify-center text-amber-600">
+                  <span class="material-symbols-outlined text-[24px]">precision_manufacturing</span>
+                </div>
+                <div>
+                  <p class="font-['Space_Grotesk'] text-label-lg text-[#0a1e3b] uppercase font-bold">Heavy Industrial
+                    Valve Testing &amp; Fab Complex</p>
+                  <p class="font-['Inter'] text-body-sm text-slate-600">High-Pressure Hydrostatic / Cryogenic /
+                    Ultra-High Spec Validation Active</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-space-sm self-end sm:self-center">
+                <span class="inline-flex w-2.5 h-2.5 rounded-full bg-amber-500 animate-ping"></span>
+                <span
+                  class="font-['Space_Grotesk'] text-label-sm text-amber-700 uppercase tracking-wider font-bold">Live
+                  Facility Flow</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Executive Overview & Management Philosophy -->
+      <section class="w-full py-space-xl md:py-24 bg-[#f8f9ff] relative border-b border-slate-200">
+        <div class="max-w-[1440px] mx-auto px-gutter md:px-gutter-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+            <!-- Left Column: Contextual Architecture -->
+            <div class="lg:col-span-5 space-y-space-lg">
+              <div class="space-y-space-xs">
+                <span
+                  class="font-['Space_Grotesk'] text-label-sm text-amber-700 uppercase tracking-widest font-bold">Executive
+                  Statement</span>
+                <h2 class="font-['Space_Grotesk'] text-headline-xl text-[#0a1e3b] tracking-tight uppercase font-bold">
+                  Pioneering Rigor, <br /><span class="text-amber-600">Global Assurance</span>
+                </h2>
+              </div>
+              <div
+                class="p-space-lg bg-white border-l-4 border-l-amber-500 border border-slate-200 rounded-xl relative overflow-hidden shadow-sm">
+                <div class="absolute top-0 right-0 p-space-md text-amber-500/10">
+                  <span class="material-symbols-outlined text-[80px]">format_quote</span>
+                </div>
+                <p class="font-['Inter'] text-body-lg text-slate-800 leading-relaxed relative z-10 italic">
+                  "We are committed to maintaining a consistent global standard of product quality at SHAIKON
+                  Engineering."
+                </p>
+                <div
+                  class="mt-space-md pt-space-sm border-t border-slate-100 flex items-center justify-between text-slate-600">
+                  <div>
+                    <p class="font-['Space_Grotesk'] text-label-lg text-amber-700 uppercase font-bold">Corporate Quality
+                      Directorate</p>
+                    <p class="font-['Inter'] text-body-sm text-slate-500">SHAIKON Engineering Co., Mumbai</p>
+                  </div>
+                  <span class="material-symbols-outlined text-amber-600 text-[24px]">verified_user</span>
+                </div>
+              </div>
+              <!-- Quick Statistics Bento -->
+              <div class="grid grid-cols-2 gap-space-md pt-space-xs">
+                <div class="p-space-md bg-white border border-slate-200 rounded-lg shadow-sm">
+                  <span class="font-['Space_Grotesk'] text-label-numeric text-amber-600 block font-bold">40+</span>
+                  <span
+                    class="font-['Space_Grotesk'] text-label-sm text-slate-500 uppercase tracking-wider font-semibold">Export
+                    Nations</span>
+                </div>
+                <div class="p-space-md bg-white border border-slate-200 rounded-lg shadow-sm">
+                  <span class="font-['Space_Grotesk'] text-label-numeric text-[#0a1e3b] block font-bold">100%</span>
+                  <span
+                    class="font-['Space_Grotesk'] text-label-sm text-slate-500 uppercase tracking-wider font-semibold">TPI
+                    Compliance</span>
+                </div>
+              </div>
+            </div>
+            <!-- Right Column: Verbatim Philosophy Narrative -->
+            <div
+              class="lg:col-span-7 space-y-space-md bg-white border border-slate-200 p-space-lg md:p-space-xl rounded-xl shadow-sm">
+              <div
+                class="flex items-center gap-space-xs text-amber-700 font-['Space_Grotesk'] text-label-sm uppercase tracking-widest font-bold mb-space-xs">
+                <span class="material-symbols-outlined text-[18px]">domain</span>
+                Corporate Architecture
+              </div>
+              <div class="space-y-space-md font-['Inter'] text-body-lg leading-relaxed text-slate-600">
+                <p class="text-slate-800 font-normal">
+                  SHAIKON Engineering Company is a worldwide enterprise specializing in technology development, valve
+                  manufacturing, and trading, with a comprehensive integration of R&amp;D, production, marketing, and
+                  service. The company's headquarters is situated in Mumbai, India. SHAIKON has obtained certifications
+                  for ISO9001, ISO14001, and ISO45001, and collaborates with internationally recognized TPI agencies
+                  based on customer needs.
+                </p>
+                <p class="">
+                  The products offered by the company are extensively utilized in sectors such as petroleum, natural
+                  gas, chemicals, and electric power, and are exported worldwide, fostering a strong connection that
+                  enables us to serve our customers more efficiently.
+                </p>
+                <p class="text-slate-800 font-medium">
+                  Established with the aim of delivering solutions and prioritizing customer service as the foundation
+                  of our management philosophy, we strive to enhance the core competitiveness of our products.
+                </p>
+              </div>
+              <!-- Technical Specs Highlights Bar -->
+              <div
+                class="mt-space-lg pt-space-md border-t border-slate-100 grid grid-cols-1 sm:grid-cols-3 gap-space-sm">
+                <div
+                  class="flex items-center gap-space-sm p-space-sm bg-slate-50 border border-slate-200 rounded shadow-sm">
+                  <span class="material-symbols-outlined text-amber-600 text-[20px]">oil_barrel</span>
+                  <span class="font-['Space_Grotesk'] text-label-sm text-slate-800 uppercase font-semibold">Petroleum
+                    &amp; Gas</span>
+                </div>
+                <div
+                  class="flex items-center gap-space-sm p-space-sm bg-slate-50 border border-slate-200 rounded shadow-sm">
+                  <span class="material-symbols-outlined text-amber-600 text-[20px]">science</span>
+                  <span class="font-['Space_Grotesk'] text-label-sm text-slate-800 uppercase font-semibold">Chemical
+                    Refining</span>
+                </div>
+                <div
+                  class="flex items-center gap-space-sm p-space-sm bg-slate-50 border border-slate-200 rounded shadow-sm">
+                  <span class="material-symbols-outlined text-amber-600 text-[20px]">bolt</span>
+                  <span class="font-['Space_Grotesk'] text-label-sm text-slate-800 uppercase font-semibold">Electric
+                    Power</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Four Pillars of Operations (Interactive Grid) -->
+      <section class="w-full py-space-xl bg-white relative border-b border-slate-200">
+        <div class="max-w-[1440px] mx-auto px-gutter md:px-gutter-lg">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-xl">
+            <div>
+              <span
+                class="font-['Space_Grotesk'] text-label-sm text-amber-700 uppercase tracking-widest font-bold">Engineered
+                Capabilities</span>
+              <h2
+                class="font-['Space_Grotesk'] text-headline-xl text-[#0a1e3b] tracking-tight uppercase font-bold mt-space-xs">
+                Four Pillars of Operations
+              </h2>
+            </div>
+            <p class="font-['Inter'] text-body-md text-slate-600 max-w-md">
+              Integrating high-tolerance manufacturing execution with global supply continuity across demanding
+              operational theaters.
+            </p>
+          </div>
+          <!-- Bento Operational Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+            <!-- Pillar 1: R&D Division -->
+            <div
+              class="group relative bg-white border border-slate-200 p-space-lg rounded-xl transition-all duration-300 hover:border-amber-500/50 hover:-translate-y-1 shadow-sm flex flex-col justify-between">
+              <div class="space-y-space-md">
+                <div
+                  class="w-12 h-12 rounded-lg bg-amber-50 border border-amber-200/60 flex items-center justify-center text-amber-600 group-hover:bg-amber-500 group-hover:text-white transition-colors duration-200 shadow-sm">
+                  <span class="material-symbols-outlined text-[28px]">query_stats</span>
+                </div>
+                <div>
+                  <span
+                    class="font-['Space_Grotesk'] text-label-sm text-amber-700 uppercase tracking-widest block font-bold mb-space-xs">Pillar
+                    01</span>
+                  <h3 class="font-['Space_Grotesk'] text-headline-sm text-[#0a1e3b] font-bold uppercase">R&amp;D
+                    Division</h3>
+                </div>
+                <p class="font-['Inter'] text-body-sm text-slate-600 leading-relaxed">
+                  In-house computational fluid dynamics, material testing, and precision engineering for
+                  extreme-pressure media.
+                </p>
+              </div>
+              <div class="pt-space-md mt-space-md border-t border-slate-100 space-y-space-xs">
+                <div class="flex items-center justify-between text-body-sm">
+                  <span class="text-slate-500 text-xs">CFD Thermal Sim</span>
+                  <span class="text-amber-700 font-['Space_Grotesk'] text-label-sm font-bold">Active</span>
+                </div>
+                <div class="w-full h-1.5 bg-slate-100 rounded-full overflow-hidden">
+                  <div class="w-4/5 h-full bg-amber-500"></div>
+                </div>
+              </div>
+            </div>
+            <!-- Pillar 2: Precision Manufacturing -->
+            <div
+              class="group relative bg-white border border-slate-200 p-space-lg rounded-xl transition-all duration-300 hover:border-amber-500/50 hover:-translate-y-1 shadow-sm flex flex-col justify-between">
+              <div class="space-y-space-md">
+                <div
+                  class="w-12 h-12 rounded-lg bg-amber-50 border border-amber-200/60 flex items-center justify-center text-amber-600 group-hover:bg-amber-500 group-hover:text-white transition-colors duration-200 shadow-sm">
+                  <span class="material-symbols-outlined text-[28px]">manufacturing</span>
+                </div>
+                <div>
+                  <span
+                    class="font-['Space_Grotesk'] text-label-sm text-amber-700 uppercase tracking-widest block font-bold mb-space-xs">Pillar
+                    02</span>
+                  <h3 class="font-['Space_Grotesk'] text-headline-sm text-[#0a1e3b] font-bold uppercase">Precision
+                    Manufacturing</h3>
+                </div>
+                <p class="font-['Inter'] text-body-sm text-slate-600 leading-relaxed">
+                  Advanced CNC machining, automated testing benches, and cleanroom assembly guaranteeing micro-tolerance
+                  sealing surfaces.
+                </p>
+              </div>
+              <div class="pt-space-md mt-space-md border-t border-slate-100 space-y-space-xs">
+                <div class="flex items-center justify-between text-body-sm">
+                  <span class="text-slate-500 text-xs">CNC Repeatability</span>
+                  <span class="text-amber-700 font-['Space_Grotesk'] text-label-sm font-bold">±0.005mm</span>
+                </div>
+                <div class="w-full h-1.5 bg-slate-100 rounded-full overflow-hidden">
+                  <div class="w-11/12 h-full bg-amber-500"></div>
+                </div>
+              </div>
+            </div>
+            <!-- Pillar 3: Global Trading -->
+            <div
+              class="group relative bg-white border border-slate-200 p-space-lg rounded-xl transition-all duration-300 hover:border-amber-500/50 hover:-translate-y-1 shadow-sm flex flex-col justify-between">
+              <div class="space-y-space-md">
+                <div
+                  class="w-12 h-12 rounded-lg bg-amber-50 border border-amber-200/60 flex items-center justify-center text-amber-600 group-hover:bg-amber-500 group-hover:text-white transition-colors duration-200 shadow-sm">
+                  <span class="material-symbols-outlined text-[28px]">hub</span>
+                </div>
+                <div>
+                  <span
+                    class="font-['Space_Grotesk'] text-label-sm text-amber-700 uppercase tracking-widest block font-bold mb-space-xs">Pillar
+                    03</span>
+                  <h3 class="font-['Space_Grotesk'] text-headline-sm text-[#0a1e3b] font-bold uppercase">Global Trading
+                  </h3>
+                </div>
+                <p class="font-['Inter'] text-body-sm text-slate-600 leading-relaxed">
+                  Worldwide procurement, logistics mastery, and certified OEM supply chains maintaining swift transit
+                  and customs throughput.
+                </p>
+              </div>
+              <div class="pt-space-md mt-space-md border-t border-slate-100 space-y-space-xs">
+                <div class="flex items-center justify-between text-body-sm">
+                  <span class="text-slate-500 text-xs">Corridor Coverage</span>
+                  <span class="text-amber-700 font-['Space_Grotesk'] text-label-sm font-bold">Global</span>
+                </div>
+                <div class="w-full h-1.5 bg-slate-100 rounded-full overflow-hidden">
+                  <div class="w-5/6 h-full bg-amber-500"></div>
+                </div>
+              </div>
+            </div>
+            <!-- Pillar 4: Customer-Centric Service -->
+            <div
+              class="group relative bg-white border border-slate-200 p-space-lg rounded-xl transition-all duration-300 hover:border-amber-500/50 hover:-translate-y-1 shadow-sm flex flex-col justify-between">
+              <div class="space-y-space-md">
+                <div
+                  class="w-12 h-12 rounded-lg bg-amber-50 border border-amber-200/60 flex items-center justify-center text-amber-600 group-hover:bg-amber-500 group-hover:text-white transition-colors duration-200 shadow-sm">
+                  <span class="material-symbols-outlined text-[28px]">support_agent</span>
+                </div>
+                <div>
+                  <span
+                    class="font-['Space_Grotesk'] text-label-sm text-amber-700 uppercase tracking-widest block font-bold mb-space-xs">Pillar
+                    04</span>
+                  <h3 class="font-['Space_Grotesk'] text-headline-sm text-[#0a1e3b] font-bold uppercase">
+                    Customer-Centric Service</h3>
+                </div>
+                <p class="font-['Inter'] text-body-sm text-slate-600 leading-relaxed">
+                  24/7 technical field support, rapid spares management, and turnkey project coordination from
+                  commissioning to life-extension.
+                </p>
+              </div>
+              <div class="pt-space-md mt-space-md border-t border-slate-100 space-y-space-xs">
+                <div class="flex items-center justify-between text-body-sm">
+                  <span class="text-slate-500 text-xs">Field Response</span>
+                  <span class="text-amber-700 font-['Space_Grotesk'] text-label-sm font-bold">&lt; 24 Hrs</span>
+                </div>
+                <div class="w-full h-1.5 bg-slate-100 rounded-full overflow-hidden">
+                  <div class="w-full h-full bg-amber-500"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Quality Assurance & Certifications Display -->
+      <section class="w-full py-space-xl md:py-24 bg-[#f8f9ff] relative border-b border-slate-200">
+        <div class="max-w-[1440px] mx-auto px-gutter md:px-gutter-lg">
+          <div class="text-center max-w-2xl mx-auto mb-space-xl">
+            <span
+              class="font-['Space_Grotesk'] text-label-sm text-amber-700 uppercase tracking-widest font-bold">Rigorous
+              Compliance</span>
+            <h2
+              class="font-['Space_Grotesk'] text-headline-xl text-[#0a1e3b] uppercase tracking-tight font-bold mt-space-xs">
+              Quality Assurance &amp; Certifications
+            </h2>
+            <p class="font-['Inter'] text-body-md text-slate-600 mt-space-sm">
+              Audited under rigorous international methodologies, establishing unequivocal integrity across pressurized
+              industrial envelopes.
+            </p>
+          </div>
+          <!-- Badges Matrix -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md mb-space-xl">
+            <!-- ISO 9001 -->
+            <div
+              class="bg-white border border-slate-200 p-space-lg rounded-xl relative overflow-hidden transition-all duration-300 hover:border-amber-500/50 hover:shadow-md shadow-sm">
+              <div class="flex items-center justify-between mb-space-md">
+                <span
+                  class="px-space-sm py-0.5 bg-amber-50 border border-amber-200/80 text-amber-800 font-['Space_Grotesk'] text-label-sm uppercase rounded font-bold">Certified</span>
+                <span class="material-symbols-outlined text-amber-600 text-[24px]">approval</span>
+              </div>
+              <h3 class="font-['Space_Grotesk'] text-headline-md text-[#0a1e3b] font-bold">ISO 9001:2015</h3>
+              <p class="font-['Space_Grotesk'] text-label-lg text-amber-700 font-semibold mb-space-sm">Quality
+                Management</p>
+              <p class="font-['Inter'] text-body-sm text-slate-600 leading-relaxed">
+                Standardized manufacturing controls, continuous optimization loops, and documented defect-elimination
+                procedures.
+              </p>
+            </div>
+            <!-- ISO 14001 -->
+            <div
+              class="bg-white border border-slate-200 p-space-lg rounded-xl relative overflow-hidden transition-all duration-300 hover:border-amber-500/50 hover:shadow-md shadow-sm">
+              <div class="flex items-center justify-between mb-space-md">
+                <span
+                  class="px-space-sm py-0.5 bg-amber-50 border border-amber-200/80 text-amber-800 font-['Space_Grotesk'] text-label-sm uppercase rounded font-bold">Certified</span>
+                <span class="material-symbols-outlined text-amber-600 text-[24px]">eco</span>
+              </div>
+              <h3 class="font-['Space_Grotesk'] text-headline-md text-[#0a1e3b] font-bold">ISO 14001:2015</h3>
+              <p class="font-['Space_Grotesk'] text-label-lg text-amber-700 font-semibold mb-space-sm">Environmental
+                Management</p>
+              <p class="font-['Inter'] text-body-sm text-slate-600 leading-relaxed">
+                Eco-conscious metallurgy, minimal scrap footprint, advanced fluid recirculation, and reduced industrial
+                emissions.
+              </p>
+            </div>
+            <!-- ISO 45001 -->
+            <div
+              class="bg-white border border-slate-200 p-space-lg rounded-xl relative overflow-hidden transition-all duration-300 hover:border-amber-500/50 hover:shadow-md shadow-sm">
+              <div class="flex items-center justify-between mb-space-md">
+                <span
+                  class="px-space-sm py-0.5 bg-amber-50 border border-amber-200/80 text-amber-800 font-['Space_Grotesk'] text-label-sm uppercase rounded font-bold">Certified</span>
+                <span class="material-symbols-outlined text-amber-600 text-[24px]">health_and_safety</span>
+              </div>
+              <h3 class="font-['Space_Grotesk'] text-headline-md text-[#0a1e3b] font-bold">ISO 45001:2018</h3>
+              <p class="font-['Space_Grotesk'] text-label-lg text-amber-700 font-semibold mb-space-sm">Occupational
+                Health &amp; Safety</p>
+              <p class="font-['Inter'] text-body-sm text-slate-600 leading-relaxed">
+                Zero-harm machining and testing protocols, employee wellness monitoring, and fail-safe shopfloor
+                safeguards.
+              </p>
+            </div>
+            <!-- TPI Collaboration -->
+            <div
+              class="bg-white border border-slate-200 p-space-lg rounded-xl relative overflow-hidden transition-all duration-300 hover:border-amber-500/50 hover:shadow-md shadow-sm">
+              <div class="flex items-center justify-between mb-space-md">
+                <span
+                  class="px-space-sm py-0.5 bg-amber-100 text-amber-900 border border-amber-300 font-['Space_Grotesk'] text-label-sm uppercase rounded font-bold">Inspection</span>
+                <span class="material-symbols-outlined text-amber-600 text-[24px]">fact_check</span>
+              </div>
+              <h3 class="font-['Space_Grotesk'] text-headline-md text-[#0a1e3b] font-bold">TPI Collaboration</h3>
+              <p class="font-['Space_Grotesk'] text-label-lg text-amber-700 font-semibold mb-space-sm">Third-Party
+                Inspection</p>
+              <p class="font-['Inter'] text-body-sm text-slate-600 leading-relaxed">
+                Direct validation partner with Lloyd's Register, DNV, Bureau Veritas, and TÜV for customer-mandated
+                audits.
+              </p>
+            </div>
+          </div>
+          <!-- TPI Partner Strip -->
+          <div class="bg-white border border-slate-200 rounded-xl p-space-lg shadow-sm">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-space-md">
+              <div>
+                <span
+                  class="font-['Space_Grotesk'] text-label-sm text-amber-700 uppercase tracking-widest block font-bold">Auditing
+                  Ecosystem</span>
+                <p class="font-['Space_Grotesk'] text-headline-sm text-[#0a1e3b] font-bold mt-space-xs">
+                  Internationally Recognized Third-Party Inspection Bodies
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center gap-space-sm">
+                <span
+                  class="px-space-md py-space-sm bg-slate-50 border border-slate-200 rounded font-['Space_Grotesk'] text-label-lg text-slate-800 uppercase tracking-wider font-semibold shadow-sm">Lloyd's
+                  Register</span>
+                <span
+                  class="px-space-md py-space-sm bg-slate-50 border border-slate-200 rounded font-['Space_Grotesk'] text-label-lg text-slate-800 uppercase tracking-wider font-semibold shadow-sm">DNV</span>
+                <span
+                  class="px-space-md py-space-sm bg-slate-50 border border-slate-200 rounded font-['Space_Grotesk'] text-label-lg text-slate-800 uppercase tracking-wider font-semibold shadow-sm">Bureau
+                  Veritas</span>
+                <span
+                  class="px-space-md py-space-sm bg-slate-50 border border-slate-200 rounded font-['Space_Grotesk'] text-label-lg text-slate-800 uppercase tracking-wider font-semibold shadow-sm">TÜV
+                  SÜD</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Global Reach & Infrastructure Interactive World Map/Stats -->
+      <section class="w-full py-space-xl md:py-24 bg-white relative overflow-hidden border-b border-slate-200">
+        <div class="max-w-[1440px] mx-auto px-gutter md:px-gutter-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center mb-space-xl">
+            <div class="lg:col-span-6 space-y-space-sm">
+              <span
+                class="font-['Space_Grotesk'] text-label-sm text-amber-700 uppercase tracking-widest font-bold">Global
+                Foothold</span>
+              <h2 class="font-['Space_Grotesk'] text-headline-xl text-[#0a1e3b] uppercase tracking-tight font-bold">
+                Strategic Infrastructure <br />&amp; Logistics Corridors
+              </h2>
+              <p class="font-['Inter'] text-body-md text-slate-600">
+                With centralized headquarters in Mumbai and specialized logistics partners distributed across maritime
+                nodes, we guarantee seamless supply continuity for energy infrastructure.
+              </p>
+            </div>
+            <div class="lg:col-span-6 grid grid-cols-2 sm:grid-cols-3 gap-space-sm">
+              <div class="p-space-md bg-slate-50 border border-slate-200 rounded-lg shadow-sm">
+                <span class="font-['Space_Grotesk'] text-label-numeric text-amber-600 block font-bold">HQ</span>
+                <span
+                  class="font-['Space_Grotesk'] text-label-sm text-slate-900 uppercase tracking-wider font-bold">Mumbai
+                  Hub</span>
+                <p class="font-['Inter'] text-body-sm text-slate-500 mt-space-xs">R&amp;D &amp; Precision Fab</p>
+              </div>
+              <div class="p-space-md bg-slate-50 border border-slate-200 rounded-lg shadow-sm">
+                <span class="font-['Space_Grotesk'] text-label-numeric text-[#0a1e3b] block font-bold">ME</span>
+                <span
+                  class="font-['Space_Grotesk'] text-label-sm text-slate-900 uppercase tracking-wider font-bold">Middle
+                  East</span>
+                <p class="font-['Inter'] text-body-sm text-slate-500 mt-space-xs">Energy Distribution</p>
+              </div>
+              <div class="p-space-md bg-slate-50 border border-slate-200 rounded-lg shadow-sm col-span-2 sm:col-span-1">
+                <span class="font-['Space_Grotesk'] text-label-numeric text-amber-600 block font-bold">EU+</span>
+                <span class="font-['Space_Grotesk'] text-label-sm text-slate-900 uppercase tracking-wider font-bold">SE
+                  Asia &amp; Europe</span>
+                <p class="font-['Inter'] text-body-sm text-slate-500 mt-space-xs">Logistics Partners</p>
+              </div>
+            </div>
+          </div>
+          <!-- Infrastructure Map Showcase Card -->
+          <div
+            class="relative w-full rounded-2xl bg-white border border-slate-200 overflow-hidden shadow-md p-space-md md:p-space-lg">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-space-lg">
+              <!-- Interactive Map Container -->
+              <div
+                class="lg:col-span-2 relative min-h-[380px] rounded-xl overflow-hidden shadow-inner border border-slate-200">
+                <div class="w-full h-full min-h-[380px] bg-cover bg-center" data-location="Mumbai, Maharashtra, India">
+                  <iframe
+                    src="https://www.google.com/maps?q=Plot%2048%2C%20Industrial%20Growth%20Zone%2C%20MIDC%20Industrial%20Area%2C%20Andheri%20East%2C%20Mumbai%2C%20Maharashtra%20400093%2C%20India&output=embed"
+                    width="100%"
+                    height="450"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                  </iframe>
+                </div>
+                <!-- Nodes Interactive Markers Overlay -->
+                <div class="absolute bottom-6 left-6 flex flex-col gap-space-xs">
+                  <div
+                    class="flex items-center gap-space-sm p-space-sm bg-white/95 border border-slate-200 backdrop-blur-md rounded shadow-sm">
+                    <span class="w-3 h-3 rounded-full bg-amber-500"></span>
+                    <span class="font-['Space_Grotesk'] text-label-sm text-[#0a1e3b] uppercase font-bold">Global Central
+                      HQ: Mumbai, India (MIDC Industrial Area)</span>
+                  </div>
+                  <div
+                    class="flex items-center gap-space-sm p-space-sm bg-white/95 border border-slate-200 backdrop-blur-md rounded shadow-sm">
+                    <span class="w-3 h-3 rounded-full bg-slate-700"></span>
+                    <span class="font-['Space_Grotesk'] text-label-sm text-slate-700 uppercase font-medium">Regional
+                      Trade Gateways: Dubai (UAE) • Singapore • Rotterdam</span>
+                  </div>
+                </div>
+              </div>
+              <!-- Network Operations Sidebar -->
+              <div class="flex flex-col justify-between space-y-space-md">
+                <div>
+                  <span
+                    class="font-['Space_Grotesk'] text-label-sm text-amber-700 uppercase tracking-widest font-bold block mb-space-xs">Global
+                    Dispatch Status</span>
+                  <h4 class="font-['Space_Grotesk'] text-headline-sm text-[#0a1e3b] uppercase font-bold mb-space-sm">
+                    Operational Hubs</h4>
+                  <div class="space-y-space-sm">
+                    <!-- Location 1 -->
+                    <div
+                      class="p-space-sm bg-slate-50 border border-slate-200 rounded transition-colors hover:bg-slate-100 cursor-pointer">
+                      <div class="flex items-center justify-between">
+                        <span class="font-['Space_Grotesk'] text-label-lg text-slate-900 font-semibold">Central Works
+                          &amp; Testing</span>
+                        <span class="font-['Space_Grotesk'] text-label-sm text-amber-700 font-bold">Headquarters</span>
+                      </div>
+                      <p class="font-['Inter'] text-body-sm text-slate-500">Mumbai MIDC, Maharashtra, India</p>
+                    </div>
+                    <!-- Location 2 -->
+                    <div
+                      class="p-space-sm bg-slate-50 border border-slate-200 rounded transition-colors hover:bg-slate-100 cursor-pointer">
+                      <div class="flex items-center justify-between">
+                        <span class="font-['Space_Grotesk'] text-label-lg text-slate-900 font-semibold">Middle East
+                          Depot</span>
+                        <span class="font-['Space_Grotesk'] text-label-sm text-[#0a1e3b] font-bold">Hub</span>
+                      </div>
+                      <p class="font-['Inter'] text-body-sm text-slate-500">JAFZA Free Zone, UAE</p>
+                    </div>
+                    <!-- Location 3 -->
+                    <div
+                      class="p-space-sm bg-slate-50 border border-slate-200 rounded transition-colors hover:bg-slate-100 cursor-pointer">
+                      <div class="flex items-center justify-between">
+                        <span class="font-['Space_Grotesk'] text-label-lg text-slate-900 font-semibold">Southeast Asian
+                          Logistics</span>
+                        <span class="font-['Space_Grotesk'] text-label-sm text-slate-500 font-semibold">Partner
+                          Node</span>
+                      </div>
+                      <p class="font-['Inter'] text-body-sm text-slate-500">Jurong Industrial Corridor, Singapore</p>
+                    </div>
+                    <!-- Location 4 -->
+                    <div
+                      class="p-space-sm bg-slate-50 border border-slate-200 rounded transition-colors hover:bg-slate-100 cursor-pointer">
+                      <div class="flex items-center justify-between">
+                        <span class="font-['Space_Grotesk'] text-label-lg text-slate-900 font-semibold">European
+                          Logistics</span>
+                        <span class="font-['Space_Grotesk'] text-label-sm text-slate-500 font-semibold">Partner
+                          Node</span>
+                      </div>
+                      <p class="font-['Inter'] text-body-sm text-slate-500">Rotterdam Port Network, Netherlands</p>
+                    </div>
+                  </div>
+                </div>
+                <!-- Inquire Prompt -->
+                <div class="p-space-md bg-amber-50 border border-amber-200 rounded-lg">
+                  <p class="font-['Space_Grotesk'] text-label-sm text-amber-800 uppercase mb-space-xs font-bold">Supply
+                    Line Verification</p>
+                  <p class="font-['Inter'] text-body-sm text-slate-600">
+                    Need rapid lead time assessment for critical project valves?
+                  </p>
+                  <a class="mt-space-sm inline-flex items-center gap-space-xs text-amber-700 font-['Space_Grotesk'] text-label-lg uppercase hover:underline font-bold"
+                    data-path="request-a-quote" href="#">
+                    Request Procurement Route <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Interactive Project & Technical Inquiry CTA Banner -->
+      <section class="max-w-[1440px] mx-auto px-gutter md:px-gutter-lg py-space-xl">
+        <div
+          class="bg-gradient-to-r from-slate-900 via-[#0a1e3b] to-slate-900 p-space-lg md:p-space-xl rounded-xl shadow-xl relative overflow-hidden flex flex-col lg:flex-row items-center justify-between gap-space-lg">
+          <div
+            class="absolute -right-20 -bottom-20 w-80 h-80 bg-amber-500/15 rounded-full blur-3xl pointer-events-none">
+          </div>
+          <div class="max-w-2xl space-y-space-sm relative z-10">
+            <span
+              class="font-['Space_Grotesk'] text-label-sm text-amber-400 uppercase tracking-widest font-bold">Partner
+              with SHAIKON</span>
+            <h2 class="font-['Space_Grotesk'] text-headline-lg text-white uppercase font-bold tracking-tight">
+              Consult Our Engineering &amp; Sourcing Team
+            </h2>
+            <p class="font-['Inter'] text-body-md text-slate-300">
+              Whether demanding bespoke valve engineering for petroleum refining, or immediate procurement coordination
+              backed by TPI verification, our Mumbai command center is ready.
+            </p>
+          </div>
+          <div class="flex flex-col sm:flex-row items-center gap-space-md shrink-0 w-full sm:w-auto relative z-10">
+            <a class="w-full sm:w-auto px-space-xl py-space-md bg-amber-500 text-slate-950 font-['Space_Grotesk'] font-bold text-xs uppercase rounded text-center transition-all duration-200 hover:bg-amber-400 shadow-[0_0_20px_rgba(245,158,11,0.35)]"
+              data-path="contact-us" href="#">
+              Contact Mumbai HQ
+            </a>
+            <a class="w-full sm:w-auto px-space-lg py-space-md bg-white/10 text-white hover:bg-white hover:text-slate-900 font-['Space_Grotesk'] font-bold text-xs uppercase rounded text-center transition-colors border border-white/20 shadow-sm"
+              data-path="catalogue" href="#">
+              Download Catalogue (PDF)
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="w-full bg-[#051424] border-t border-slate-800 text-slate-400 font-['Inter']">
+    <div class="max-w-[1440px] mx-auto px-gutter md:px-gutter pt-space-xl pb-space-lg">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-space-lg mb-space-xl">
+        <div class="lg:col-span-4 space-y-space-md">
+          <div class="flex items-center gap-space-sm"><img alt="SHAIKON" class="h-10 w-auto object-contain"
+              src="assets/images/logo.jpg">
+            <div class="flex flex-col"><span
+                class="font-['Space_Grotesk'] text-xl font-bold text-white tracking-tight uppercase">SHAIKON</span><span
+                class="text-[10px] uppercase font-semibold text-amber-400 tracking-widest leading-none font-['Space_Grotesk']">ENGINEERING CO.</span></div>
+          </div>
+          <p class="text-sm text-slate-400 leading-relaxed max-w-sm">Pioneering precision heavy engineering,
+            high-integrity mechanical fabrication, and international industrial trade logistics for marine, energy, and
+            defense infrastructures.</p>
+          <div class="pt-space-xs"><span
+              class="text-xs text-amber-400 font-bold font-['Space_Grotesk'] block uppercase tracking-widest mb-space-xs">Certified
+              Standards</span>
+            <div class="flex flex-wrap gap-space-xs"><span
+                class="px-2.5 py-1 bg-slate-800 border border-slate-700 font-['Space_Grotesk'] text-xs font-semibold text-amber-400 rounded">ISO
+                9001:2015</span><span
+                class="px-2.5 py-1 bg-slate-800 border border-slate-700 font-['Space_Grotesk'] text-xs font-semibold text-amber-400 rounded">ISO
+                14001:2015</span><span
+                class="px-2.5 py-1 bg-slate-800 border border-slate-700 font-['Space_Grotesk'] text-xs font-semibold text-amber-400 rounded">ISO
+                45001:2018</span></div>
+          </div>
+        </div>
+        <div class="lg:col-span-2 space-y-space-sm"><span
+            class="font-['Space_Grotesk'] text-sm font-bold text-white block uppercase tracking-wider">Navigation</span>
+          <ul class="space-y-space-xs">
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="home" href="#">Home Overview</a></li>
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="about-us" href="#">Corporate Profile</a></li>
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="products" href="#">Precision Components</a></li>
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="trading" href="#">Global Sourcing</a></li>
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="applications" href="#">Industry Sectors</a></li>
+          </ul>
+        </div>
+        <div class="lg:col-span-3 space-y-space-sm"><span
+            class="font-['Space_Grotesk'] text-sm font-bold text-white block uppercase tracking-wider">Technical
+            Hub</span>
+          <ul class="space-y-space-xs">
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="catalogue" href="#">Product Spec Sheet (PDF)</a></li>
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="request-a-quote" href="#">Procurement Portal</a></li>
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="applications" href="#">Metallurgical Testing</a></li>
+            <li role="none" class=""><a class="text-sm text-slate-400 hover:text-amber-400 transition-colors"
+                data-path="contact-us" href="#">Vendor Registration</a></li>
+          </ul>
+        </div>
+        <div class="lg:col-span-3 space-y-space-sm"><span
+            class="font-['Space_Grotesk'] text-sm font-bold text-white block uppercase tracking-wider">Headquarters</span>
+          <div class="space-y-space-xs text-sm text-slate-400">
+            <p class="text-white font-medium">SHAIKON Engineering Works Ltd.</p>
+            <p class="">Plot 48, Industrial Growth Zone, MIDC Industrial Area, Andheri East, Mumbai, Maharashtra 400093,
+              India</p>
+            <div class="pt-space-xs space-y-space-xs">
+              <p class="flex items-center gap-2"><span
+                  class="text-xs text-amber-400 font-bold uppercase font-['Space_Grotesk']">Direct:</span> +91 (22)
+                6890-4100</p>
+              <p class="flex items-center gap-2"><span
+                  class="text-xs text-amber-400 font-bold uppercase font-['Space_Grotesk']">Inquiries:</span>
+                trade@shaikon-eng.com</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="pt-space-lg border-t border-slate-800 flex flex-col md:flex-row items-center justify-between gap-space-md">
+        <p class="text-xs text-slate-400 text-center md:text-left">© 2025 SHAIKON Engineering Company. All rights
+          reserved. Precision Manufacturing &amp; Global Trade Division.</p>
+        <p class="text-xs text-slate-500 font-['Space_Grotesk'] text-center md:text-right">ISO 9001 / 14001 / 45001
+          Integrated Management System Certified Entity.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
